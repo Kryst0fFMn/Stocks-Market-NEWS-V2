@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:49:06.953354+00:00",
+  "updated_at": "2026-11-28T18:53:52.706393+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15749,20 +15749,29 @@
   "news": [
     {
       "company": "NVIDIA",
+      "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
+      "url": "https://www.fool.com/investing/2026/11/28/2-stocks-to-buy-in-the-ai-chip-stock-sell-off-and-hold-for-5-years/",
+      "time": "28.11.2026 19:20",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Motley Fool"
+    },
+    {
+      "company": "Amazon",
       "title": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
       "url": "https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&tlnk=yf-261128-mx523wcq",
       "time": "28.11.2026 18:06",
       "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie NVIDIA: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "impact": "Může vést k nárůstu ceny akcie Amazon: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "TIKR"
     },
     {
-      "company": "NVIDIA",
+      "company": "Amazon",
       "title": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
       "url": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/",
       "time": "28.11.2026 18:05",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "impact": "Může vést k poklesu ceny akcie Amazon: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Motley Fool"
     },
     {
@@ -15773,6 +15782,15 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Amazon: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
       "source": "Yeni Safak English"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft’s reported ‘Code Red’ follows a day-long outage—and 11 very busy Teams chats",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
+      "time": "28.11.2026 17:12",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "Digg"
     },
     {
       "company": "SpaceX",
@@ -15820,6 +15838,15 @@
       "source": "ad-hoc-news.de"
     },
     {
+      "company": "ASML",
+      "title": "ASML Buyback Presses On as The Hague Readies Pushback Against MATCH Act",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR29jWFdJbk9sSC00VnRzTGlZT2ctZnNhc01BdmxOc25PZHFScEhMNWR3czFOUFJYSVpHX0F2eFNjUVM2Ry13aFVWMEo1dExNdFNQTTNVdGZ5eE9zT1pZXzMyWXJEaXBTM3ItOTNQcGVFSE5JQXRneVRlandSYlZMWmR5OTZaNXNZNE9ybTBwRTFwc3JUM040dGRQbVhUdGw4Mm16WnUwTUdwNm92YkFDcmNNaTkwLWJCVlpqTi1DRzQ3Mi1GckZKSUZKTW9lMkFhNFYxRU51SVIwQTA?oc=5",
+      "time": "28.11.2026 15:22",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "ad-hoc-news.de"
+    },
+    {
       "company": "AMD",
       "title": "AI Earnings Week to Test Growth Premiums After Broad Selloff",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUlQb3phamlzb1VUV3FTVmZfdlEwa29aUW9MQzVSRTIxZDNlUVN5aE5UWkEtQ0VMNGJwQ0h0ZmlOWEtMNkhCMTdYVEhNckNKNWxHOVRkSzAzcHlwTnZiaVZySThJT1hkNGpSVGd0cG5OdjRoUnk2eEk4eDhNZHlJV0xmbmlGQi10dXBtUmkxeHk4NkJ2WVFBN1M5MkxicTBzblloY1p5OWt2RzNzOXdkMg?oc=5",
@@ -15856,6 +15883,15 @@
       "source": "MarketBeat"
     },
     {
+      "company": "ASML",
+      "title": "Dutch Premier to Raise MATCH Act With Trump as ASML Buyback Tops EUR 557 Million",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdHloWWlWUS1XSUxCQndmampHUW9xTUdYc3YwUlZMQ0Z0bDdFRlo2R1laeVo2b0lUZklwWkZaaHJMZkxsT18tYWpVQ2lNRGMyT3ZiRkdYVktiOXJtdnZpeDh5WjFmQUlBQVN2ZGdjRkZaTWlDOXBPTk9haGh1eGIxQ05vb09lankwdWJENHpSQk12LTkzWmdMdE00U3NCbjNsT19sRE9MUjIydl9XOVJzaEZHOVp3Smlnc0F3ek1heGgwa3k5N0o3TTZ4ZThiTXdVYl9Menk2SDVJcEFJczg1aUZ6OUFqekU?oc=5",
+      "time": "28.11.2026 13:12",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "ad-hoc-news.de"
+    },
+    {
       "company": "Meta",
       "title": "Utah Retirement Systems Acquires 1,059 Shares of Meta Platforms, Inc. $META",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVdsRzB0R3ZYdTl3UHNUUklqT0lLYnlvNm91QU42SnlNR1l0LXhFRW0zdDZCV3o4SDA1M1ZrdVp6UkZ5UEo4Smo0NjBDdk8wcTYwQVJiZmpJbUdNMjJyaG1icC02SmJzQ2Jzc2hxM1lUTTNrY3hEdW5HZzQzZl9ZTjJsV2ZOWHh3b250Q05oZ2VzMzV2eDczVkF4UUZRUWlHWDdORTBJcHFEM00zQzBpR3BCaUR2dnVHYTJQSW1qZE1IdzZsMldfVkdrSmo?oc=5",
@@ -15872,15 +15908,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "MarketBeat"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft 365 outage report: cause and recovery",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VVzVjdnBJa1ZWZXlDWmYtTzVIVm02V00yVWJ2ak80bDZVRUNuNkIzWFRmeFg4YTJ5bmpCWF91VTM4NGJqRlVWUWJuOFpaNnJubFV5VFJkdHpfSEIyMHpRZ041V2FEcHB3dmhPNzlKaER2VjBhVFU2cHZYbFRFb2s?oc=5",
-      "time": "28.11.2026 12:32",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "NeoTeo"
     },
     {
       "company": "NVIDIA",
@@ -15928,40 +15955,13 @@
       "source": "ad-hoc-news.de"
     },
     {
-      "company": "Micron Technology",
-      "title": "Micron shares drop 39% despite record earnings amid AI and memory price concerns",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnJLSnA0SzBfNjJQTmhYZnVwLWhXVEpGSWtYWUZNQVlTWlRfczR6TjdLUXBCWm9hTjRkUjZxdGo3R2s0a2phN0xvUjhIRDhkWnhXM1pwMnVuOV90R08tMVNfT3VyelhxX1NKelZRNS03blE4NFlXRHVqZWFfYUg2WXB0ckpITkpQQmk4alk1TE16WnRuSjlWMHp6ZXQ?oc=5",
-      "time": "28.11.2026 10:54",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Micron Technology: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
-      "source": "Pluang"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta Platforms (META) Faces Australia Monitoring Law And Fresh EU AI Probes",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3hoRk5LdUZPZEc3MWZvYmY0b3BRZEEydzdhejFSWmdKR20xcW9rR005dmdkQXF3WDhTRHFyM3FVQ3BQM0lBdmxmaG9vc0ZreExMbVJkXy03UTZVVFlXWExtLXQyYXZ1VFZzYjhZTE84dDBCQTZLcGpGYTNyLWNmM09vcGp5a05LODh4ZVVBVV9nZXYydHBJNWRtSlZLV0sybkw4VzM4MkJ1N2ZrMEFtNVVad3Jnc0tCamUyMnJWQ3JXc0tNeWNFcldR0gHPAUFVX3lxTE0yWVUwaXpaOHkxQWFMZXBwWWQ5LWNtU002bEtxLV9lYnkwcEU1WVZlZnFaeFdTVVJzT1lMRHVyRzBMLW00b2JCak9MWDBpdTNkZDMwTUFzRG5qYm44dlUzQkVMUThmU3dkU2x6VFZ6MHgtNVp6SkI4Q05rRWx1WHhVcW9qa2lBSlhrX1d1R291a0piQjRwYWlVTmwtQkZBTFhsdDFRUFh5NWRxdWU0SWlvVjhET01sQW1yZ1FvX2tWeFExenYtRUxHYzdIaENNWQ?oc=5",
-      "time": "28.11.2026 10:11",
+      "company": "Alphabet",
+      "title": "Alphabet stock faces $146 million Malaysia lawsuits over YouTube content",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdXRYUGI5Qld3eDFjU25WUlpnWFVfMU9EZHdoX1pJSS1RWUF4aEdGQ1JTOU1IUkx2VkRBRGxfNG85TTduLTJEdTJKdzVLNmpjRmNBdUgtS1owV3F6UzJCeHFLdUJ2R0hkTWRKcEZxSE9LSERaTUlpVHpqQTFxYkhCYkhHQ293X25jNFg3TEw5aHB4eDdzQU9TWjVLRXBLUlZKOVJYS0o4ZkthNHowSVdJeWVYV2FTR1ZidlNiTXlRZmRWTnlPd2RqMG0xMFRvclk?oc=5",
+      "time": "28.11.2026 11:13",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Meta: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Simply Wall St"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Tech Stock Sell-Off: Down 36%, Is SpaceX a Buy Now?",
-      "url": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-36-is-spacex-a-buy-now/",
-      "time": "28.11.2026 09:30",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie SpaceX: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Motley Fool"
-    },
-    {
-      "company": "Oracle",
-      "title": "Oracle (ORCL) Rebounds After Thanksgiving Sell-Off, Caught Between Record Debt and Explosive AI Cloud Growth",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeGpUcEl5VXhnampVM0NxWlBvdzliQlYyTnhfS29KbWtaX3NsT1prc1dLUWtjeXRtYkFwTG8zVXJFZ254RjA4N0VGMVl4T0JKbXllbFBDVnNDZTZQN1NyNTNadDhtSGNBaWVsb3FiM002ZnliTjZ3YzRWWWxFLXNrMDFTSWN1TTJubHZzcnZEanRGUGxMNWdzVHIxOFByWmI0dWd3WXNRWTUyZVFkenpJb3UxTklHNElRellhaTlZZlhhYTBTS2x6clZkUHVnc2NuZURUYlc1YmFxbGdyXzNNb0pn?oc=5",
-      "time": "28.11.2026 09:22",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Oracle: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "FXLeaders"
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "ad-hoc-news.de"
     }
   ]
 }
