@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:49:28.467046+00:00",
+  "updated_at": "2026-11-28T22:48:03.431523+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15746,6 +15746,15 @@
   ],
   "news": [
     {
+      "company": "Microsoft",
+      "title": "Microsoft outage: Digital sovereignty now the new frontier of national security",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkhGWkZnMHRUTmFHcEZxMWtNaVBQcHJmbzR3anVoN1hTSzhGX3ZtR3RxVWRuN29jX3N4Q2c4azM5S01KSFNNb29YQ3NGRXNsc0d0VGs0a0JfMUxrMGQ0VVVvLVZQUFlUZVFsb2RZaVFBSVdoVTdPTXZ2TVR1bFdRRG1aUklTeHNXNG5WYmNhX2luTTRveVo2alpVcF81S3hKSC02a1Fra1NCc2xSTUs0?oc=5",
+      "time": "28.11.2026 23:02",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "Herald.co.zw"
+    },
+    {
       "company": "Tesla",
       "title": "Rivian Soars 18% in a Week, Tesla Up 16%, as Tech Rebounds. Autonomy & AI Day Is Next",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVG9tNFYyR2lJV0ptT2RfV1RsYmVWd0FZcHpuYlFabnRuaWVzbDR5WjZOUGFMZHZBLWJrbFN1Mncyb3lFU2FDWjVPUUFXVXRVSFFDcGI4cGczQU1lLWlmNmtzd1FMdXdUMTdUSm5mTUdjM1RXNHpHUnUtYk1BMEUweHdUcFhZMUFPVUoyYUpHQXZYU1hVYVdqQjFRYVBZY21FbUVvYjhhdWZ3bThKeEswOGp6TFBVOTh6dmlGbE1LVG1fZXBsNzF1QUdtdk13dk9pczlxYUZZSTZKWjdXYlE?oc=5",
@@ -15773,6 +15782,15 @@
       "source": "PPC Land"
     },
     {
+      "company": "Microsoft",
+      "title": "SARS issues warning as Microsoft outage disrupts SA businesses",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUc3Q1luNmtxeDNqQkhuV1U4Rm1ldW1JTUZ5SkpSR3Z1SzhlMTJQaWhvR2hnZXlMTkZBQXVWWHBLNnVwZ25kdi1Jb3JsWi1QS0JjSlQ5WGFnUEdyWVhvaG9PQUpwcE1OM1hJd3FWeWNQUXRLbkY1QUxIZ1JxcUFmLThWUF8wQVczREFBdE5rR05GTE1sZnFXMmZvSmVTZjJuUmJB?oc=5",
+      "time": "28.11.2026 21:46",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Bona Magazine"
+    },
+    {
       "company": "Micron Technology",
       "title": "Micron's 3.7x Earnings Multiple Comes With an Antitrust Asterisk",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaVVuMlpLX1Q5alViX1cySlJKUUpOSXZscjZndzEyak41bVc4SWlRa0tSajUzZzcwTmFSTEh4R3JReUJ1a3pqWXNtM3hLT0FSNXVTSWxnQXJWdmRLVDRXVjVYeVdhcTQwNS1zU0tCOTRpcG82Y2h0TFFMNG5EY0NEeXZiYzhjaTZFN1NKTTF1ZmZ3VWlvUWJSVl9Oc0puaFBNNlBQZWwtYTFQM29fVG45Q1FNRlI4ek1WSEloajFLazNyXzFIMDhWc0hjY1RiY1V0UXc?oc=5",
@@ -15791,6 +15809,15 @@
       "source": "The Black Chronicle"
     },
     {
+      "company": "NVIDIA",
+      "title": "Forget Nvidia? Jefferies Names 5 Other Tech Stocks to Watch After November's Selloff",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHVLOUxWeWxkNEJhdmJqTkE1YXF3cEEzbXdoZW9GbXRXaGpJU0haZGxGZVFCRGtfM3k0ZUluYUFnSF9rOW1UM3V4Rm5paGhieGN0X1IwSDYwLTQwdUEwX2t2QV9zUWlub05IUlFTWWZyV0I0Wm1jNWgycG5ibVNCeHc5QTVCUm5pbDZzU0lZRC15Tm1Hbmk3Yi1DbHVYQzdKT2pjRHVpY1BmWVltRDVNSA?oc=5",
+      "time": "28.11.2026 20:26",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Coinpaper"
+    },
+    {
       "company": "Micron Technology",
       "title": "Hedge Funds Boost Micron Stakes Amid Chip Selloff",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTUxQk9VN0pDVmpNb1NIenI1NlFBdVBJSU1HS1FpR181UWFVdjVZMVAxS1RIMDl0WkdJYTVsb0txVjRpUTgtWG1zVHRwMmNJbTdxYU80R2hnOVBUZ3VXTEQyX1IxVHE5RzRLZmsyaE9mQVl4TWhnWTNYYm04cnUtRDdNa3hDN0FuUWl3Wm9VOGlGclk?oc=5",
@@ -15800,6 +15827,15 @@
       "source": "Wisevoter"
     },
     {
+      "company": "AT&T",
+      "title": "SurgePays forms Redline Wireless JV, stock surges 60%",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORm90dU9mWER0Y1VPSFE1NmJFc0tTR2JwVUNfaUF6NTR4bUJXVHd3SExJNkxhTlNwSW9JQlR4M3ZQekpRMjFscXFBV3BycFdzSmRyZXhFcW5uS3QyTDczOG1WVWxFUjJCNmpQUFRESG12RTBQckNDRGdTUnNBTGVCN0tmenktNTVjcTZjY1ZBanJRbFQ4WndIbllESXhvZWtEY194eVNCUV92dkMxYmt1Q3JkT2JLRnhPU3VENHg3M1dsaDVyUkE?oc=5",
+      "time": "28.11.2026 19:33",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie AT&T: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "scanx.trade"
+    },
+    {
       "company": "NVIDIA",
       "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
       "url": "https://www.fool.com/investing/2026/11/28/2-stocks-to-buy-in-the-ai-chip-stock-sell-off-and-hold-for-5-years/",
@@ -15807,6 +15843,15 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Motley Fool"
+    },
+    {
+      "company": "Apple",
+      "title": "OpenAI sues Apple for pressuring vendors and st...",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOblRVUU1UZDNNWF9iQ3dVcXc1NThUb2hPTlNSNjhLRFByMnZZS2sxUG9nSnZEeGFPYm1zZkJUMllNSG5OZ3FDa0p5a0szTXFmbTFsTzZCSDg5S1lUSXdMdW9kT1NnNUMwYU5ZV0ZGTnRoRjI3dk9odTBDeWJYX3N3V2JpTEhNWFUxNnc?oc=5",
+      "time": "28.11.2026 19:07",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Apple: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Pluang"
     },
     {
       "company": "Amazon",
@@ -15827,12 +15872,12 @@
       "source": "Motley Fool"
     },
     {
-      "company": "Microsoft",
+      "company": "Oracle",
       "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
       "time": "28.11.2026 17:49",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "impact": "Dopad na cenu akcie Oracle je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
       "source": "Yahoo Tech"
     },
     {
@@ -15872,15 +15917,6 @@
       "source": "ad-hoc-news.de"
     },
     {
-      "company": "ASML",
-      "title": "ASML Buyback Presses On as The Hague Readies Pushback Against MATCH Act",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR29jWFdJbk9sSC00VnRzTGlZT2ctZnNhc01BdmxOc25PZHFScEhMNWR3czFOUFJYSVpHX0F2eFNjUVM2Ry13aFVWMEo1dExNdFNQTTNVdGZ5eE9zT1pZXzMyWXJEaXBTM3ItOTNQcGVFSE5JQXRneVRlandSYlZMWmR5OTZaNXNZNE9ybTBwRTFwc3JUM040dGRQbVhUdGw4Mm16WnUwTUdwNm92YkFDcmNNaTkwLWJCVlpqTi1DRzQ3Mi1GckZKSUZKTW9lMkFhNFYxRU51SVIwQTA?oc=5",
-      "time": "28.11.2026 15:22",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "ad-hoc-news.de"
-    },
-    {
       "company": "AMD",
       "title": "AI Earnings Week to Test Growth Premiums After Broad Selloff",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUlQb3phamlzb1VUV3FTVmZfdlEwa29aUW9MQzVSRTIxZDNlUVN5aE5UWkEtQ0VMNGJwQ0h0ZmlOWEtMNkhCMTdYVEhNckNKNWxHOVRkSzAzcHlwTnZiaVZySThJT1hkNGpSVGd0cG5OdjRoUnk2eEk4eDhNZHlJV0xmbmlGQi10dXBtUmkxeHk4NkJ2WVFBN1M5MkxicTBzblloY1p5OWt2RzNzOXdkMg?oc=5",
@@ -15908,15 +15944,6 @@
       "source": "MarketBeat"
     },
     {
-      "company": "ASML",
-      "title": "Dutch Premier to Raise MATCH Act With Trump as ASML Buyback Tops EUR 557 Million",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdHloWWlWUS1XSUxCQndmampHUW9xTUdYc3YwUlZMQ0Z0bDdFRlo2R1laeVo2b0lUZklwWkZaaHJMZkxsT18tYWpVQ2lNRGMyT3ZiRkdYVktiOXJtdnZpeDh5WjFmQUlBQVN2ZGdjRkZaTWlDOXBPTk9haGh1eGIxQ05vb09lankwdWJENHpSQk12LTkzWmdMdE00U3NCbjNsT19sRE9MUjIydl9XOVJzaEZHOVp3Smlnc0F3ek1heGgwa3k5N0o3TTZ4ZThiTXdVYl9Menk2SDVJcEFJczg1aUZ6OUFqekU?oc=5",
-      "time": "28.11.2026 13:12",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "ad-hoc-news.de"
-    },
-    {
       "company": "Meta",
       "title": "Utah Retirement Systems Acquires 1,059 Shares of Meta Platforms, Inc. $META",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVdsRzB0R3ZYdTl3UHNUUklqT0lLYnlvNm91QU42SnlNR1l0LXhFRW0zdDZCV3o4SDA1M1ZrdVp6UkZ5UEo4Smo0NjBDdk8wcTYwQVJiZmpJbUdNMjJyaG1icC02SmJzQ2Jzc2hxM1lUTTNrY3hEdW5HZzQzZl9ZTjJsV2ZOWHh3b250Q05oZ2VzMzV2eDczVkF4UUZRUWlHWDdORTBJcHFEM00zQzBpR3BCaUR2dnVHYTJQSW1qZE1IdzZsMldfVkdrSmo?oc=5",
@@ -15933,33 +15960,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "MarketBeat"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft 365 outage report: cause and recovery",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VVzVjdnBJa1ZWZXlDWmYtTzVIVm02V00yVWJ2ak80bDZVRUNuNkIzWFRmeFg4YTJ5bmpCWF91VTM4NGJqRlVWUWJuOFpaNnJubFV5VFJkdHpfSEIyMHpRZ041V2FEcHB3dmhPNzlKaER2VjBhVFU2cHZYbFRFb2s?oc=5",
-      "time": "28.11.2026 12:32",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "NeoTeo"
-    },
-    {
-      "company": "Anthropic",
-      "title": "A.I. Outrage: Nvidia CEO Reinstated, Anthropic Goes Public, Service Outages. What You Need to Know",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTNXpHc253OV9ZbVJKQmhIc21rREowcF91b25lTXZEdlE2S2k3UWpfNUEwZ0x0aDcyVXZLb1VmVy03UFl2dU56RkRjc0NHWC12dTlvaFMxOU5jVjNWYXQ40gFcQVVfeXFMUHlhYk9ORnFna0ZkZXdpSjBlN2xnY0ltY1BZWlg2blFnSTZOUHJuT1FhdGZ1ZTlGM21jUDFWNXlRU1FpOVBhbDdLQUlmcVhTcUxmTmpiTWJYUHFUYnU?oc=5",
-      "time": "28.11.2026 12:20",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Anthropic: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Modern Ghana"
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Puma stock: JPMorgan downgrades rating as markets are reshaped",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEhBZXV2RXRxS1l2c25yZE10UVJ6YkFsb0w0VklSZUxGcnZhMXJDcGE1cXJmcEVvUkhtVmtIOUxFWElOTHJLMnh6NWswREcwRlVfV180d2E0bFF1ZU8zRmRfcmVtR1VCOGFndjRKYnNnNTZidWRwdml3d0dILXVOaFRCVS0yMTJnYkF2cjdxcnRUN0tLamVJTHpzalpRYmNSWjFGZ3p3U2k1S0lYb3h6X1IwTUpvejlqNFdPM2d0UGltZw?oc=5",
-      "time": "28.11.2026 12:19",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie JPMorgan: analytici zhoršují hodnocení, což může zvýšit prodejní tlak.",
-      "source": "ad-hoc-news.de"
     }
   ]
 }
