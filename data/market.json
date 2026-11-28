@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:53:52.706393+00:00",
+  "updated_at": "2026-11-28T19:57:07.206972+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15749,6 +15749,24 @@
   "news": [
     {
       "company": "NVIDIA",
+      "title": "Democrats probe Trump ahead of Nvidia CEO testimony before Congress",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelNSb19vRnMwZW5laWNnbTdZOTN6cWlSRnhtTjhjQnczNTdkTTI3bmFOTHVFRVZKMzhoMElrVUlLSHl5VTFzR0ZQcDBEQU5teVlaUEFRWWZCcHRxRlg5TGZFUWFUUkllVmlQQ0J1SUJ2T0J2Zk92RnJ0VHhKRFZBM25CZDRVWW5hRldnQ0hOWTF5aWx2aGs4b094eHJPOG52RWthVWZSYw?oc=5",
+      "time": "28.11.2026 20:44",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "The Black Chronicle"
+    },
+    {
+      "company": "Micron Technology",
+      "title": "Hedge Funds Boost Micron Stakes Amid Chip Selloff",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTUxQk9VN0pDVmpNb1NIenI1NlFBdVBJSU1HS1FpR181UWFVdjVZMVAxS1RIMDl0WkdJYTVsb0txVjRpUTgtWG1zVHRwMmNJbTdxYU80R2hnOVBUZ3VXTEQyX1IxVHE5RzRLZmsyaE9mQVl4TWhnWTNYYm04cnUtRDdNa3hDN0FuUWl3Wm9VOGlGclk?oc=5",
+      "time": "28.11.2026 20:03",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Micron Technology: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Wisevoter"
+    },
+    {
+      "company": "NVIDIA",
       "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
       "url": "https://www.fool.com/investing/2026/11/28/2-stocks-to-buy-in-the-ai-chip-stock-sell-off-and-hold-for-5-years/",
       "time": "28.11.2026 19:20",
@@ -15775,13 +15793,13 @@
       "source": "Motley Fool"
     },
     {
-      "company": "Amazon",
-      "title": "Amazon outage forces websites offline",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1RFVUdBamx3bXVDVzhLWEs4OHkzQ0owQ2ludWszVkV4NDRKc3plTE03a0JJRTdFWWgxS1AzT005bktpT2JJa2ZHREc5Wmp5OEhFSkJoMjBtZTFsSFBsV2o3S3RQeTMtbW9XYm1uR0RtaUF2VFBPWWhBb3BsYVQxLVROZXYxdjEx?oc=5",
-      "time": "28.11.2026 17:14",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Amazon: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Yeni Safak English"
+      "company": "Microsoft",
+      "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+      "time": "28.11.2026 17:49",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "Yahoo Tech"
     },
     {
       "company": "Microsoft",
@@ -15809,15 +15827,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "24/7 Wall St."
-    },
-    {
-      "company": "Microsoft",
-      "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
-      "time": "28.11.2026 16:37",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
-      "source": "Yahoo Tech"
     },
     {
       "company": "SAP",
@@ -15929,6 +15938,15 @@
     },
     {
       "company": "JPMorgan",
+      "title": "Nestle stock: JPMorgan keeps Buy rating, CHF100 target",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2xrckNtOG9jMG9ZOWk4cXVWb1ZzcjBlOW0zNEVLMkItSzRndWRPRGRmdmlCbkRJQWNIZzlGSnkyV0VOb2p5bUV1RmFnZ1FUeFJybFFVZUdseG8tTDc0TXBJMXdQY0c3M2tpZDlhek1BZkgtOFctblZnQVd5NUsxeHJQcFRoT1E3N2VIYjVjYmNtdmtic1F5QVhueFVkRXNaLU5yZXNDdldkRVo4UXE1cnVmMVA2Zw?oc=5",
+      "time": "28.11.2026 11:55",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie JPMorgan: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
+      "source": "ad-hoc-news.de"
+    },
+    {
+      "company": "JPMorgan",
       "title": "Henkel stock: JPMorgan keeps Sell rating despite higher target",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWRLT3MxUi1MamEwTFhmZ2pLcEVCbThfZmRWWmhCdmdFOUdYS2NBd0owdXB4WmFEYnM5T1gtSG9oX2FZcU1lLUMzbGhEMVlmNVJBUjVGUFV4LWRRTXN0R3dia3lqbExDdHJPdWZPSmVfd0I4NWc4NTFnZ0Joa2liVkxsMFA0Z2ktWXZzQ0E2SGtpcy0tcExiVUxLOENHM0wyeU0xeXVKU0JtM3pYRWNURXhGNGt3dU9xUV94NlNXbzhXdw?oc=5",
       "time": "28.11.2026 11:53",
@@ -15943,24 +15961,6 @@
       "time": "28.11.2026 11:31",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie UniCredit: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "ad-hoc-news.de"
-    },
-    {
-      "company": "Micron Technology",
-      "title": "Micron stock: UBS cuts target to USD 1,100, keeps Buy rating",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWFJkYTIyUDBuNjdNcDhEM1NiWExVelJZMWhZUUxRcFItbE5jdTZjQ2cydWllZUExTHpOWmtBNzJ2amlfWXFFbUREM3ZrT3I2bnBQNVUzTkstUl9Hcm83bkx0b3FSUEpDbUpZMGg2VVBQMDBuQ3hIUThYRU1IWG1xVGZUcTM1MFp3UUNiTDFpU21ET2Q2SkNWa0dSblg5OXRJUUJ1cHdfUDlIQUUyOXJNYV9EZU9uOVBNY1VybGJ3?oc=5",
-      "time": "28.11.2026 11:21",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Micron Technology: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
-      "source": "ad-hoc-news.de"
-    },
-    {
-      "company": "Alphabet",
-      "title": "Alphabet stock faces $146 million Malaysia lawsuits over YouTube content",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdXRYUGI5Qld3eDFjU25WUlpnWFVfMU9EZHdoX1pJSS1RWUF4aEdGQ1JTOU1IUkx2VkRBRGxfNG85TTduLTJEdTJKdzVLNmpjRmNBdUgtS1owV3F6UzJCeHFLdUJ2R0hkTWRKcEZxSE9LSERaTUlpVHpqQTFxYkhCYkhHQ293X25jNFg3TEw5aHB4eDdzQU9TWjVLRXBLUlZKOVJYS0o4ZkthNHowSVdJeWVYV2FTR1ZidlNiTXlRZmRWTnlPd2RqMG0xMFRvclk?oc=5",
-      "time": "28.11.2026 11:13",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "ad-hoc-news.de"
     }
   ]
