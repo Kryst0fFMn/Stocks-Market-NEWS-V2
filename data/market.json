@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:53:29.505325+00:00",
+  "updated_at": "2026-11-28T15:50:52.111728+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15748,6 +15748,42 @@
   ],
   "news": [
     {
+      "company": "Oracle",
+      "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+      "time": "28.11.2026 16:37",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Oracle je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "Yahoo Tech"
+    },
+    {
+      "company": "SAP",
+      "title": "SAP weighs 10,000 job cuts again in brutal 2026 AI tech layoff cycle",
+      "url": "https://www.thestreet.com/employment/sap-10000-job-cuts-ai-restructuring",
+      "time": "28.11.2026 16:37",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie SAP je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "TheStreet"
+    },
+    {
+      "company": "UniCredit",
+      "title": "Commerzbank Wraps Up €1.2 Billion Buyback as UniCredit Closes In on Board Control",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZWFrRW1UZjVpZXF2d0NPYkUyWVN2eUs5cnp3cXdhLWdtdVM1ZFZDTGI4bV9Jc2paaGl0NXdHM0hXdDFGS2JlblN6TVhaWjljVGlUT0NDbjlMRkw1WTZJR0VYZjFGNVhVMjZ1d0F2bU9mOTVDOU9RbkdFNGlLUXE5S1dGMVFYZUdZaXBfaXZUdUpJY3BRSVd2XzlRYXNCM0NQa3J5LTF6WmM3OVV3STk3Y21BQ2RjLUhOb1BxMXNuNlU5Z1dyNV8yR2NJZ1Z2Ymd2MnFkRlI3ZllDQ2tHaUlVT0dqa1loNDQ?oc=5",
+      "time": "28.11.2026 16:13",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie UniCredit: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "ad-hoc-news.de"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "The 3 Best Quantum Computing Stocks to Buy in the Tech Sell-Off",
+      "url": "https://www.fool.com/investing/2026/11/28/the-3-best-quantum-computing-stocks-to-buy-in-the-tech-sell-off/",
+      "time": "28.11.2026 15:57",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Motley Fool"
+    },
+    {
       "company": "AMD",
       "title": "AI Earnings Week to Test Growth Premiums After Broad Selloff",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUlQb3phamlzb1VUV3FTVmZfdlEwa29aUW9MQzVSRTIxZDNlUVN5aE5UWkEtQ0VMNGJwQ0h0ZmlOWEtMNkhCMTdYVEhNckNKNWxHOVRkSzAzcHlwTnZiaVZySThJT1hkNGpSVGd0cG5OdjRoUnk2eEk4eDhNZHlJV0xmbmlGQi10dXBtUmkxeHk4NkJ2WVFBN1M5MkxicTBzblloY1p5OWt2RzNzOXdkMg?oc=5",
@@ -15820,13 +15856,22 @@
       "source": "Bona Magazine"
     },
     {
-      "company": "NVIDIA",
+      "company": "Anthropic",
       "title": "A.I. Outrage: Nvidia CEO Reinstated, Anthropic Goes Public, Service Outages. What You Need to Know",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTNXpHc253OV9ZbVJKQmhIc21rREowcF91b25lTXZEdlE2S2k3UWpfNUEwZ0x0aDcyVXZLb1VmVy03UFl2dU56RkRjc0NHWC12dTlvaFMxOU5jVjNWYXQ40gFcQVVfeXFMUHlhYk9ORnFna0ZkZXdpSjBlN2xnY0ltY1BZWlg2blFnSTZOUHJuT1FhdGZ1ZTlGM21jUDFWNXlRU1FpOVBhbDdLQUlmcVhTcUxmTmpiTWJYUHFUYnU?oc=5",
       "time": "28.11.2026 12:20",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "impact": "Může vést k poklesu ceny akcie Anthropic: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
       "source": "Modern Ghana"
+    },
+    {
+      "company": "JPMorgan",
+      "title": "Puma stock: JPMorgan downgrades rating as markets are reshaped",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEhBZXV2RXRxS1l2c25yZE10UVJ6YkFsb0w0VklSZUxGcnZhMXJDcGE1cXJmcEVvUkhtVmtIOUxFWElOTHJLMnh6NWswREcwRlVfV180d2E0bFF1ZU8zRmRfcmVtR1VCOGFndjRKYnNnNTZidWRwdml3d0dILXVOaFRCVS0yMTJnYkF2cjdxcnRUN0tLamVJTHpzalpRYmNSWjFGZ3p3U2k1S0lYb3h6X1IwTUpvejlqNFdPM2d0UGltZw?oc=5",
+      "time": "28.11.2026 12:19",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie JPMorgan: analytici zhoršují hodnocení, což může zvýšit prodejní tlak.",
+      "source": "ad-hoc-news.de"
     },
     {
       "company": "JPMorgan",
@@ -15865,6 +15910,15 @@
       "source": "ad-hoc-news.de"
     },
     {
+      "company": "Alphabet",
+      "title": "Alphabet stock faces $146 million Malaysia lawsuits over YouTube content",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdXRYUGI5Qld3eDFjU25WUlpnWFVfMU9EZHdoX1pJSS1RWUF4aEdGQ1JTOU1IUkx2VkRBRGxfNG85TTduLTJEdTJKdzVLNmpjRmNBdUgtS1owV3F6UzJCeHFLdUJ2R0hkTWRKcEZxSE9LSERaTUlpVHpqQTFxYkhCYkhHQ293X25jNFg3TEw5aHB4eDdzQU9TWjVLRXBLUlZKOVJYS0o4ZkthNHowSVdJeWVYV2FTR1ZidlNiTXlRZmRWTnlPd2RqMG0xMFRvclk?oc=5",
+      "time": "28.11.2026 11:13",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "ad-hoc-news.de"
+    },
+    {
       "company": "Micron Technology",
       "title": "Micron shares drop 39% despite record earnings amid AI and memory price concerns",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnJLSnA0SzBfNjJQTmhYZnVwLWhXVEpGSWtYWUZNQVlTWlRfczR6TjdLUXBCWm9hTjRkUjZxdGo3R2s0a2phN0xvUjhIRDhkWnhXM1pwMnVuOV90R08tMVNfT3VyelhxX1NKelZRNS03blE4NFlXRHVqZWFfYUg2WXB0ckpITkpQQmk4alk1TE16WnRuSjlWMHp6ZXQ?oc=5",
@@ -15872,15 +15926,6 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Micron Technology: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
       "source": "Pluang"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia's 40% Plunge Wipes Out approximately $2 Trillion; What's Next for Markets on Monday",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sUWFUSU81QjJjbnF6T2tIRHB4VW5yck5QWGJ5QUY2ZDNEQmp5U0p1VXhuUlI3RkRPbHItSUhXTWNfMnp3cU8xV0k5Z3Z5YUc2QU12Z003bERwV2dnQWJNbWc1ejV4ZURkY29JMTkxS3EzbnRJeXc?oc=5",
-      "time": "28.11.2026 10:25",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "BigGo Finance"
     },
     {
       "company": "Meta",
@@ -15893,29 +15938,11 @@
     },
     {
       "company": "Oracle",
-      "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
-      "time": "28.11.2026 09:41",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Oracle je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
-      "source": "Yahoo Tech"
-    },
-    {
-      "company": "Oracle",
       "title": "Oracle (ORCL) Rebounds After Thanksgiving Sell-Off, Caught Between Record Debt and Explosive AI Cloud Growth",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeGpUcEl5VXhnampVM0NxWlBvdzliQlYyTnhfS29KbWtaX3NsT1prc1dLUWtjeXRtYkFwTG8zVXJFZ254RjA4N0VGMVl4T0JKbXllbFBDVnNDZTZQN1NyNTNadDhtSGNBaWVsb3FiM002ZnliTjZ3YzRWWWxFLXNrMDFTSWN1TTJubHZzcnZEanRGUGxMNWdzVHIxOFByWmI0dWd3WXNRWTUyZVFkenpJb3UxTklHNElRellhaTlZZlhhYTBTS2x6clZkUHVnc2NuZURUYlc1YmFxbGdyXzNNb0pn?oc=5",
       "time": "28.11.2026 09:22",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Oracle: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "FXLeaders"
-    },
-    {
-      "company": "Tesla",
-      "title": "SpaceX Below $135 IPO Price as All-Stock Tesla Merger Talks Advance Ahead of December 3 Meeting",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUWhhUzFLLTF0R25RaFAtbWlHeU9fQkJUcE1LbHg0LUhOalBHMXBUbFVLb3pHRl96SmdZaXlsNklrUHl1VVo2T2FmZ3NyaEFnMnFnUmdMV3BIcFlzUG8ySllzYmFKUEZ6Y1Qzck41OHpGWm9YSllqYllQOVZ3ZnE0VnBwLUt5cHhTMWUyT1M4N25jUXkwa2FkNGlaTzhjU1B2TXdmd3ExZlV0cnRqUFlMOFZHVEhNT05aRENCR0NLX0duekJxWTBiWmpaQ3otUG9VVkM0?oc=5",
-      "time": "28.11.2026 09:17",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "FXLeaders"
     },
     {
@@ -15935,33 +15962,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Tesla: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "The Motley Fool"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Key facts: NVIDIA revenue surges; shares fall; rating on negative watch",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb25UUGZFM1RZY2U0R0IwU0p2Z1lSeG1RX0xXQzlZajZqTHNJaEJXcjdCUWhfdTNMNXJ6Q1NyVi1kM0ozQjVFMjNtMV96bkFEb0NqaWF1NzFSclBBNmpTbTgtQWZuUnBXTmI3cFJtWG93bEhTSjlmbi00Vll0Y3J3RTZvWjNiVzBmcEhRRXRQSkQwQk50OHlJUUg4NWQ3VEhBYW9EV2dUV0pNLU9yY1lidDNMR29BelZzTWcwZU9OR1JnR3YtM2EtUllB?oc=5",
-      "time": "28.11.2026 09:00",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie NVIDIA: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "TradingView"
-    },
-    {
-      "company": "Broadcom",
-      "title": "Micron Trades at “Two and a Half Times EBITDA.” Its Buyback Window Opens December 9",
-      "url": "https://www.tikr.com/blog/micron-trades-at-two-and-a-half-times-ebitda-its-buyback-window-opens-december-9?ref=yahoofinance&tlnk=yf-261128-pg4c6xj9",
-      "time": "28.11.2026 07:33",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Broadcom: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "TIKR"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta Stock Price Jumps 3.13% to $628.96 on Two-Day Rally",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSXlUYnh1WXc3VUVza1dDSm1PejhUUG5aSU5lZDVtcnlYSWhIeU8tTnhYUjhIVThGbzktOFlRMzNqVWdtWFhaSkozS0ZsanRwSXpSX1JCZjNLMWxCUFpNMnNlejd6aHJUYTR1elFfUFVaY0dVSlJmRXNXdmMzX09iUHY1M2pzY01aRXdrNWQweFA?oc=5",
-      "time": "28.11.2026 06:30",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Meta: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "JournalArta"
     }
   ]
 }
