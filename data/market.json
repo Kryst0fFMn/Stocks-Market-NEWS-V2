@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:55:29.212710+00:00",
+  "updated_at": "2026-11-29T19:58:20.433930+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15748,6 +15748,15 @@
   ],
   "news": [
     {
+      "company": "NVIDIA",
+      "title": "Here's Where Most of Disney's 2026 Profit Growth Came From (Supporting a 33% Dividend Increase This Year)",
+      "url": "https://www.fool.com/investing/2026/11/29/heres-where-most-of-disneys-2026-profit-growth-came-from-supporting-a-33-dividend-increase-this-year/",
+      "time": "29.11.2026 20:43",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie NVIDIA: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "Motley Fool"
+    },
+    {
       "company": "Verizon",
       "title": "Verizon eyes a $6B acquisition of Fidium",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcm1wd25yUFgxSUxQelhpZGZqRjFrWE0tQm9DN0NMcVBkTHBJb1ZUVWRwSGFrb3hESVdSNHRCbmZFN1dCR3BVMW5XNzRVTmRmMklIUjlXZmd6VkZuZVdRRHl4RjdpdzZpUG1EZlVlbHp5YW0xSWpyeV82WG9KUUVmNmdqZGpnVkc0aW5mb0ZMMk1WUW83?oc=5",
@@ -15766,6 +15775,15 @@
       "source": "Simply Wall St."
     },
     {
+      "company": "NVIDIA",
+      "title": "Sen. Chris Van Hollen seeks probe of Nvidia CEO’s role in Trump’s China chip export policy",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ma3pOdS10Z0RXekdXX1hzeTV2UWRHVDJ0QjhQdzJWLTZpYXRWRkdOd0w0SU9RTG5RaHlBLTJpUTFpNEdmSFdhXzVUYUczSWR1NEE?oc=5",
+      "time": "29.11.2026 19:03",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Digg"
+    },
+    {
       "company": "Microsoft",
       "title": "Substack reportedly ended Microsoft acquisition talks. Beehiiv called in a banker",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5sdl81eXBOOWhpQUlyWFhuRXV1Z0NSS2g4dE9yVTluLUt4RC1ObUt4SEJzSVh4ZXFkbERuX0lyMGNhai11?oc=5",
@@ -15776,21 +15794,21 @@
     },
     {
       "company": "NVIDIA",
-      "title": "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027",
-      "url": "https://www.fool.com/investing/2026/11/29/market-sell-off-3-bargain-stocks-id-buy-before-2027/",
-      "time": "29.11.2026 18:47",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Motley Fool"
-    },
-    {
-      "company": "NVIDIA",
       "title": "Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVRLZ2E1dldHbjJfYW5heENIZ0c4TkhmT3JTTHNvekdMaXNfMTNKWFNxMnppT21LSG9qbTRWQkFCMUZhOWw1OHhER1ViMXdvck5pYTNTX2ZNNkhPRUdQdnF4SFZleERoMUcyamV0OTF6d3BITGFmbHVfeGJLZl9qNG44eVJ3UmNweWp0UDJRUHdlV3ljOTBBXzFoZnByNktteklLdnhSWVF2NHROVUZ4eU5PZ2lYYl9ZeVo0?oc=5",
       "time": "29.11.2026 18:17",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Washington Times"
+    },
+    {
+      "company": "Netflix",
+      "title": "CZ Eyes Netflix Lawsuit, Admits Lapse Before $6.34B Hack",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZkxzOTlSYTdNZ3p3S09yd2t1Nk1zRm0xMTVmTmhLRzA3N1VMRVVwcEVjTkFtZ1RKM1VBSm9hYnAwMTFTMDdlWktaUk1sZk02Y3hPZ2FvWjRXUkpvMTF5QUVHZkFnSldycTBHNjd6WW1vbFgzTkN6LXdlcGI2djJBVEJDMmNoZGRsV1lhOGs2MDdwSWs?oc=5",
+      "time": "29.11.2026 17:54",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Netflix: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "FinanceFeeds"
     },
     {
       "company": "Verizon",
@@ -15809,15 +15827,6 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
       "source": "ad-hoc-news.de"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
-      "time": "29.11.2026 16:40",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "INDIA New England News"
     },
     {
       "company": "Broadcom",
@@ -15874,15 +15883,6 @@
       "source": "Bloomberg"
     },
     {
-      "company": "Toyota",
-      "title": "Man Wants To Buy 2026 Toyota For His Sister-In-Law. Then He Realizes He Could Get Sued—So He Finds A Creative Loophole",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tR0RVelloQ1ZocU53clA1UjNURTlCLUlSZ2NzNnJTU3hmUmFrb0ozVUZNZ3hMLXBjTkRiaHM5bDZwZ19zY19zWVZfQnpTQTNpNUNGcHlpdmFtdl84T2RZV2hGUjdlb3BR?oc=5",
-      "time": "29.11.2026 14:02",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Toyota: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Motor1.com"
-    },
-    {
       "company": "Verizon",
       "title": "Verizon eyes $6B acquisition of broadband provider Fidium",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWxuUEs1d3Awa0ZpVjdyWHJyY05BNXM4YVlxNExmMTVXZFdqVEIwaUN6cE1tcWE1Nk1ZX1JaWUZidWlrM2diT2l5T19WZW9kWnZ1LURvcFhOSm01cjVwUGNMN1dhc3pfQ0ZUQ3gyWVVNTWtrV01aVk5qZHFwQ292TDg3VElmcmQydnE2MU5wZzB1Ylo2QlM5VGE4dHZfbDB3bEJ3U0VlZw?oc=5",
@@ -15919,15 +15919,6 @@
       "source": "CEO Economy"
     },
     {
-      "company": "NVIDIA",
-      "title": "GOP, Trump on course to clash over chip export controls",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW_SAYIBQVVfeXFMT1ZEZXkwMjR2QTF5RzIzTkUxWl9HdU9fWjhlUzBaSHdRdC1yR2tSQ0Z0TjR6MnZjejlzblZvUlJYclFKWVg4WDJ3WjEzR3FLdWNrcVBfcDI0YzZEQXgtWWRHWlFiOFkwanlybG5FdUdORklCNWRMT3UxWWlXaW94NW5LQQ?oc=5",
-      "time": "29.11.2026 12:00",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "The Hill"
-    },
-    {
       "company": "Tesla",
       "title": "Tesla closes at $400 as Tesla and SpaceX directors open merger talks; no deal yet",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTUhnUExxc0VWdV82ZFJFMl9fSnhQQWpyMHdqc2RLR2wyNnFEY284cXNfZ09QT0RfbGxZOHVUNnd2dVgzNXEwY2ZHREF1QmVvSkNTRFd6czRRWHkxVURNRjdZUlRlRS1HcXFVUDkzeFdZQkxMeXVYVEoybEh6clpUdEJ3anFIdw?oc=5",
@@ -15962,6 +15953,15 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie SAP je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
       "source": "jeevanutsahnews.in"
+    },
+    {
+      "company": "ASML",
+      "title": "ASML's December Reckoning: Congress, China Servicing and the Buyback That Won't Move the Needle",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUXY5c05kbDVwdjhKZDExSEZHQm5KOFF4eVdqOG1EeHNXeWQ0VFlya2JUUThYYWxGNFBIQXhab3pXdzhZQUxNNW05NFdEWXFBWll0Q3JXVk1IakZQcnQwYXNYeHBjQ1owdEF6Vkd6eS1jZlNwQ29UUm0zQkhpZ1V6SVBzbUI1eERwTklOWF9rNVFUX2lNNWxvbWFrT3g0bFphTE5IM2l5enlfX3ExcG1RMkpvN3laelFza1R3emlJUjI0dWllUzVUX0dxemxESVFLZFdvNTNHbHdkRVBnLWZDMUdYM2dMTlNSMWUtMmZMZ1VZNmU2QWRJQw?oc=5",
+      "time": "29.11.2026 09:12",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "ad-hoc-news.de"
     }
   ]
 }
