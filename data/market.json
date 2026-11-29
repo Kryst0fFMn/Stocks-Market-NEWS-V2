@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:52:06.352312+00:00",
+  "updated_at": "2026-11-29T17:49:52.251452+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15746,6 +15746,24 @@
   ],
   "news": [
     {
+      "company": "NVIDIA",
+      "title": "Nvidia’s Board Said It “Does Not Intend to Reinstate Jensen” Days Before It Did. Here’s the Lawsuit Risk",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZExUbTREcFJjdS1GbVNHaE0yeHpITWdiSExBTC1NOUxDWlo5SEZZeVUwaGs5U2R5VHlsNTIxRHFWdGhuTnhTemNwU2dPUzVxRHFDdVk3TnMzVWpvSE5PTF9PaDJselFuM3pVT2l5bU9vT1NZVWVoNmx6QlZTN2lnbWoxaFl0cEJHQXZEYTMxWGlpWFhQT1RBNHRqYzVTVkp0RXNYZkhyLWFBMExPUDU2aFdKakVQeGE4WjQwTGdKRlZocHBKcmtubU5sWEtNSVNCMnpubnpZRkIwcnRwVHBOZ0tMc2pvSnZxa0J6RzNHWktvRUJLMEIwY1ZB?oc=5",
+      "time": "29.11.2026 18:33",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "TIKR.com"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived?",
+      "url": "https://247wallst.com/investing/2026/11/29/ionq-revenue-surges-336-has-the-quantum-computing-revolution-arrived/",
+      "time": "29.11.2026 18:05",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie NVIDIA: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "24/7 Wall St."
+    },
+    {
       "company": "Verizon",
       "title": "Verizon shares rise mid-single digits; investor adds $1420 income on strong earnings and outlook",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLbGVnbG9wY2w5RGNlVTlveDRicEFsQW5sT2hPTFRGVXFiRXNTYzBjUjBGaTBNSTFyamJJVnA5YU1lbmZBUG1zVEVJRGpYYWpPTzV3VDJYS2gyMENNRFJuLUJYSzJCd25nMnVVTWpHOVk4cjN6R1dzRy1keGY?oc=5",
@@ -15753,6 +15771,15 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Verizon: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
       "source": "Pluang"
+    },
+    {
+      "company": "ASML",
+      "title": "ASML's Buyback Keeps Running While The Hague Plays a Two-Track Game on the MATCH Act",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTE5Pd2hocjBlU2NTTEpJNGducXVSUURvUGozMGlRU0dVd01aNDJNOWcxa0hYYVJtb0xZM2ZITjlIMDBPSlhPT0N4ZUxRaTRnWE5qYnZCajNySnBHOGRiYU1IWUl1ZW9EdVJWeWg4U0RUaXJqTW1IT1F3V2tXc3haWU5BLWh5Y3ZTQy11MS1tcUNMcjdocFVUeVo5UUZ4aHZVVmE4OWt4bFU5ZVRwX25lZ1lnVHBUMTVfQWZqdjZsNnZPS2ZFaWRPQ2RwOGlUYmZjYXNPZXpYVTdja2tPOHhMX1NJdEt2cnNlVTgyMA?oc=5",
+      "time": "29.11.2026 16:53",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "ad-hoc-news.de"
     },
     {
       "company": "Broadcom",
@@ -15818,6 +15845,15 @@
       "source": "Bloomberg"
     },
     {
+      "company": "Toyota",
+      "title": "Man Wants To Buy 2026 Toyota For His Sister-In-Law. Then He Realizes He Could Get Sued—So He Finds A Creative Loophole",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tR0RVelloQ1ZocU53clA1UjNURTlCLUlSZ2NzNnJTU3hmUmFrb0ozVUZNZ3hMLXBjTkRiaHM5bDZwZ19zY19zWVZfQnpTQTNpNUNGcHlpdmFtdl84T2RZV2hGUjdlb3BR?oc=5",
+      "time": "29.11.2026 14:02",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Toyota: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Motor1.com"
+    },
+    {
       "company": "Verizon",
       "title": "Verizon eyes $6B acquisition of broadband provider Fidium",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWxuUEs1d3Awa0ZpVjdyWHJyY05BNXM4YVlxNExmMTVXZFdqVEIwaUN6cE1tcWE1Nk1ZX1JaWUZidWlrM2diT2l5T19WZW9kWnZ1LURvcFhOSm01cjVwUGNMN1dhc3pfQ0ZUQ3gyWVVNTWtrV01aVk5qZHFwQ292TDg3VElmcmQydnE2MU5wZzB1Ylo2QlM5VGE4dHZfbDB3bEJ3U0VlZw?oc=5",
@@ -15864,7 +15900,7 @@
     },
     {
       "company": "Tesla",
-      "title": "Tesla closes at $400 as SpaceX and Tesla directors open merger talks, with no deal yet in sight",
+      "title": "Tesla closes at $400 as Tesla and SpaceX directors open merger talks; no deal yet",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTUhnUExxc0VWdV82ZFJFMl9fSnhQQWpyMHdqc2RLR2wyNnFEY284cXNfZ09QT0RfbGxZOHVUNnd2dVgzNXEwY2ZHREF1QmVvSkNTRFd6czRRWHkxVURNRjdZUlRlRS1HcXFVUDkzeFdZQkxMeXVYVEoybEh6clpUdEJ3anFIdw?oc=5",
       "time": "29.11.2026 11:54",
       "direction": "mixed",
@@ -15879,6 +15915,15 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie UniCredit: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
       "source": "ad-hoc-news.de"
+    },
+    {
+      "company": "SAP",
+      "title": "SAP Job Cuts: 10,000 at Risk",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qMVBmQk00a3JEdTVDXzdSeFlFSVZSV2VBb0pNbVV3MXhuS3dOWnJHc0FFWU1CLUJPbjQ5cnBpbXNQeEtPcVloWXFYTnpFMlJYMHlwanZkV0Qwb2lWU2xzc1FzNkFTYzVzbkltYU5acWR5djk4d1Bncg?oc=5",
+      "time": "29.11.2026 10:08",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie SAP je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "jeevanutsahnews.in"
     },
     {
       "company": "ASML",
@@ -15915,51 +15960,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Micron Technology: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "CEOWORLD magazine"
-    },
-    {
-      "company": "Toyota",
-      "title": "Toyota's Truck Engine Recall Just Expanded",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOWxDeDBYd3lNNFd3M3BjeXJweVZEMm9qS29VOFBTRGtPSGxlQ1dzcFFXdTRlSmdGWmM1MXhpZU9ZMTg2eHNPM0hnRjZLTWpUcHpVaUdIRkdDSVVqTmhQajFEQk10OWEyOW93LUFIREhfOXduQUdmT21lWXNCTGlyc0V6MFB2Zw?oc=5",
-      "time": "29.11.2026 06:04",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Toyota: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
-      "source": "Motor1.com"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
-      "url": "https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/",
-      "time": "29.11.2026 05:23",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Apple: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "24/7 Wall St."
-    },
-    {
-      "company": "Apple",
-      "title": "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake",
-      "url": "https://www.tikr.com/blog/openai-countersues-apple-saying-it-pushed-suppliers-to-shun-its-jony-ive-devices-heres-whats-at-stake?ref=yahoofinance&tlnk=yf-261129-3284fwwp",
-      "time": "29.11.2026 05:12",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Apple: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "TIKR"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft 365 outage cause: how the failure spread",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVhBcG1vM0NkLUtHdHQtcTFwUVZ0eGYyODIycFpCRWJOMEtZdzlQZ0xaOFpxaGprT2xtX0lGMU93eEVIM3h5dERSQkFmWFgzOUlfS2E2RC1RRmNsdmk4WkdlSHl5YkgtemdxQTJHN2xsTVF0cEdHOFAtTkI2STRwOWZiczRDLWJRYUI5YQ?oc=5",
-      "time": "29.11.2026 03:31",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "NeoTeo"
-    },
-    {
-      "company": "Anthropic",
-      "title": "After a 65% Single-Quarter NAV Plunge, 25-Year-Old 'AI Stock Oracle' Issues 167-Page Letter: AI Revenue to Top $1 Trillion Next Year, Roughly 400 S&P 500 Companies Will Go to Zero",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12XzVHTklvbVQ2bjFRZ3R6eUFvdE5lM0RkeVF5VG1FaTEzbnplNGM2cG1XSjhNTFdQMkExX0cwcHUxRXI1ZGtYaWZ5RjZZcnZ1S0JZM3RUSXF2VUVwZnRUdHNNRW5xdjZOYlRHYU1yVjUtQ2F1THc?oc=5",
-      "time": "29.11.2026 03:25",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Anthropic: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "BigGo Finance"
     }
   ]
 }
