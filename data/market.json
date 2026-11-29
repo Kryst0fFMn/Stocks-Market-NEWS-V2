@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:46:23.754482+00:00",
+  "updated_at": "2026-11-29T08:39:18.040247+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15748,6 +15748,24 @@
   ],
   "news": [
     {
+      "company": "ASML",
+      "title": "ASML's December Reckoning: Congress, China Servicing and the Buyback That Won't Move the Needle",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUXY5c05kbDVwdjhKZDExSEZHQm5KOFF4eVdqOG1EeHNXeWQ0VFlya2JUUThYYWxGNFBIQXhab3pXdzhZQUxNNW05NFdEWXFBWll0Q3JXVk1IakZQcnQwYXNYeHBjQ1owdEF6Vkd6eS1jZlNwQ29UUm0zQkhpZ1V6SVBzbUI1eERwTklOWF9rNVFUX2lNNWxvbWFrT3g0bFphTE5IM2l5enlfX3ExcG1RMkpvN3laelFza1R3emlJUjI0dWllUzVUX0dxemxESVFLZFdvNTNHbHdkRVBnLWZDMUdYM2dMTlNSMWUtMmZMZ1VZNmU2QWRJQw?oc=5",
+      "time": "29.11.2026 09:12",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "ad-hoc-news.de"
+    },
+    {
+      "company": "Verizon",
+      "title": "Verizon in Talks to Acquire Fidium in $6 Billion Deal as Telecom Giant Targets 50 Million Homes and Busin",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORDJUcV9SVS0xekd4WkphOXZjdndheEhETloyQlBOUURTdGhoMi1jQkpxRTIzX1M4dThuVTFZRWdsaVRwdHlwS0JmRWRmWkx4TVgxeUdldlB5RHBHOHFQN1FtU21uQXB3UDRHbVFmVDZialpFdnpoVHZBZmVMSUszOVJuUDFfOU4tRHNwQTR6OUNRbm41czgyYzNISDdBcEdVaHh4Y01zXzlCVmNidEt6RTJMOHVoclg3QW5SblNoMmd6SEJXZHlINUc0aTFsQnc1Ym5YRlcweGxhbGJlSTBZTnZGclM0Smt5Z0c4UTRJVFNJQWdyNVR2QXJ4WFFLdw?oc=5",
+      "time": "29.11.2026 09:05",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Verizon je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Benzinga"
+    },
+    {
       "company": "Broadcom",
       "title": "Broadcom (AVGO) Stock Price Prediction: Selloff Tests Support as Analysts Stay Constructive",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2Y1czA0WG9rUE1nN0F6MWxFOHZQalhtUUQzYUVBR25xQkJ2aFJ1bkRMcmlIbEhfYVNjbUZGVjBjUUY5enN4M2cwaXFSS2xfcWhIbHY5eDg5Skt5ZVRwcEk1UnZWR2dsOU5YY0NYRGdtY1JmYzBUUmNHWGFTcE1RM1p5MEExbmc1bW10VTZIUUR2ODlhaEtRU2xhcWs3ZEU?oc=5",
@@ -15757,6 +15775,24 @@
       "source": "Blockchain News"
     },
     {
+      "company": "Microsoft",
+      "title": "Microsoft launches ‘Code Red’ drive after historic outage exposes engineering flaws",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnpYRWNxd3ZIc25xTmwtMkVqc0dkNzlWdTZlMWtwcGw5eGZWRXVncVBzeVk0Q2J1WnVhSWhOWlR6VC1KU2xtWlBvT1psaGJVQXZQZkZuTkVqbXNIZGM5cF9yekFRMWF3OGFxMjAwenBSVlU1ZmUxS2xnY0JSMkxhYUFqNXE4NGQ2Rk1CRV9zbGNjb2hlbHYxX1BvRnlCU1NISTVqYXhNM3ViX2ZSbXI4M1BCN3p1aGc?oc=5",
+      "time": "29.11.2026 07:00",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "Cyprus Mail"
+    },
+    {
+      "company": "Toyota",
+      "title": "Toyota's Truck Engine Recall Just Expanded",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOWxDeDBYd3lNNFd3M3BjeXJweVZEMm9qS29VOFBTRGtPSGxlQ1dzcFFXdTRlSmdGWmM1MXhpZU9ZMTg2eHNPM0hnRjZLTWpUcHpVaUdIRkdDSVVqTmhQajFEQk10OWEyOW93LUFIREhfOXduQUdmT21lWXNCTGlyc0V6MFB2Zw?oc=5",
+      "time": "29.11.2026 06:04",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Toyota: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "Motor1.com"
+    },
+    {
       "company": "Apple",
       "title": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
       "url": "https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/",
@@ -15764,6 +15800,15 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Apple: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "24/7 Wall St."
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft outage raises uncomfortable questions about business reliance on Big Tech",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVkwY0VXckx4clllNllTVXRYNHYtY1lTbFFicjF1RzZjMV9pWVVoeV9YOFhZdkhjOW9SNllPbVRITDhpVE1CeG9rNjZJM1ExTkxwQ3pydFUyYk1IS3Z3Q2oxVTdHZjdvYUphRHhzX2ZJdHhBLWRqck9wRUVYeEZGVHFfaHVabXhvVHdNYWdzS21WZU9yVGRXQkVyWUZBMW1fek8yTHNpVndpWEk2VUJWWldicHR1YXVzTHRRTlBwajZNaUxnTTBtNGVR?oc=5",
+      "time": "29.11.2026 03:54",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "IOL"
     },
     {
       "company": "Microsoft",
@@ -15784,21 +15829,12 @@
       "source": "BigGo Finance"
     },
     {
-      "company": "AMD",
-      "title": "AMD's Post-Holiday Bounce Meets a Full Plate of Filings, Downgrades and China Questions",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQ1l5bllYSnhWekNySDV1SWstQjFTQkJiNnA2aWhnZnM4bVhEX2J4NXZFekM1S0JOeTFYTXpKVE91ZDhSV0RNeWJ5TGtSOUQzN2lXMlREOHRZdHUyOFZqSWVEUEo3TnZRVkhrYjlXOW9wY0ZHSGpTdUxZd2JYc29EdlFfdWt2Y0VaRDFwUEdpeXZGUkNYUm9lR3pGTVE2Y1dJTmJYdTJFOHowc19VQjlfbHdWOVpYTl9JUVNESW5taV8zX1BNVmxzQXZaXzNBMWFOdzBTbzI2VEpET2NrcDN2WDZ6M3BGY1B2TWVLbjk2Yw?oc=5",
-      "time": "29.11.2026 03:23",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie AMD: analytici zhoršují hodnocení, což může zvýšit prodejní tlak.",
-      "source": "ad-hoc-news.de"
-    },
-    {
-      "company": "Microsoft",
+      "company": "Oracle",
       "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
       "time": "29.11.2026 02:07",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "impact": "Dopad na cenu akcie Oracle je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
       "source": "Yahoo Tech"
     },
     {
@@ -15809,15 +15845,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Intel: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "TMX Newsfile"
-    },
-    {
-      "company": "Microsoft",
-      "title": "A Wake-up Call? Microsoft’s Global Outage and the Cyber-Energy-Production Plexus",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzZabHViRkozeVRFaVIwRkpHbW5fWnlRMk9sWVNDS0oxNDlfNW5nR01yZ1c0Vmg2Zk9pMVFiNkR5eEEzaWpWMTREdUVJV0JJWFdXT1dsVk9aZUh3THhWdVB3cElQSkxqdExCYk5Ubk5UNlQ4d196M3MxRk9SbDNvTkQ0SE5fY0pFbG9hSmRRTU5vNnppQlBEM2ZfYmFVeW9iaUh6ZDdNN0F4cVhGMGF3WXFxakNvSEM5U1FaRmRGNmJIN3RnN0YtRQ?oc=5",
-      "time": "29.11.2026 01:07",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "The Good Men Project"
     },
     {
       "company": "Tesla",
@@ -15865,6 +15892,15 @@
       "source": "ad-hoc-news.de"
     },
     {
+      "company": "Micron Technology",
+      "title": "Micron Stock Forecast: Record Earnings Put $977 Resistance in Focus",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0tMUnpVUjhyem8xVWFRVmhqeHVRX0xCdGVQOUE1aUVtZDJYcnlneGlZV0xaRjhoVm44TFVYaWVvemlfNlNhSHk2eFZSWmkxOVMzdkZXUUlkVndrVUxGQjJpc0pQMG5KN2FzREVuMDZmWnVxVkxnUWxjTkhNbU1vTDJhUDUydGpoWk8zSUhBWS12MlpDQmF4M0hqX2lPMXhvX1NnMU1nZw?oc=5",
+      "time": "28.11.2026 20:48",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Micron Technology: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
+      "source": "TradingKey"
+    },
+    {
       "company": "NVIDIA",
       "title": "Democrats probe Trump ahead of Nvidia CEO testimony before Congress",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelNSb19vRnMwZW5laWNnbTdZOTN6cWlSRnhtTjhjQnczNTdkTTI3bmFOTHVFRVZKMzhoMElrVUlLSHl5VTFzR0ZQcDBEQU5teVlaUEFRWWZCcHRxRlg5TGZFUWFUUkllVmlQQ0J1SUJ2T0J2Zk92RnJ0VHhKRFZBM25CZDRVWW5hRldnQ0hOWTF5aWx2aGs4b094eHJPOG52RWthVWZSYw?oc=5",
@@ -15872,6 +15908,15 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "The Black Chronicle"
+    },
+    {
+      "company": "SpaceX",
+      "title": "SpaceX Stock Jumps 19% on Day One — What Happens Next After the Historic IPO?",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONUc2dEV1V0hHS0hXV3pZc1dyc0Zza1otNXl2QnIwX3F6bTF3M2JLZk5aUFVxUE91YV9lX3B6dHllX19hel9jSEYtMnpaY0NVZ2s5OWJMSUt4U09ZMGE1Z0lIZ0RoQUtKQUZwOUFJb0hBVHIyMkh6NWE1N3I5QzMwcnFvQ244b3FGNHQ1TDVTZ2tQb3ZhQWRDMlZfdUNmU3hQVDBWX0ROb3JnaExnRVRiYl9ycm9wYUFuUHhJTkpwRWlCckswT1R3S0JvNVZlRG1ENks1QTA4UGVKd09lcm5JczR3?oc=5",
+      "time": "28.11.2026 20:41",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie SpaceX: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "TradingKey"
     },
     {
       "company": "Micron Technology",
@@ -15894,20 +15939,11 @@
     {
       "company": "Broadcom",
       "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWF93UzJzeUh3QjNSSTRCanV5OE9ZMkhaQk45Q1N3R0Zkd0Yzd0J6cERwM0lPWDl4VHZBQjlIbEs3cmdRMEpsUlhHWEhoeTFsT3BrdHYyZlRrVUFZSGY4a2ZuTVlnZWtER0NINi1xV2cxWXA4V1Y1ZjZyMmRYSGdlNXdfS2FfbWVOLXNURExMbFZmT2l1SHlFTGtlTXV3TEo5SnJ2TkRWeVpsY0JFOW1sVVZxWWxyLURfVDFMY2lsSmlWMElxamJIMHpYUE14X1BRbHRaRUhXMjJGSE1pRGlXM3d0djhEM00?oc=5",
-      "time": "28.11.2026 19:35",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQmFSR0RBNUJHR2NvVVBRcG0xNWhvNWVuY0pRVkF2YUtiZm1WUzRzMm9IY21hblllOV9Sb2pONzNadGNWY3MxRVAxMkhET0ZFUEF0M2M2ekVyd0EwYjB4M041cXhRbmIyU3B1eWZUYlFEQ2NxWXBQdmh2MDRlMFB0ZC1NazZqUlVGdXVjZGI2U1E0OXQ3QzQ1REZxcHZYT0ZLeW55R2ZRUkNLblgxT0wzbU4xaWZWUTBxNjdLMEM5a2JoVko1ekY4cU80QWpUN3RxMWwtQ2ZJMDFESVlYMDBYbDBad2lrcjVI?oc=5",
+      "time": "28.11.2026 19:27",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "The Globe and Mail"
-    },
-    {
-      "company": "AT&T",
-      "title": "SurgePays forms Redline Wireless JV, stock surges 60%",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORm90dU9mWER0Y1VPSFE1NmJFc0tTR2JwVUNfaUF6NTR4bUJXVHd3SExJNkxhTlNwSW9JQlR4M3ZQekpRMjFscXFBV3BycFdzSmRyZXhFcW5uS3QyTDczOG1WVWxFUjJCNmpQUFRESG12RTBQckNDRGdTUnNBTGVCN0tmenktNTVjcTZjY1ZBanJRbFQ4WndIbllESXhvZWtEY194eVNCUV92dkMxYmt1Q3JkT2JLRnhPU3VENHg3M1dsaDVyUkE?oc=5",
-      "time": "28.11.2026 19:33",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie AT&T: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "scanx.trade"
     },
     {
       "company": "Amazon",
@@ -15926,42 +15962,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Amazon: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Motley Fool"
-    },
-    {
-      "company": "SpaceX",
-      "title": "The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk.",
-      "url": "https://247wallst.com/investing/2026/11/28/the-cost-of-insuring-spacex-and-oracle-against-default-just-hit-record-highs-wall-street-is-pricing-their-debt-like-junk/",
-      "time": "28.11.2026 17:07",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie SpaceX: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "24/7 Wall St."
-    },
-    {
-      "company": "Tesla",
-      "title": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-      "url": "https://247wallst.com/investing/2026/11/28/elon-musks-spacex-could-fall-below-100-on-tesla-merger-former-goldman-sachs-cio-warn/",
-      "time": "28.11.2026 17:01",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "24/7 Wall St."
-    },
-    {
-      "company": "SAP",
-      "title": "SAP weighs 10,000 job cuts again in brutal 2026 AI tech layoff cycle",
-      "url": "https://www.thestreet.com/employment/sap-10000-job-cuts-ai-restructuring",
-      "time": "28.11.2026 16:37",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SAP je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
-      "source": "TheStreet"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5",
-      "time": "28.11.2026 16:22",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Tom's Hardware"
     }
   ]
 }
