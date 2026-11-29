@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:52:00.100223+00:00",
+  "updated_at": "2026-11-29T22:51:38.575140+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15748,22 +15748,49 @@
   ],
   "news": [
     {
+      "company": "NVIDIA",
+      "title": "McCaul predicts ‘strong, bipartisan support’ on Huang investigation",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHN5Vmxab0o2RmpTaHlDSzB5SDkzaWxpX2VycWVkZFhUOVQzRHhmbDkyOWdIQWpFdl8tLUpxdHFFVE5mYUFjV1RFRjFhOGVnMk5ma0pMNmd2UmhMV2RuSFplMDkwVlliWlZZNmhzb3FvdTNWN2xvd3dMZHNmSkU0VjJtdGwzUDJld0NnTDVnSlMtWUZoS3N0Y2thaEtJRGRiN0I2VTh1VVBYSl85VXo4dEJmZDlMT19zTWc?oc=5",
+      "time": "29.11.2026 23:32",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "The Hill"
+    },
+    {
+      "company": "Tesla",
+      "title": "SpaceX and Tesla discuss merger in potential biggest corporate deal in history",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHluV0hJdVFKVFpZSFRzWmtxcE81WEFtanUzRnh5MFFpaUV2MTFhRngxTDN4ejR1QTNERXlKa2ZvM3pTSXBiWkZNOU9pM0t6MldnVmZRRmUySWlCZklremFEXzFuVE5rSlFYTUUtYjJCOVFfNFBLVjVEWUI1eXNlcHBRSGYycXVyNGxRMFFDbElRNGlvd2VPTzFFZE5RS1VZeXFqRjRhMVNxLTA?oc=5",
+      "time": "29.11.2026 23:28",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "BGNES"
+    },
+    {
+      "company": "Meta",
+      "title": "Billionaire Mark Zuckerberg sued by shareholder after $17 billion teen-safety deal",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjhrMzNyQnB1Mnk5Um1ZczV3UnpJemFyS1ZfYjJERFcwYmdOdl9xUmZvWHNEel9tVEdKc19wWXU2NExPa2o5am9TbTNZX0hjaUhHWUNaWTJRcUFsLTYyNWFjelpNR2hTdmZjSUZOSWZjbnVjLVUzcFRNaXNhbktKbjJUZFdfdV91UWJzV2ltV2JVa29yYjcyd2VURkw5ek5YZDdJNEROcG1ScElXU05WaGs0MW16ejVXNHF1QzZoLVRTRVE?oc=5",
+      "time": "29.11.2026 23:23",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Meta: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Billionaires.Africa"
+    },
+    {
+      "company": "Tesla",
+      "title": "SpaceX and Tesla near historic all-stock merger, could top $3.4T",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVRtTUJucl9TS2M0SlRqVURMQmtsZXpTN0ZESXYzbUlKNXVkVjV5ZlFQeTVwMmFjMlJlYjdyNVZBNVd4dDB4ZzFHQ2p4M1J0VGExalNVUGxMTmNQbmdSMkZSNktUcDJCOXR2MWVMd2llWGlmemhzWFJ5VkJ5anNnbF9yVjFKSHBFYWR1MmppRnFLWWM?oc=5",
+      "time": "29.11.2026 22:58",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Crypto Briefing"
+    },
+    {
       "company": "Tesla",
       "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
+      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?siteid=yhoof2&yptr=yahoo",
       "time": "29.11.2026 22:38",
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "WSJ"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia stock jumps 31% after CEO Jensen Huang i...",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0xSeHNHaER1MVZpeUxLeHRGd1l2bVVGeTU2cXVDSzhPX09XUnR6ZDhwaktTaGtaM25pNm1pc2FqYlZ3a3JuUUw4VFo1eWU4WnpuQVRZNm5NLWw1anh2OHktd0Vib0xKOVE5Wk9hSVZRdHZraC1ZdGhOMFFiVkNta2JLaERFb1FVdElGREVn?oc=5",
-      "time": "29.11.2026 22:05",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie NVIDIA: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "Pluang"
+      "source": "The Wall Street Journal"
     },
     {
       "company": "Verizon",
@@ -15773,15 +15800,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Verizon je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "NeoTeo"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia stock shows strong 5-year growth potential but faces risks including SEC probe and CEO issues.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV3N6bDZrY0NjT0o4ZmRlMWV5Q0xCZlU1QzFKYS1FNWU4T0RNeUJoXzEwcmRTcmVpUHVpVFJnek54RTZaaks4Qm5BR1UzT2E5aWVscGpOWTRhSXdzQjRpeEJUVHNLdFg3SkYycUNITF83RGZmVkE4a3Bhb0Z4TUc2VENIZGpyRGhzSmMwdg?oc=5",
-      "time": "29.11.2026 20:37",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Pluang"
     },
     {
       "company": "Toyota",
@@ -15812,12 +15830,12 @@
     },
     {
       "company": "NVIDIA",
-      "title": "Nvidia faces risks from China chip sales probe but offers huge growth potential with 75% revenue rise forecast.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc3hHbjN4OTl2RnBDQXBVX1JDZFRlMFpHVThULU4tbDNJdmltSkNvZUFtZmdGU3hBcnFlcXhqcmhuWFlXRHI0dzNQdEMxYXZvN0dyLTViaG05RjVLNW93QVo4TUJfa2x6d2txVWdIUER4bWwyYVd1QlcxNFhFcUxsQnlEM3pjWHNRVXNTWkc2VQ?oc=5",
-      "time": "29.11.2026 19:04",
+      "title": "Sen. Chris Van Hollen seeks probe of Nvidia CEO’s role in Trump’s China chip export policy",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ma3pOdS10Z0RXekdXX1hzeTV2UWRHVDJ0QjhQdzJWLTZpYXRWRkdOd0w0SU9RTG5RaHlBLTJpUTFpNEdmSFdhXzVUYUczSWR1NEE?oc=5",
+      "time": "29.11.2026 19:03",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Pluang"
+      "source": "Digg"
     },
     {
       "company": "Microsoft",
@@ -15827,6 +15845,24 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Digg"
+    },
+    {
+      "company": "Anthropic",
+      "title": "S&P500 Forecast: SPX jumps ahead of Anthropic’s record IPO",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemZNSzFTUHVMV09JaVNYQ0ZvT09IdjB1RXA2VFZ5SU9nQ3J6aHgwSkc3S1lnRG1GV052dGtXTnpqMkQwamdad1gwQjZ4SFg5cGFSWHNDTjZORTc2MU9FaFl1ajNNRWI2N2ZsU0Foa3Z3SkVydmlQTEJUM01IZF9vYTF5dnpjZlcySmx6Z0pvWHRqSlZPX19heGVOSzFyVTA1OTVYQkNTcFZjUQ?oc=5",
+      "time": "29.11.2026 18:45",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Anthropic: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "FOREX.com"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVRLZ2E1dldHbjJfYW5heENIZ0c4TkhmT3JTTHNvekdMaXNfMTNKWFNxMnppT21LSG9qbTRWQkFCMUZhOWw1OHhER1ViMXdvck5pYTNTX2ZNNkhPRUdQdnF4SFZleERoMUcyamV0OTF6d3BITGFmbHVfeGJLZl9qNG44eVJ3UmNweWp0UDJRUHdlV3ljOTBBXzFoZnByNktteklLdnhSWVF2NHROVUZ4eU5PZ2lYYl9ZeVo0?oc=5",
+      "time": "29.11.2026 18:17",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Washington Times"
     },
     {
       "company": "Netflix",
@@ -15865,6 +15901,15 @@
       "source": "Pluang"
     },
     {
+      "company": "AT&T",
+      "title": "AT&T offers near-5% dividend, strong buybacks, and bargain valuation with growth in revenue and cash flow.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUnRhSWJ2YmR4cGdmZ2RHN2RhYnpLNXV4N1hOUGJ5VUwzUzF2OFB4TFlEQkx3XzRaQ2FMTnFTTjViVWtLc21sUmE3SlJObEZRWVZSdlVMZFBOS3V2YkNZb1V6S3VRczJYS1R1Y29pVHlxblU1R0wyclR1U2JVYW05NDJnVnY1N3BwUWc4Z0cxcw?oc=5",
+      "time": "29.11.2026 15:56",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie AT&T: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "Pluang"
+    },
+    {
       "company": "Berkshire Hathaway",
       "title": "Berkshire Hathaway Spends 9.6 Billion on Share Buybacks",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoc1l6VTNNczZZZnIxMUhoSi1qMXRHWGw0OW1mVHZveENKZjJsM3BTcS0yUjF0cS1jakYyZUpzaWFST2gySVkxRnp6SmpqMDJJVVhrZTZZa2gxT3VnWUFNMVJzejlkc3M?oc=5",
@@ -15883,6 +15928,15 @@
       "source": "ad-hoc-news.de"
     },
     {
+      "company": "Intel",
+      "title": "INTC UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Intel (INTC) Investors of Securities Class Action Lawsuit Deadline on January 12, 2027",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTjRsYkk3RWlZaXhWdHd3UzJBMk92NU8weWF2UHMybjBITVgyODhSRGV5WE9tMk5aT0Yzd2dRQmZvWWJjWWZQcVhfZWNZbm1LdFJPcFhnLU55N2RLRDdCWDdRbzRKemM3d0xobVU3aXJUajRmcDR2MHlfVjFxbUlHNkctRVp3cEh0R3VoR2l2cTVtaVU2dllFWFRZbThKZFZZa1pncmNNM25kZER3dGhQWTB6MmtMTmg4OUt0S3BJTEVOdGtFZE1Hd2Nnam5zTUMzT0I2My1DVjVNdm5VTmN0Q3JoTGtySE9mdlZZeFphcFJxYWNSX1A5amhqR0VZVXlBY0tkbExoNA?oc=5",
+      "time": "29.11.2026 15:18",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Intel: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "TMX Newsfile"
+    },
+    {
       "company": "Alphabet",
       "title": "A Virginia Courtroom Win, a Malaysian Lawsuit, and the Limits of What Google Controls",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQVVGdU94RFNER0tqNW9BbW4zQ21lRmRFOGNGYlRIWnJOYUI4cExLOVJwLW5uNWRZRU8tcURkblljTHg0eDJONlFIMWNpOXJzbmV3UjVyYnRSWF9QSmRyd0hHT0NLZDNXYTRaLU4wTHR6Nm5zR19ma0g1Q2VpbVhyRF9GQjhaYWhsekltaTJITElNd3JlekJlTlZaVlc0S2ZKWVUzZnZlcVdURmNJVERseVFxaDE1azNnZmpaeGtHejJEX0NJdnl0cGdRcmczLVUwQUd1ZUNLbGNhdzB3eHNpZnR3ZGo4NDZ5TGQw?oc=5",
@@ -15898,70 +15952,16 @@
       "time": "29.11.2026 14:22",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie LVMH: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Bloomberg"
+      "source": "Bloomberg.com"
     },
     {
-      "company": "Comcast",
-      "title": "Verizon eyes $6B acquisition of broadband provider Fidium",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWxuUEs1d3Awa0ZpVjdyWHJyY05BNXM4YVlxNExmMTVXZFdqVEIwaUN6cE1tcWE1Nk1ZX1JaWUZidWlrM2diT2l5T19WZW9kWnZ1LURvcFhOSm01cjVwUGNMN1dhc3pfQ0ZUQ3gyWVVNTWtrV01aVk5qZHFwQ292TDg3VElmcmQydnE2MU5wZzB1Ylo2QlM5VGE4dHZfbDB3bEJ3U0VlZw?oc=5",
-      "time": "29.11.2026 14:00",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Comcast je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "NewsBytes"
-    },
-    {
-      "company": "Tesla",
-      "title": "This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger and More",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeG53N2N3THZCeXlJUEJuRGY5NHVRR2FURnJmRnhJQVRBNjVSLTJ5MDluaUZjdnZ1R3h1MFd4V245R2k4MDdzLUo1UE1wbWFTVGJ1NDVlaWxibE9ySXU0ZUVON0JmM1I2WWRsdjBVU0RDOGxTSE10WVBNWDlNYTVvT0VhbDh4S3JIUEJUQld6M2l6dXJKYmhqeThzNHRTOUc2NzdhTHhUdE1mdEhYUXVBaEdmNW9HX3k2T3lqZVM5bWZzY3R3QUpUWW44UmlNclV4VHJidkRUMXBORHlxQXVNSzJRZHZNcEQ2VTZB?oc=5",
-      "time": "29.11.2026 13:15",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Benzinga"
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Swisscom stock: JPMorgan raises price target to CHF 580",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTUhhNzg1Nm9YeEphNXpXdzd3U2hUdE9XbEptZDlqU2lsdERpcjc2ZzhLc2tjLWd4QW5TZTBmaHp2WXRqaDltYTFmX0tkdDQ0UzhMaGsxekJYMG54VUxwT0MySlRWaVI4Ym5HNHRqTHBSZmNMUzVLdHloZGRVdXJKcG4tbm5pRnVNLTlUamw2MmxWR3QybVZqUkZFSzNLQXFpVHRJaWZ1MTF1OEVpdkx5WU5SaEZEbkVT?oc=5",
-      "time": "29.11.2026 13:06",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie JPMorgan: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
-      "source": "ad-hoc-news.de"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic climbs back above its $83 IPO price as MSCI, Russell and Nasdaq-100 additions and a first lockup step near",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc3pPa1BxWUNYQnBhV2t1SnQ3LUZjcF9pU1NnbkduaGJMMGNmUGNfbTNfZkF6UGxsTXp1Z3JKRHNIVkY2YUlhWFM4V3doMnVxQjBGNnBwUjlQZ2hRSnpmck9QX2dLSFdoaWVGSW1ac2VDV3dORnd2eDdBNEs5TU5XNnZtamh3Q21EaUszamhDUVB2XzFH?oc=5",
-      "time": "29.11.2026 12:07",
+      "company": "Toyota",
+      "title": "Man Wants To Buy 2026 Toyota For His Sister-In-Law. Then He Realizes He Could Get Sued—So He Finds A Creative Loophole",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tR0RVelloQ1ZocU53clA1UjNURTlCLUlSZ2NzNnJTU3hmUmFrb0ozVUZNZ3hMLXBjTkRiaHM5bDZwZ19zY19zWVZfQnpTQTNpNUNGcHlpdmFtdl84T2RZV2hGUjdlb3BR?oc=5",
+      "time": "29.11.2026 14:02",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Anthropic: prodej akcií nebo konec lock-upu zvyšuje nabídku akcií na trhu.",
-      "source": "CEO Economy"
-    },
-    {
-      "company": "Tesla",
-      "title": "Tesla closes at $400 as Tesla and SpaceX directors open merger talks; no deal yet",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTUhnUExxc0VWdV82ZFJFMl9fSnhQQWpyMHdqc2RLR2wyNnFEY284cXNfZ09QT0RfbGxZOHVUNnd2dVgzNXEwY2ZHREF1QmVvSkNTRFd6czRRWHkxVURNRjdZUlRlRS1HcXFVUDkzeFdZQkxMeXVYVEoybEh6clpUdEJ3anFIdw?oc=5",
-      "time": "29.11.2026 11:54",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "CEO Economy"
-    },
-    {
-      "company": "UniCredit",
-      "title": "Commerzbank's Record Earnings Meet a Two-Front Boardroom Offensive From UniCredit",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQelNGdkdxODZaNVlweEgySV9XSlZqcndFUjU0OGdKLWFiYW03WGtFQnRaZ252YktkNlZScnR3VTJ1MElVT2tzR3g4cE1heWNnTzM1V2hETk0zN2x2dWk0ejFwTURhUmdkeG5FanJzaTlrbGpYLUYzdlZNZHNzWUE4cVpTZWFXSF82MDJxWWJaOC1RZ2RSOEZYQ1V0VzRSRUdaV3VBWkt1QXU0T1ZWd0VRZE5CQjRnR3RmUjJrakpRVzlMWHZ3TlN2T3Q0V2VuUWk5LV9pamM5UFlHa3M1eXdPeldXQU1BLVI1?oc=5",
-      "time": "29.11.2026 11:23",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie UniCredit: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
-      "source": "ad-hoc-news.de"
-    },
-    {
-      "company": "Oracle",
-      "title": "Oracle's Buy Rating and Its Record Credit Premium Are Answering Two Different Questions",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU0Y2WFVyNFQ5WEZqYzdkZWVtYlhUckpPc3pHUjIxS1ViTkZEb3lBR2pVdjdia3FhalVUQk9LRU5hVTI3cnFXT1daXy1yNHlwNWg1N2hNWEJDZWxrSnp3U1VjX0gxMnJDNnlaNHBZT0Y1X2Z5UEVseTdBb094NDRSUVh3Mm5ZdWtNNlluSm5FLVRTZkJGS2JoWHQzcGJVS3JnUDBfUUExOFg5WTFIa1FHOE5fdklTaGRTTUxpSmpEczFuUjM0QlBsSE5jdGg1QjItblFIUDRDX3dnbjl4dzZLWGoxTWxoajd2MERTV0ZHRlE?oc=5",
-      "time": "29.11.2026 10:43",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Oracle: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
-      "source": "ad-hoc-news.de"
+      "impact": "Může vést k poklesu ceny akcie Toyota: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Motor1.com"
     }
   ]
 }
