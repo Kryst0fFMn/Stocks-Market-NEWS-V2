@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:51:38.575140+00:00",
+  "updated_at": "2026-11-29T23:50:22.755721+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15749,8 +15749,17 @@
   "news": [
     {
       "company": "NVIDIA",
+      "title": "Nvidia CEO Faces US Congress Probe Over Alleged Affair With Suspected Chinese Spy",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXIwemVLV0NFdTUtM0R1V1YweG8wTEVTU29nRzhsdmNyeUc2X2pJNDdmbl9JSzhOTll3TWRka0NmNkhWQklTVDA1aDk2cVlKRXlfRmN1UlgxTW9wRVBtOWxyTk1RdjlfdjdIcjEzNmlFOFdEQVd5eFh6ZFNTWXFUcXRwUU9CUGtwZHNYbGhUVWlYMXZYT0tlWWYtQkM2UmZ4SWtqbVd1ajc4dzZaX2E1Qm5JMFk4dw?oc=5",
+      "time": "30.11.2026 00:21",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Sahara Reporters"
+    },
+    {
+      "company": "NVIDIA",
       "title": "McCaul predicts ‘strong, bipartisan support’ on Huang investigation",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHN5Vmxab0o2RmpTaHlDSzB5SDkzaWxpX2VycWVkZFhUOVQzRHhmbDkyOWdIQWpFdl8tLUpxdHFFVE5mYUFjV1RFRjFhOGVnMk5ma0pMNmd2UmhMV2RuSFplMDkwVlliWlZZNmhzb3FvdTNWN2xvd3dMZHNmSkU0VjJtdGwzUDJld0NnTDVnSlMtWUZoS3N0Y2thaEtJRGRiN0I2VTh1VVBYSl85VXo4dEJmZDlMT19zTWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHN5Vmxab0o2RmpTaHlDSzB5SDkzaWxpX2VycWVkZFhUOVQzRHhmbDkyOWdIQWpFdl8tLUpxdHFFVE5mYUFjV1RFRjFhOGVnMk5ma0pMNmd2UmhMV2RuSFplMDkwVlliWlZZNmhzb3FvdTNWN2xvd3dMZHNmSkU0VjJtdGwzUDJld0NnTDVnSlMtWUZoS3N0Y2thaEtJRGRiN0I2VTh1VVBYSl85VXo4dEJmZDlMT19zTWfSAb8BQVVfeXFMTndzWGxUYzEtZ3NEakhtbEpxYVRadkhYRGRLczUwM0RaQUNseDdELTg2S2E4emJ1WFMtQWJMS0s5ekxtRkJKMFAxS2U2UVlpZ1gteGItYWgzX05SUDc2OFc1bXN3Wks1cHNDWlZVYng4UEx1TWxkYWRvVGt1TTRjelFGS2xienJqNWJsMFp4Uy1JYllaYXBCZEpxTURsV0RlblNLR0N4ZVNiOWN2ZVNuMnBFeXBpYzNEY3YyQ0U5ZE0?oc=5",
       "time": "29.11.2026 23:32",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
@@ -15769,7 +15778,7 @@
       "company": "Meta",
       "title": "Billionaire Mark Zuckerberg sued by shareholder after $17 billion teen-safety deal",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjhrMzNyQnB1Mnk5Um1ZczV3UnpJemFyS1ZfYjJERFcwYmdOdl9xUmZvWHNEel9tVEdKc19wWXU2NExPa2o5am9TbTNZX0hjaUhHWUNaWTJRcUFsLTYyNWFjelpNR2hTdmZjSUZOSWZjbnVjLVUzcFRNaXNhbktKbjJUZFdfdV91UWJzV2ltV2JVa29yYjcyd2VURkw5ek5YZDdJNEROcG1ScElXU05WaGs0MW16ejVXNHF1QzZoLVRTRVE?oc=5",
-      "time": "29.11.2026 23:23",
+      "time": "29.11.2026 23:25",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Meta: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Billionaires.Africa"
@@ -15791,6 +15800,15 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "The Wall Street Journal"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia stock jumps 31% after CEO Jensen Huang i...",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0xSeHNHaER1MVZpeUxLeHRGd1l2bVVGeTU2cXVDSzhPX09XUnR6ZDhwaktTaGtaM25pNm1pc2FqYlZ3a3JuUUw4VFo1eWU4WnpuQVRZNm5NLWw1anh2OHktd0Vib0xKOVE5Wk9hSVZRdHZraC1ZdGhOMFFiVkNta2JLaERFb1FVdElGREVn?oc=5",
+      "time": "29.11.2026 22:05",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie NVIDIA: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "Pluang"
     },
     {
       "company": "Verizon",
@@ -15829,15 +15847,6 @@
       "source": "Simply Wall St."
     },
     {
-      "company": "NVIDIA",
-      "title": "Sen. Chris Van Hollen seeks probe of Nvidia CEO’s role in Trump’s China chip export policy",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ma3pOdS10Z0RXekdXX1hzeTV2UWRHVDJ0QjhQdzJWLTZpYXRWRkdOd0w0SU9RTG5RaHlBLTJpUTFpNEdmSFdhXzVUYUczSWR1NEE?oc=5",
-      "time": "29.11.2026 19:03",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Digg"
-    },
-    {
       "company": "Microsoft",
       "title": "Substack reportedly ended Microsoft acquisition talks. Beehiiv called in a banker",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5sdl81eXBOOWhpQUlyWFhuRXV1Z0NSS2g4dE9yVTluLUt4RC1ObUt4SEJzSVh4ZXFkbERuX0lyMGNhai11?oc=5",
@@ -15845,24 +15854,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Digg"
-    },
-    {
-      "company": "Anthropic",
-      "title": "S&P500 Forecast: SPX jumps ahead of Anthropic’s record IPO",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemZNSzFTUHVMV09JaVNYQ0ZvT09IdjB1RXA2VFZ5SU9nQ3J6aHgwSkc3S1lnRG1GV052dGtXTnpqMkQwamdad1gwQjZ4SFg5cGFSWHNDTjZORTc2MU9FaFl1ajNNRWI2N2ZsU0Foa3Z3SkVydmlQTEJUM01IZF9vYTF5dnpjZlcySmx6Z0pvWHRqSlZPX19heGVOSzFyVTA1OTVYQkNTcFZjUQ?oc=5",
-      "time": "29.11.2026 18:45",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Anthropic: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "FOREX.com"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVRLZ2E1dldHbjJfYW5heENIZ0c4TkhmT3JTTHNvekdMaXNfMTNKWFNxMnppT21LSG9qbTRWQkFCMUZhOWw1OHhER1ViMXdvck5pYTNTX2ZNNkhPRUdQdnF4SFZleERoMUcyamV0OTF6d3BITGFmbHVfeGJLZl9qNG44eVJ3UmNweWp0UDJRUHdlV3ljOTBBXzFoZnByNktteklLdnhSWVF2NHROVUZ4eU5PZ2lYYl9ZeVo0?oc=5",
-      "time": "29.11.2026 18:17",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Washington Times"
     },
     {
       "company": "Netflix",
@@ -15890,6 +15881,15 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
       "source": "ad-hoc-news.de"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
+      "time": "29.11.2026 16:40",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "INDIA New England News"
     },
     {
       "company": "Broadcom",
@@ -15955,13 +15955,13 @@
       "source": "Bloomberg.com"
     },
     {
-      "company": "Toyota",
-      "title": "Man Wants To Buy 2026 Toyota For His Sister-In-Law. Then He Realizes He Could Get Sued—So He Finds A Creative Loophole",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tR0RVelloQ1ZocU53clA1UjNURTlCLUlSZ2NzNnJTU3hmUmFrb0ozVUZNZ3hMLXBjTkRiaHM5bDZwZ19zY19zWVZfQnpTQTNpNUNGcHlpdmFtdl84T2RZV2hGUjdlb3BR?oc=5",
-      "time": "29.11.2026 14:02",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Toyota: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Motor1.com"
+      "company": "Comcast",
+      "title": "Verizon eyes $6B acquisition of broadband provider Fidium",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWxuUEs1d3Awa0ZpVjdyWHJyY05BNXM4YVlxNExmMTVXZFdqVEIwaUN6cE1tcWE1Nk1ZX1JaWUZidWlrM2diT2l5T19WZW9kWnZ1LURvcFhOSm01cjVwUGNMN1dhc3pfQ0ZUQ3gyWVVNTWtrV01aVk5qZHFwQ292TDg3VElmcmQydnE2MU5wZzB1Ylo2QlM5VGE4dHZfbDB3bEJ3U0VlZw?oc=5",
+      "time": "29.11.2026 14:00",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Comcast je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "NewsBytes"
     }
   ]
 }
