@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:49:47.121306+00:00",
+  "updated_at": "2026-11-29T16:52:06.352312+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15746,6 +15746,15 @@
   ],
   "news": [
     {
+      "company": "Verizon",
+      "title": "Verizon shares rise mid-single digits; investor adds $1420 income on strong earnings and outlook",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLbGVnbG9wY2w5RGNlVTlveDRicEFsQW5sT2hPTFRGVXFiRXNTYzBjUjBGaTBNSTFyamJJVnA5YU1lbmZBUG1zVEVJRGpYYWpPTzV3VDJYS2gyMENNRFJuLUJYSzJCd25nMnVVTWpHOVk4cjN6R1dzRy1keGY?oc=5",
+      "time": "29.11.2026 17:26",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Verizon: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
+      "source": "Pluang"
+    },
+    {
       "company": "Broadcom",
       "title": "Broadcom's AI chip revenue soars 221% in Q3, wi...",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDhnb0gtTTVFdXRoWkdObHl4bDN5aDViYVpaZl9tamxhaDhGMXFGdjNsSm9ScXdVT29rUm9vNV9UNFBIVGdxVVRPWjFMTjVUZjNHNDQyeElrUW8ycktMNjNnLS1iVWliMHBHRXAxNlJRc21rQzl0T3JrT1ZkOTB6ZXVCWGRnQQ?oc=5",
@@ -15764,6 +15773,15 @@
       "source": "Coinpaper"
     },
     {
+      "company": "AT&T",
+      "title": "AT&T offers near-5% dividend, strong buybacks, and bargain valuation with growth in revenue and cash flow.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUnRhSWJ2YmR4cGdmZ2RHN2RhYnpLNXV4N1hOUGJ5VUwzUzF2OFB4TFlEQkx3XzRaQ2FMTnFTTjViVWtLc21sUmE3SlJObEZRWVZSdlVMZFBOS3V2YkNZb1V6S3VRczJYS1R1Y29pVHlxblU1R0wyclR1U2JVYW05NDJnVnY1N3BwUWc4Z0cxcw?oc=5",
+      "time": "29.11.2026 15:56",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie AT&T: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "Pluang"
+    },
+    {
       "company": "Berkshire Hathaway",
       "title": "Berkshire Hathaway Spends 9.6 Billion on Share Buybacks",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoc1l6VTNNczZZZnIxMUhoSi1qMXRHWGw0OW1mVHZveENKZjJsM3BTcS0yUjF0cS1jakYyZUpzaWFST2gySVkxRnp6SmpqMDJJVVhrZTZZa2gxT3VnWUFNMVJzejlkc3M?oc=5",
@@ -15771,15 +15789,6 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Berkshire Hathaway: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
       "source": "Limapagi"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now",
-      "url": "https://www.fool.com/investing/2026/11/29/ai-sell-off-here-are-the-4-best-stocks-to-buy-with-10000-right-now/",
-      "time": "29.11.2026 15:43",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Motley Fool"
     },
     {
       "company": "UniCredit",
@@ -15806,7 +15815,7 @@
       "time": "29.11.2026 14:22",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie LVMH: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Bloomberg.com"
+      "source": "Bloomberg"
     },
     {
       "company": "Verizon",
@@ -15872,15 +15881,6 @@
       "source": "ad-hoc-news.de"
     },
     {
-      "company": "Oracle",
-      "title": "Oracle's Buy Rating and Its Record Credit Premium Are Answering Two Different Questions",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU0Y2WFVyNFQ5WEZqYzdkZWVtYlhUckpPc3pHUjIxS1ViTkZEb3lBR2pVdjdia3FhalVUQk9LRU5hVTI3cnFXT1daXy1yNHlwNWg1N2hNWEJDZWxrSnp3U1VjX0gxMnJDNnlaNHBZT0Y1X2Z5UEVseTdBb094NDRSUVh3Mm5ZdWtNNlluSm5FLVRTZkJGS2JoWHQzcGJVS3JnUDBfUUExOFg5WTFIa1FHOE5fdklTaGRTTUxpSmpEczFuUjM0QlBsSE5jdGg1QjItblFIUDRDX3dnbjl4dzZLWGoxTWxoajd2MERTV0ZHRlE?oc=5",
-      "time": "29.11.2026 10:43",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Oracle: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
-      "source": "ad-hoc-news.de"
-    },
-    {
       "company": "ASML",
       "title": "ASML's December Reckoning: Congress, China Servicing and the Buyback That Won't Move the Needle",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUXY5c05kbDVwdjhKZDExSEZHQm5KOFF4eVdqOG1EeHNXeWQ0VFlya2JUUThYYWxGNFBIQXhab3pXdzhZQUxNNW05NFdEWXFBWll0Q3JXVk1IakZQcnQwYXNYeHBjQ1owdEF6Vkd6eS1jZlNwQ29UUm0zQkhpZ1V6SVBzbUI1eERwTklOWF9rNVFUX2lNNWxvbWFrT3g0bFphTE5IM2l5enlfX3ExcG1RMkpvN3laelFza1R3emlJUjI0dWllUzVUX0dxemxESVFLZFdvNTNHbHdkRVBnLWZDMUdYM2dMTlNSMWUtMmZMZ1VZNmU2QWRJQw?oc=5",
@@ -15917,15 +15917,6 @@
       "source": "CEOWORLD magazine"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft launches ‘Code Red’ drive after historic outage exposes engineering flaws",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnpYRWNxd3ZIc25xTmwtMkVqc0dkNzlWdTZlMWtwcGw5eGZWRXVncVBzeVk0Q2J1WnVhSWhOWlR6VC1KU2xtWlBvT1psaGJVQXZQZkZuTkVqbXNIZGM5cF9yekFRMWF3OGFxMjAwenBSVlU1ZmUxS2xnY0JSMkxhYUFqNXE4NGQ2Rk1CRV9zbGNjb2hlbHYxX1BvRnlCU1NISTVqYXhNM3ViX2ZSbXI4M1BCN3p1aGc?oc=5",
-      "time": "29.11.2026 07:00",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Cyprus Mail"
-    },
-    {
       "company": "Toyota",
       "title": "Toyota's Truck Engine Recall Just Expanded",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOWxDeDBYd3lNNFd3M3BjeXJweVZEMm9qS29VOFBTRGtPSGxlQ1dzcFFXdTRlSmdGWmM1MXhpZU9ZMTg2eHNPM0hnRjZLTWpUcHpVaUdIRkdDSVVqTmhQajFEQk10OWEyOW93LUFIREhfOXduQUdmT21lWXNCTGlyc0V6MFB2Zw?oc=5",
@@ -15954,12 +15945,21 @@
     },
     {
       "company": "Microsoft",
-      "title": "Microsoft outage raises uncomfortable questions about business reliance on Big Tech",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVkwY0VXckx4clllNllTVXRYNHYtY1lTbFFicjF1RzZjMV9pWVVoeV9YOFhZdkhjOW9SNllPbVRITDhpVE1CeG9rNjZJM1ExTkxwQ3pydFUyYk1IS3Z3Q2oxVTdHZjdvYUphRHhzX2ZJdHhBLWRqck9wRUVYeEZGVHFfaHVabXhvVHdNYWdzS21WZU9yVGRXQkVyWUZBMW1fek8yTHNpVndpWEk2VUJWWldicHR1YXVzTHRRTlBwajZNaUxnTTBtNGVR?oc=5",
-      "time": "29.11.2026 03:54",
+      "title": "Microsoft 365 outage cause: how the failure spread",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVhBcG1vM0NkLUtHdHQtcTFwUVZ0eGYyODIycFpCRWJOMEtZdzlQZ0xaOFpxaGprT2xtX0lGMU93eEVIM3h5dERSQkFmWFgzOUlfS2E2RC1RRmNsdmk4WkdlSHl5YkgtemdxQTJHN2xsTVF0cEdHOFAtTkI2STRwOWZiczRDLWJRYUI5YQ?oc=5",
+      "time": "29.11.2026 03:31",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "IOL"
+      "source": "NeoTeo"
+    },
+    {
+      "company": "Anthropic",
+      "title": "After a 65% Single-Quarter NAV Plunge, 25-Year-Old 'AI Stock Oracle' Issues 167-Page Letter: AI Revenue to Top $1 Trillion Next Year, Roughly 400 S&P 500 Companies Will Go to Zero",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12XzVHTklvbVQ2bjFRZ3R6eUFvdE5lM0RkeVF5VG1FaTEzbnplNGM2cG1XSjhNTFdQMkExX0cwcHUxRXI1ZGtYaWZ5RjZZcnZ1S0JZM3RUSXF2VUVwZnRUdHNNRW5xdjZOYlRHYU1yVjUtQ2F1THc?oc=5",
+      "time": "29.11.2026 03:25",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Anthropic: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "BigGo Finance"
     }
   ]
 }
