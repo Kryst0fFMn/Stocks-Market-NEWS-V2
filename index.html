@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14130f">
   <link rel="manifest" href="manifest.webmanifest">
+  <script src="config.js"></script>
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -443,6 +444,33 @@
     .news-filters select { min-width: 140px; }
     #newsCount { margin-bottom: 14px; color: var(--muted); font-size: .8rem; }
 
+    /* ---- barvy čar ve srovnávacích grafech ---- */
+    :root { --c1: #e8b04b; --c2: #6aa9ff; --c3: #6fd3a0; --c4: #ff7ab8; --c5: #b79cff; }
+    :root[data-theme="light"] { --c1: #a8690e; --c2: #2563c9; --c3: #1b8a57; --c4: #c2377d; --c5: #7a52d6; }
+    .ch-series { fill: none; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+    .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; font-size: .82rem; }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .legend-val { font-family: var(--mono); font-weight: 600; }
+    .stat-sub { margin-top: 4px; color: var(--muted); font-size: .75rem; }
+    #trainSeriesNote { margin-bottom: 12px; }
+
+    /* ---- porovnání akcií ---- */
+    .cmp-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .cmp-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .cmp-chip {
+      padding: 6px 12px; background: none; border: 1.5px solid var(--border); border-radius: 999px;
+      color: var(--text); font: inherit; font-size: .8rem; cursor: pointer;
+    }
+    .cmp-chip:hover { background: var(--panel2); }
+    .cmp-ranges { display: flex; gap: 8px; margin-left: auto; }
+    .cmp-range {
+      padding: 6px 14px; background: none; border: 1px solid var(--border); border-radius: 999px;
+      color: var(--muted); font-family: var(--mono); font-size: .8rem; cursor: pointer;
+    }
+    .cmp-range:hover { color: var(--text); }
+    .cmp-range.active { color: #14130f; background: var(--accent); border-color: var(--accent); }
+
     .news-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 
     .news-item {
@@ -573,6 +601,19 @@
         a vzdálenosti od ročního maxima. Nehodnotí, zda je akcie dobrá investice, a nic neříká
         o budoucnosti: minulé výnosy je nezaručují. Nejde o investiční doporučení.
       </div>
+      <h3 class="rank-h">Porovnání akcií</h3>
+      <div class="cmp-controls">
+        <div id="compareChips" class="cmp-chips"></div>
+        <select id="compareAdd" aria-label="Přidat akcii do porovnání"></select>
+        <div class="cmp-ranges">
+          <button class="cmp-range" data-range="1M">1M</button>
+          <button class="cmp-range" data-range="3M">3M</button>
+          <button class="cmp-range" data-range="6M">6M</button>
+          <button class="cmp-range" data-range="1R">1R</button>
+        </div>
+      </div>
+      <div id="compareChart" class="train-chart"></div>
+
       <div id="rankBody"></div>
     </section>
 
@@ -584,6 +625,17 @@
       </div>
       <div id="trainWarn" class="trade-msg err"></div>
       <div id="trainSummary" class="train-summary"></div>
+
+      <h3 class="rank-h">Statistiky obchodů</h3>
+      <div id="trainStats" class="train-summary"></div>
+
+      <h3 class="rank-h">Vývoj portfolia</h3>
+      <div class="train-pick">
+        <label for="trainIndex">Porovnat s indexem</label>
+        <select id="trainIndex"></select>
+      </div>
+      <div id="trainSeriesNote" class="sync-text"></div>
+      <div id="trainSeries" class="train-chart"></div>
 
       <div class="train-pick">
         <label for="trainSelect">Akcie</label>
@@ -655,9 +707,9 @@
   </div>
 
   <script>
-    // Adresa tvého Cloudflare Workeru, např. "https://market-pulse.tvojesubdomena.workers.dev"
-    // Když je prázdná, stránka používá jen data z GitHubu.
-    const LIVE_URL = "https://market-pulse.krystof-plechaty.workers.dev";
+    // Adresa Cloudflare Workeru se bere ze souboru config.js (aby se nemusela zadávat po každé výměně index.html).
+    // Když chybí, stránka používá jen data z GitHubu.
+    const LIVE_URL = ((typeof window !== "undefined" && window.MARKET_PULSE && window.MARKET_PULSE.liveUrl) || "").trim();
 
     // ---- nastavení uložená v tomto zařízení (vzhled, zobrazení) ----
     function getPref(key, fallback) {
@@ -679,6 +731,8 @@
     let stockView = getPref("view", "cards");   // "cards" nebo "heat"
     let allNews = [];
     let overview = null;
+    let allIndices = {};   // historie indexů z market.json
+    let fxHistory = {};    // historie kurzů měn z market.json
 
     let allStocks = [];
     let liveQuotes = {};
@@ -916,6 +970,8 @@
         const data = await response.json();
 
         allStocks = Array.isArray(data.stocks) ? data.stocks : [];
+        allIndices = data.indices && typeof data.indices === "object" ? data.indices : {};
+        fxHistory = data.fx_history && typeof data.fx_history === "object" ? data.fx_history : {};
 
         const marketFilter = document.getElementById("marketFilter");
         const selectedMarket = marketFilter.value;
@@ -950,6 +1006,7 @@
         renderStocks();
         renderNews(data.news);
         renderRanking();
+        renderCompare();
         renderTrainer();
       } catch (error) {
         status.textContent = "Data se nepodařilo načíst";
@@ -1714,6 +1771,9 @@
       stat("Celkový zisk / ztráta", `${signedCzk(profit)} (${signedPct(profit / sim.startCash * 100)})`, tone(profit));
       stat("Zisk z prodejů", signedCzk(realized), tone(realized));
 
+      renderTrainStats(sim);
+      renderPortfolioChart(sim);
+
       const positions = document.getElementById("trainPositions");
       positions.replaceChildren();
       if (rows.length === 0) {
@@ -1797,6 +1857,409 @@
           }
         }
         updateTradeBar();
+      });
+    });
+
+    // ---- Grafy s více čárami (srovnání akcií, vývoj portfolia): hodnota 100 = začátek ----
+    const SERIES_COLORS = ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(--c5)"];
+
+    function drawLineChart(host, series) {
+      host.replaceChildren();
+
+      const all = series.flatMap(item => item.points);
+      if (series.length === 0 || all.length < 2) {
+        host.append(makeElement("div", "empty", "Pro zobrazení grafu zatím nejsou dostatečná data."));
+        return;
+      }
+
+      const W = 800, H = 320, padL = 64, padR = 16, padT = 14, padB = 28;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+
+      const times = all.map(point => point.t);
+      const values = all.map(point => point.v);
+      const tMin = Math.min(...times);
+      const tMax = Math.max(...times);
+      let vMin = Math.min(...values, 100);
+      let vMax = Math.max(...values, 100);
+      const margin = (vMax - vMin) * 0.08 || 1;
+      vMin -= margin;
+      vMax += margin;
+
+      const x = t => padL + (tMax === tMin ? 0 : (t - tMin) / (tMax - tMin)) * plotW;
+      const y = v => padT + (1 - (v - vMin) / (vMax - vMin)) * plotH;
+      const pct = v => `${v - 100 > 0 ? "+" : ""}${(v - 100).toFixed(1).replace(".", ",")} %`;
+
+      const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, class: "chart", role: "img" });
+
+      for (let i = 0; i <= 4; i++) {
+        const value = vMin + (vMax - vMin) * i / 4;
+        svg.append(svgEl("line", { x1: padL, x2: W - padR, y1: y(value), y2: y(value), class: "ch-grid" }));
+        const label = svgEl("text", { x: padL - 8, y: y(value) + 4, "text-anchor": "end", class: "ch-label" });
+        label.textContent = pct(value);
+        svg.append(label);
+      }
+
+      for (let i = 0; i <= 4; i++) {
+        const t = tMin + (tMax - tMin) * i / 4;
+        const label = svgEl("text", {
+          x: x(t), y: H - 8, class: "ch-label",
+          "text-anchor": i === 0 ? "start" : (i === 4 ? "end" : "middle")
+        });
+        label.textContent = new Date(t).toLocaleDateString("cs-CZ", { day: "numeric", month: "numeric" });
+        svg.append(label);
+      }
+
+      svg.append(svgEl("line", { x1: padL, x2: W - padR, y1: y(100), y2: y(100), class: "ch-prev" }));
+
+      for (const item of series) {
+        const path = item.points
+          .map((point, i) => `${i ? "L" : "M"}${x(point.t).toFixed(1)} ${y(point.v).toFixed(1)}`)
+          .join(" ");
+        svg.append(svgEl("path", { d: path, class: "ch-series", style: `stroke: ${item.color}` }));
+
+        const last = item.points[item.points.length - 1];
+        svg.append(svgEl("circle", { cx: x(last.t), cy: y(last.v), r: 4, style: `fill: ${item.color}` }));
+      }
+
+      const cursor = svgEl("line", { y1: padT, y2: padT + plotH, class: "ch-cursor", visibility: "hidden" });
+      svg.append(cursor);
+
+      const box = makeElement("div", "chart-box");
+      const tip = makeElement("div", "chart-tip hidden");
+      tip.style.whiteSpace = "pre";
+      box.append(svg, tip);
+
+      const show = event => {
+        const rect = svg.getBoundingClientRect();
+        const px = Math.min(Math.max((event.clientX - rect.left) / rect.width * W, padL), W - padR);
+        const t = tMin + (px - padL) / plotW * (tMax - tMin);
+
+        cursor.setAttribute("x1", x(t));
+        cursor.setAttribute("x2", x(t));
+        cursor.removeAttribute("visibility");
+
+        const lines = [new Date(t).toLocaleDateString("cs-CZ", { day: "numeric", month: "numeric", year: "numeric" })];
+        for (const item of series) {
+          let nearest = item.points[0];
+          for (const point of item.points) {
+            if (Math.abs(point.t - t) < Math.abs(nearest.t - t)) nearest = point;
+          }
+          lines.push(`${item.name}: ${pct(nearest.v)}`);
+        }
+        tip.textContent = lines.join("\n");
+        tip.classList.remove("hidden");
+        tip.style.left = `${Math.min(Math.max(x(t) / W * 100, 22), 78)}%`;
+        tip.style.top = "12%";
+      };
+      const hide = () => {
+        cursor.setAttribute("visibility", "hidden");
+        tip.classList.add("hidden");
+      };
+      svg.addEventListener("pointermove", show);
+      svg.addEventListener("pointerdown", show);
+      svg.addEventListener("pointerleave", hide);
+      host.append(box);
+
+      const legend = makeElement("div", "legend");
+      for (const item of series) {
+        const last = item.points[item.points.length - 1];
+        const entry = makeElement("span", "legend-item");
+        const dot = makeElement("span", "legend-dot");
+        dot.style.background = item.color;
+        entry.append(
+          dot,
+          makeElement("span", "", item.name),
+          makeElement("span", `legend-val ${tone(last.v - 100)}`.trim(), pct(last.v))
+        );
+        legend.append(entry);
+      }
+      host.append(legend);
+    }
+
+    // ---- Statistiky obchodů ----
+    function renderTrainStats(sim) {
+      const box = document.getElementById("trainStats");
+      box.replaceChildren();
+
+      const sells = sim.trades.filter(trade => trade.side === "sell" && Number.isFinite(trade.profit));
+      if (sells.length === 0) {
+        box.append(makeElement("div", "empty",
+          sim.trades.length === 0 ? "Statistiky se objeví po prvním obchodu." : "Statistiky se objeví po prvním prodeji."));
+        return;
+      }
+
+      const wins = sells.filter(trade => trade.profit > 0).length;
+      const best = sells.reduce((a, b) => (b.profit > a.profit ? b : a));
+      const worst = sells.reduce((a, b) => (b.profit < a.profit ? b : a));
+      const average = sells.reduce((sum, trade) => sum + trade.profit, 0) / sells.length;
+      const percents = sells.filter(trade => trade.cost > 0).map(trade => trade.profit / trade.cost * 100);
+      const averagePct = percents.length ? percents.reduce((a, b) => a + b, 0) / percents.length : null;
+
+      const stat = (label, value, sub, cls = "") => {
+        const element = makeElement("div", "stat");
+        element.append(
+          makeElement("div", "stat-label", label),
+          makeElement("div", `stat-value ${cls}`.trim(), value),
+          makeElement("div", "stat-sub", sub)
+        );
+        box.append(element);
+      };
+
+      stat("Úspěšnost prodejů", `${Math.round(wins / sells.length * 100)} %`, `${wins} ziskových z ${sells.length} prodejů`);
+      stat("Nejlepší prodej", signedCzk(best.profit), best.name || best.symbol, tone(best.profit));
+      stat("Nejhorší prodej", signedCzk(worst.profit), worst.name || worst.symbol, tone(worst.profit));
+      stat("Průměr na prodej", signedCzk(average), averagePct === null ? "" : `v průměru ${signedPct(averagePct)}`, tone(average));
+    }
+
+    // ---- Vývoj hodnoty portfolia (zpětně dopočítaný z obchodů a denních cen) ----
+    function dayKey(ms) {
+      return new Date(ms).toISOString().slice(0, 10);   // den v UTC: YYYY-MM-DD
+    }
+
+    // hodnota poslední položky [datum, hodnota] s datem do zadaného dne (nebo null)
+    function valueOnOrBefore(series, day) {
+      if (!Array.isArray(series) || series.length === 0) return null;
+      let low = 0;
+      let high = series.length - 1;
+      let found = -1;
+      while (low <= high) {
+        const mid = (low + high) >> 1;
+        if (series[mid][0] <= day) { found = mid; low = mid + 1; } else { high = mid - 1; }
+      }
+      return found === -1 ? null : Number(series[found][1]);
+    }
+
+    function perShareCzkOn(stock, day, isToday) {
+      if (isToday) {
+        const live = toCzk(stock, stock.price);
+        if (live !== null) return live;
+      }
+
+      let code = stock.currency || "";
+      let factor = 1;
+      if (code === "GBp") { code = "GBP"; factor = 0.01; }
+
+      const close = valueOnOrBefore(stock.history, day);
+      const rate = code === "CZK" ? 1 : (valueOnOrBefore(fxHistory[code], day) ?? fxRates[code]);
+      if (!Number.isFinite(close) || !Number.isFinite(rate)) return null;
+      return close * factor * rate;
+    }
+
+    function lastTradePerShare(trades, symbol, day) {
+      let result = 0;
+      for (const trade of trades) {
+        if (trade.symbol === symbol && trade.qty > 0 && dayKey(trade.t) <= day) result = trade.amount / trade.qty;
+      }
+      return result;
+    }
+
+    function portfolioSeries(sim) {
+      if (sim.trades.length === 0) return null;
+
+      const trades = [...sim.trades].sort((a, b) => a.t - b.t);
+      const firstDay = dayKey(trades[0].t);
+      const today = dayKey(Date.now());
+
+      // dny, pro které máme ceny (od prvního obchodu), a poslední den před prvním obchodem
+      const daySet = new Set([today]);
+      let baseDay = null;
+      for (const stock of allStocks) {
+        for (const entry of stock.history || []) {
+          const day = entry[0];
+          if (day >= firstDay && day <= today) daySet.add(day);
+          else if (day < firstDay && (baseDay === null || day > baseDay)) baseDay = day;
+        }
+      }
+      if (baseDay === null) baseDay = dayKey(Date.parse(firstDay) - 86400000);
+      const days = [...daySet].sort();
+
+      const holdings = {};
+      let cash = sim.startCash;
+      let next = 0;
+
+      const valueAt = day => {
+        while (next < trades.length && dayKey(trades[next].t) <= day) {
+          const trade = trades[next++];
+          if (trade.side === "buy") {
+            cash -= trade.amount;
+            holdings[trade.symbol] = (holdings[trade.symbol] || 0) + trade.qty;
+          } else {
+            cash += trade.amount;
+            holdings[trade.symbol] = (holdings[trade.symbol] || 0) - trade.qty;
+          }
+        }
+
+        let total = cash;
+        for (const [symbol, qty] of Object.entries(holdings)) {
+          if (qty <= 0.00005) continue;
+          const stock = allStocks.find(item => item.symbol === symbol);
+          let perShare = stock ? perShareCzkOn(stock, day, day === today) : null;
+          if (perShare === null) perShare = lastTradePerShare(trades, symbol, day);   // cena není k dispozici
+          total += qty * perShare;
+        }
+        return total;
+      };
+
+      const points = [{ t: Date.parse(baseDay), v: 100 }];   // před prvním obchodem = počáteční hotovost
+      for (const day of days) points.push({ t: Date.parse(day), v: valueAt(day) / sim.startCash * 100 });
+
+      return { points, baseDay, firstDay, days };
+    }
+
+    function indexPoints(key, baseDay, days) {
+      const index = allIndices[key];
+      if (!index || !Array.isArray(index.history) || index.history.length === 0) return [];
+
+      const base = valueOnOrBefore(index.history, baseDay) ?? Number(index.history[0][1]);
+      if (!Number.isFinite(base) || base <= 0) return [];
+
+      const today = dayKey(Date.now());
+      const live = overview && overview.indices && overview.indices[key] ? overview.indices[key].price : null;
+
+      const points = [{ t: Date.parse(baseDay), v: 100 }];
+      for (const day of days) {
+        const close = day === today && Number.isFinite(live) ? live : valueOnOrBefore(index.history, day);
+        if (Number.isFinite(close)) points.push({ t: Date.parse(day), v: close / base * 100 });
+      }
+      return points;
+    }
+
+    function renderPortfolioChart(sim) {
+      if (document.getElementById("trainPanel").classList.contains("hidden")) return;
+
+      const select = document.getElementById("trainIndex");
+      const keys = Object.keys(allIndices);
+      if (select.dataset.signature !== keys.join("|")) {
+        const keep = select.value || getPref("trainIndex", "^GSPC");
+        select.replaceChildren();
+        for (const key of keys) select.add(new Option(allIndices[key].name || key, key));
+        select.value = keys.includes(keep) ? keep : (keys[0] || "");
+        select.dataset.signature = keys.join("|");
+      }
+
+      const host = document.getElementById("trainSeries");
+      const note = document.getElementById("trainSeriesNote");
+      const data = portfolioSeries(sim);
+
+      if (!data) {
+        host.replaceChildren(makeElement("div", "empty", "Graf se objeví po prvním obchodu."));
+        note.textContent = "";
+        return;
+      }
+
+      const mine = data.points[data.points.length - 1].v;
+      const series = [{ name: "Moje portfolio", color: SERIES_COLORS[0], points: data.points }];
+      let text = `Od prvního obchodu (${new Date(Date.parse(data.firstDay)).toLocaleDateString("cs-CZ")}): portfolio ${signedPct(mine - 100)}`;
+
+      const index = allIndices[select.value];
+      if (index) {
+        const points = indexPoints(select.value, data.baseDay, data.days);
+        if (points.length > 1) {
+          series.push({ name: index.name || select.value, color: SERIES_COLORS[1], points });
+          const theirs = points[points.length - 1].v;
+          const diff = mine - theirs;
+          text += `, ${index.name || select.value} ${signedPct(theirs - 100)} · ` +
+            `${diff >= 0 ? "předháníš trh o" : "zaostáváš za trhem o"} ${Math.abs(diff).toFixed(2).replace(".", ",")} procentního bodu.`;
+        }
+      } else if (keys.length === 0) {
+        text += " · data indexů se objeví po dalším běhu workflow.";
+      }
+
+      note.textContent = text;
+      drawLineChart(host, series);
+    }
+
+    document.getElementById("trainIndex").addEventListener("change", event => {
+      setPref("trainIndex", event.target.value);
+      renderPortfolioChart(loadSim());
+    });
+
+    // ---- Porovnání akcií v jednom grafu ----
+    const COMPARE_RANGES = { "1M": 30, "3M": 91, "6M": 182, "1R": 366 };
+    let compareSymbols = null;
+    let compareRange = COMPARE_RANGES[getPref("compareRange", "3M")] ? getPref("compareRange", "3M") : "3M";
+
+    function saveCompare() {
+      setPref("compare", compareSymbols.join(","));
+    }
+
+    function renderCompare() {
+      if (allStocks.length === 0) return;
+
+      if (compareSymbols === null) {
+        compareSymbols = getPref("compare", "").split(",").filter(symbol => allStocks.some(stock => stock.symbol === symbol));
+        if (compareSymbols.length === 0) {
+          const preferred = ["NVDA", "AMD", "INTC"].filter(symbol => allStocks.some(stock => stock.symbol === symbol));
+          compareSymbols = preferred.length ? preferred : allStocks.slice(0, 3).map(stock => stock.symbol);
+        }
+      }
+
+      const chips = document.getElementById("compareChips");
+      chips.replaceChildren();
+      compareSymbols.forEach((symbol, i) => {
+        const stock = allStocks.find(item => item.symbol === symbol);
+        const chip = makeElement("button", "cmp-chip", `${stock ? stock.name : symbol}  ✕`);
+        chip.style.borderColor = SERIES_COLORS[i % SERIES_COLORS.length];
+        chip.title = "Odebrat z porovnání";
+        chip.addEventListener("click", () => {
+          compareSymbols = compareSymbols.filter(item => item !== symbol);
+          saveCompare();
+          renderCompare();
+        });
+        chips.append(chip);
+      });
+
+      const select = document.getElementById("compareAdd");
+      const full = compareSymbols.length >= 5;
+      const signature = `${compareSymbols.join("|")}#${allStocks.length}`;
+      if (select.dataset.signature !== signature) {
+        select.replaceChildren(new Option(full ? "Nejvíce 5 akcií" : "+ Přidat akcii…", ""));
+        for (const stock of allStocks) {
+          if (!compareSymbols.includes(stock.symbol)) select.add(new Option(stock.name, stock.symbol));
+        }
+        select.dataset.signature = signature;
+      }
+      select.disabled = full;
+
+      document.querySelectorAll(".cmp-range").forEach(button => {
+        button.classList.toggle("active", button.dataset.range === compareRange);
+      });
+
+      const cutoff = Date.now() - COMPARE_RANGES[compareRange] * 86400000;
+      const series = [];
+      compareSymbols.forEach((symbol, i) => {
+        const stock = allStocks.find(item => item.symbol === symbol);
+        if (!stock) return;
+
+        const prices = (stock.history || [])
+          .map(([day, close]) => ({ t: Date.parse(day), close: Number(close) }))
+          .filter(point => point.t >= cutoff && Number.isFinite(point.close) && point.close > 0);
+        if (prices.length === 0) return;
+
+        const base = prices[0].close;
+        const points = prices.map(point => ({ t: point.t, v: point.close / base * 100 }));
+        if (Number.isFinite(stock.price) && stock.price > 0) points.push({ t: Date.now(), v: stock.price / base * 100 });
+
+        series.push({ name: stock.name || symbol, color: SERIES_COLORS[i % SERIES_COLORS.length], points });
+      });
+
+      drawLineChart(document.getElementById("compareChart"), series);
+    }
+
+    document.getElementById("compareAdd").addEventListener("change", event => {
+      const symbol = event.target.value;
+      if (symbol && !compareSymbols.includes(symbol) && compareSymbols.length < 5) {
+        compareSymbols.push(symbol);
+        saveCompare();
+        renderCompare();
+      }
+    });
+    document.querySelectorAll(".cmp-range").forEach(button => {
+      button.addEventListener("click", () => {
+        compareRange = button.dataset.range;
+        setPref("compareRange", compareRange);
+        renderCompare();
       });
     });
 
