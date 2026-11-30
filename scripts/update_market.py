@@ -300,6 +300,68 @@ def load_intraday():
     return result
 
 
+# Indexy a kurzy měn: roční denní historie pro porovnání v trenažéru
+INDEX_SYMBOLS = {
+    "^GSPC": "S&P 500", "^IXIC": "Nasdaq", "^GDAXI": "DAX",
+    "^FTSE": "FTSE 100", "^N225": "Nikkei 225", "^HSI": "Hang Seng",
+}
+FX_SYMBOLS = {
+    "USD": "USDCZK=X", "EUR": "EURCZK=X", "GBP": "GBPCZK=X",
+    "JPY": "JPYCZK=X", "HKD": "HKDCZK=X", "TWD": "TWDCZK=X",
+}
+
+
+def download_daily(symbols, decimals):
+    """Denní zavírací ceny za rok: {symbol: [[datum, cena], ...]}. Při chybě prázdný slovník."""
+    symbols = list(symbols)
+    try:
+        frame = yf.download(
+            tickers=symbols, period="1y", interval="1d", group_by="ticker",
+            auto_adjust=False, progress=False, threads=False,
+        )
+    except Exception as exc:
+        print(f"Historii se nepodařilo stáhnout ({', '.join(symbols[:2])}…): {exc}")
+        return {}
+
+    if frame is None or frame.empty:
+        return {}
+
+    result = {}
+    for symbol in symbols:
+        try:
+            if isinstance(frame.columns, pd.MultiIndex):
+                if symbol in frame.columns.get_level_values(0):
+                    history = frame[symbol]
+                elif symbol in frame.columns.get_level_values(-1):
+                    history = frame.xs(symbol, axis=1, level=-1)
+                else:
+                    continue
+            else:
+                history = frame
+
+            closes = history["Close"].dropna()
+            if closes.empty:
+                continue
+            result[symbol] = [
+                [day.strftime("%Y-%m-%d"), round(float(value), decimals)]
+                for day, value in closes.items()
+            ]
+        except (KeyError, TypeError, ValueError, AttributeError) as error:
+            print(f"Historie {symbol} přeskočena: {error}")
+
+    return result
+
+
+def load_market_context():
+    indices = download_daily(INDEX_SYMBOLS, 2)
+    fx = download_daily(FX_SYMBOLS.values(), 5)
+    print(f"Historie: {len(indices)} indexů, {len(fx)} kurzů")
+    return (
+        {symbol: {"name": INDEX_SYMBOLS[symbol], "history": history} for symbol, history in indices.items()},
+        {code: fx[symbol] for code, symbol in FX_SYMBOLS.items() if symbol in fx},
+    )
+
+
 # ---------------------------------------------------------------- zprávy
 
 def fetch_rss(url):
@@ -667,10 +729,21 @@ def main():
 
     news = load_news()
 
+    # indexy a kurzy pro porovnání; když se stažení nepovede, zůstanou data z minulého běhu
+    try:
+        indices, fx_history = load_market_context()
+    except Exception as exc:
+        print(f"Indexy a kurzy se nepodařilo načíst: {exc}")
+        indices, fx_history = {}, {}
+    indices = indices or previous.get("indices") or {}
+    fx_history = fx_history or previous.get("fx_history") or {}
+
     payload = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "stocks": stocks,
         "news": news,
+        "indices": indices,
+        "fx_history": fx_history,
     }
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
