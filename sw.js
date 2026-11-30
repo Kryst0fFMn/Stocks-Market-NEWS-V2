@@ -1,7 +1,7 @@
 // Market Pulse – service worker: web se dá nainstalovat na plochu a otevře se i bez připojení.
 // Ceny, grafy a synchronizace (Worker, Yahoo, fonty) jdou vždy přímo ze sítě a nikdy se neukládají.
 
-const CACHE = "market-pulse-v1";
+const CACHE = "market-pulse-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (event) => {
@@ -26,7 +26,7 @@ self.addEventListener("fetch", (event) => {
   // klíč bez ?t=..., aby se pod novou adresou neukládal každý dotaz zvlášť
   const key = url.origin + url.pathname;
 
-  const networkFirst = request.mode === "navigate" || /\/(index\.html|market\.json)$/.test(url.pathname);
+  const networkFirst = request.mode === "navigate" || /\/(index\.html|market\.json|config\.js)$/.test(url.pathname);
 
   if (networkFirst) {
     // stránka a data: nejdřív aktuální ze sítě, při výpadku poslední uložená verze
