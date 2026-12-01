@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:15:52.168073+00:00",
+  "updated_at": "2026-12-01T00:17:36.286456+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -550,7 +550,12 @@
         ["2026-11-30T22:15Z", 485.85],
         ["2026-11-30T22:30Z", 485.83],
         ["2026-11-30T22:45Z", 485.79],
-        ["2026-11-30T23:00Z", 486.85]
+        ["2026-11-30T23:00Z", 486.85],
+        ["2026-11-30T23:15Z", 487.0],
+        ["2026-11-30T23:30Z", 486.4],
+        ["2026-11-30T23:45Z", 486.4],
+        ["2026-12-01T00:00Z", 486.0],
+        ["2026-12-01T00:16Z", 486.01]
       ]
     },
     {
@@ -1103,7 +1108,11 @@
         ["2026-11-30T22:30Z", 151.42],
         ["2026-11-30T22:45Z", 151.72],
         ["2026-11-30T23:00Z", 152.5],
-        ["2026-11-30T23:15Z", 152.51]
+        ["2026-11-30T23:15Z", 152.21],
+        ["2026-11-30T23:30Z", 152.18],
+        ["2026-11-30T23:45Z", 152.6],
+        ["2026-12-01T00:00Z", 152.18],
+        ["2026-12-01T00:15Z", 152.2]
       ]
     },
     {
@@ -1656,7 +1665,11 @@
         ["2026-11-30T22:15Z", 353.51],
         ["2026-11-30T22:30Z", 353.79],
         ["2026-11-30T22:45Z", 353.62],
-        ["2026-11-30T23:00Z", 354.56]
+        ["2026-11-30T23:00Z", 354.56],
+        ["2026-11-30T23:15Z", 354.56],
+        ["2026-11-30T23:30Z", 354.27],
+        ["2026-11-30T23:45Z", 354.0],
+        ["2026-12-01T00:00Z", 353.99]
       ]
     },
     {
@@ -2210,7 +2223,11 @@
         ["2026-11-30T22:30Z", 258.82],
         ["2026-11-30T22:45Z", 258.97],
         ["2026-11-30T23:00Z", 259.85],
-        ["2026-11-30T23:15Z", 259.75]
+        ["2026-11-30T23:15Z", 260.03],
+        ["2026-11-30T23:30Z", 260.32],
+        ["2026-11-30T23:45Z", 260.7],
+        ["2026-12-01T00:00Z", 260.26],
+        ["2026-12-01T00:15Z", 260.08]
       ]
     },
     {
@@ -2764,7 +2781,11 @@
         ["2026-11-30T22:30Z", 293.77],
         ["2026-11-30T22:45Z", 293.8],
         ["2026-11-30T23:00Z", 294.34],
-        ["2026-11-30T23:15Z", 294.7]
+        ["2026-11-30T23:15Z", 294.15],
+        ["2026-11-30T23:30Z", 294.44],
+        ["2026-11-30T23:45Z", 294.99],
+        ["2026-12-01T00:00Z", 294.93],
+        ["2026-12-01T00:15Z", 294.7]
       ]
     },
     {
@@ -3317,7 +3338,12 @@
         ["2026-11-30T22:15Z", 634.09],
         ["2026-11-30T22:30Z", 633.85],
         ["2026-11-30T22:45Z", 633.98],
-        ["2026-11-30T23:00Z", 636.0]
+        ["2026-11-30T23:00Z", 636.0],
+        ["2026-11-30T23:15Z", 635.16],
+        ["2026-11-30T23:30Z", 634.2],
+        ["2026-11-30T23:45Z", 633.5],
+        ["2026-12-01T00:00Z", 633.04],
+        ["2026-12-01T00:15Z", 633.0]
       ]
     },
     {
@@ -3870,7 +3896,11 @@
         ["2026-11-30T22:30Z", 411.54],
         ["2026-11-30T22:45Z", 411.95],
         ["2026-11-30T23:00Z", 412.8],
-        ["2026-11-30T23:15Z", 412.7]
+        ["2026-11-30T23:15Z", 412.91],
+        ["2026-11-30T23:30Z", 412.1],
+        ["2026-11-30T23:45Z", 412.4],
+        ["2026-12-01T00:00Z", 412.12],
+        ["2026-12-01T00:17Z", 412.04]
       ]
     },
     {
@@ -4290,7 +4320,11 @@
         ["2026-11-30T22:30Z", 136.52],
         ["2026-11-30T22:45Z", 136.52],
         ["2026-11-30T23:00Z", 137.03],
-        ["2026-11-30T23:15Z", 136.96]
+        ["2026-11-30T23:15Z", 137.18],
+        ["2026-11-30T23:30Z", 137.13],
+        ["2026-11-30T23:45Z", 137.2],
+        ["2026-12-01T00:00Z", 137.06],
+        ["2026-12-01T00:15Z", 137.04]
       ]
     },
     {
@@ -4824,7 +4858,11 @@
         ["2026-11-30T22:00Z", 575.0],
         ["2026-11-30T22:15Z", 574.12],
         ["2026-11-30T22:30Z", 575.5],
-        ["2026-11-30T23:00Z", 576.18]
+        ["2026-11-30T23:00Z", 576.18],
+        ["2026-11-30T23:15Z", 575.01],
+        ["2026-11-30T23:30Z", 575.0],
+        ["2026-11-30T23:45Z", 574.8],
+        ["2026-12-01T00:00Z", 574.95]
       ]
     },
     {
@@ -5341,7 +5379,9 @@
         ["2026-11-30T22:15Z", 322.31],
         ["2026-11-30T22:30Z", 322.31],
         ["2026-11-30T22:45Z", 323.38],
-        ["2026-11-30T23:00Z", 323.37]
+        ["2026-11-30T23:00Z", 323.36],
+        ["2026-11-30T23:15Z", 323.0],
+        ["2026-11-30T23:30Z", 323.03]
       ]
     },
     {
@@ -6392,7 +6432,12 @@
         ["2026-11-30T22:00Z", 1396.0],
         ["2026-11-30T22:15Z", 1396.25],
         ["2026-11-30T22:30Z", 1396.1],
-        ["2026-11-30T22:45Z", 1397.0]
+        ["2026-11-30T22:45Z", 1397.0],
+        ["2026-11-30T23:00Z", 1398.04],
+        ["2026-11-30T23:15Z", 1398.0],
+        ["2026-11-30T23:30Z", 1398.77],
+        ["2026-11-30T23:45Z", 1399.0],
+        ["2026-12-01T00:00Z", 1400.0]
       ]
     },
     {
@@ -6944,7 +6989,12 @@
         ["2026-11-30T22:15Z", 326.0],
         ["2026-11-30T22:30Z", 325.0],
         ["2026-11-30T22:45Z", 324.47],
-        ["2026-11-30T23:00Z", 326.5]
+        ["2026-11-30T23:00Z", 326.5],
+        ["2026-11-30T23:15Z", 326.86],
+        ["2026-11-30T23:30Z", 328.5],
+        ["2026-11-30T23:45Z", 328.88],
+        ["2026-12-01T00:00Z", 328.0],
+        ["2026-12-01T00:15Z", 327.95]
       ]
     },
     {
@@ -8608,8 +8658,8 @@
       "symbol": "AZN.L",
       "market": "Velká Británie",
       "currency": "GBp",
-      "price": 13854.0,
-      "change": -0.79,
+      "price": 13964.0,
+      "change": -0.33,
       "history": [
         ["2025-12-01", 13836.0],
         ["2025-12-02", 13800.0],
@@ -8862,8 +8912,7 @@
         ["2026-11-24", 13932.0],
         ["2026-11-25", 13926.0],
         ["2026-11-26", 14010.0],
-        ["2026-11-27", 13964.0],
-        ["2026-11-30", 13854.0]
+        ["2026-11-27", 13964.0]
       ],
       "intraday": [
         ["2026-11-24T08:00Z", 13608.0],
@@ -9045,7 +9094,7 @@
       "market": "Japonsko",
       "currency": "JPY",
       "price": 3409.0,
-      "change": 0.74,
+      "change": 0.0,
       "history": [
         ["2025-12-01", 3082.0],
         ["2025-12-02", 3045.0],
@@ -9288,32 +9337,10 @@
         ["2026-11-25", 3406.0],
         ["2026-11-26", 3377.0],
         ["2026-11-27", 3384.0],
-        ["2026-11-30", 3409.0]
+        ["2026-11-30", 3409.0],
+        ["2026-12-01", 3409.0]
       ],
       "intraday": [
-        ["2026-11-24T00:00Z", 3336.0],
-        ["2026-11-24T00:15Z", 3335.0],
-        ["2026-11-24T00:30Z", 3323.0],
-        ["2026-11-24T00:45Z", 3322.0],
-        ["2026-11-24T01:00Z", 3328.0],
-        ["2026-11-24T01:15Z", 3313.0],
-        ["2026-11-24T01:30Z", 3313.0],
-        ["2026-11-24T01:45Z", 3304.0],
-        ["2026-11-24T02:00Z", 3315.0],
-        ["2026-11-24T02:15Z", 3315.0],
-        ["2026-11-24T02:30Z", 3314.0],
-        ["2026-11-24T03:30Z", 3322.0],
-        ["2026-11-24T03:45Z", 3326.0],
-        ["2026-11-24T04:00Z", 3332.0],
-        ["2026-11-24T04:15Z", 3334.0],
-        ["2026-11-24T04:30Z", 3332.0],
-        ["2026-11-24T04:45Z", 3331.0],
-        ["2026-11-24T05:00Z", 3326.0],
-        ["2026-11-24T05:15Z", 3329.0],
-        ["2026-11-24T05:30Z", 3335.0],
-        ["2026-11-24T05:45Z", 3330.0],
-        ["2026-11-24T06:00Z", 3326.0],
-        ["2026-11-24T06:15Z", 3331.0],
         ["2026-11-25T00:00Z", 3364.0],
         ["2026-11-25T00:15Z", 3398.0],
         ["2026-11-25T00:30Z", 3398.0],
@@ -9406,7 +9433,7 @@
         ["2026-11-30T05:45Z", 3466.0],
         ["2026-11-30T06:00Z", 3452.0],
         ["2026-11-30T06:15Z", 3443.0],
-        ["2026-11-30T06:30Z", 3409.0]
+        ["2026-12-01T00:00Z", 3409.0]
       ]
     },
     {
@@ -10089,7 +10116,11 @@
         ["2026-11-30T22:30Z", 104.63],
         ["2026-11-30T22:45Z", 104.98],
         ["2026-11-30T23:00Z", 104.61],
-        ["2026-11-30T23:15Z", 104.68]
+        ["2026-11-30T23:15Z", 104.58],
+        ["2026-11-30T23:30Z", 105.06],
+        ["2026-11-30T23:45Z", 105.3],
+        ["2026-12-01T00:00Z", 105.1],
+        ["2026-12-01T00:15Z", 104.95]
       ]
     },
     {
@@ -10643,7 +10674,11 @@
         ["2026-11-30T22:30Z", 428.4],
         ["2026-11-30T22:45Z", 427.97],
         ["2026-11-30T23:00Z", 431.93],
-        ["2026-11-30T23:15Z", 432.2]
+        ["2026-11-30T23:15Z", 431.59],
+        ["2026-11-30T23:30Z", 431.47],
+        ["2026-11-30T23:45Z", 431.8],
+        ["2026-12-01T00:00Z", 431.7],
+        ["2026-12-01T00:15Z", 431.0]
       ]
     },
     {
@@ -11197,7 +11232,11 @@
         ["2026-11-30T22:30Z", 688.45],
         ["2026-11-30T22:45Z", 688.7],
         ["2026-11-30T23:00Z", 695.87],
-        ["2026-11-30T23:15Z", 695.34]
+        ["2026-11-30T23:15Z", 695.5],
+        ["2026-11-30T23:30Z", 695.8],
+        ["2026-11-30T23:45Z", 698.44],
+        ["2026-12-01T00:00Z", 696.7],
+        ["2026-12-01T00:15Z", 695.85]
       ]
     },
     {
@@ -11747,7 +11786,11 @@
         ["2026-11-30T22:30Z", 110.9],
         ["2026-11-30T22:45Z", 110.95],
         ["2026-11-30T23:00Z", 111.37],
-        ["2026-11-30T23:15Z", 111.38]
+        ["2026-11-30T23:15Z", 111.41],
+        ["2026-11-30T23:30Z", 111.2],
+        ["2026-11-30T23:45Z", 111.23],
+        ["2026-12-01T00:00Z", 111.3],
+        ["2026-12-01T00:16Z", 111.4]
       ]
     },
     {
@@ -12300,7 +12343,11 @@
         ["2026-11-30T22:30Z", 58.91],
         ["2026-11-30T22:45Z", 58.95],
         ["2026-11-30T23:00Z", 59.32],
-        ["2026-11-30T23:15Z", 59.32]
+        ["2026-11-30T23:15Z", 59.32],
+        ["2026-11-30T23:30Z", 59.29],
+        ["2026-11-30T23:45Z", 59.39],
+        ["2026-12-01T00:00Z", 59.26],
+        ["2026-12-01T00:15Z", 59.19]
       ]
     },
     {
@@ -12852,7 +12899,11 @@
         ["2026-11-30T22:30Z", 61.5],
         ["2026-11-30T22:45Z", 61.49],
         ["2026-11-30T23:00Z", 61.65],
-        ["2026-11-30T23:15Z", 61.67]
+        ["2026-11-30T23:15Z", 61.62],
+        ["2026-11-30T23:30Z", 61.6],
+        ["2026-11-30T23:45Z", 61.5],
+        ["2026-12-01T00:00Z", 61.55],
+        ["2026-12-01T00:15Z", 61.53]
       ]
     },
     {
@@ -13363,7 +13414,8 @@
         ["2026-11-30T21:30Z", 47.25],
         ["2026-11-30T21:45Z", 47.21],
         ["2026-11-30T22:00Z", 47.24],
-        ["2026-11-30T22:45Z", 47.1]
+        ["2026-11-30T22:45Z", 47.1],
+        ["2026-11-30T23:30Z", 47.1]
       ]
     },
     {
@@ -14350,7 +14402,9 @@
         ["2026-11-30T22:15Z", 23.09],
         ["2026-11-30T22:30Z", 23.08],
         ["2026-11-30T22:45Z", 23.09],
-        ["2026-11-30T23:00Z", 23.09]
+        ["2026-11-30T23:00Z", 23.08],
+        ["2026-11-30T23:15Z", 23.08],
+        ["2026-11-30T23:45Z", 23.07]
       ]
     },
     {
@@ -14359,8 +14413,8 @@
       "market": "Velká Británie",
       "currency": "GBp",
       "query": "\"Shell plc\"",
-      "price": 3691.5,
-      "change": 1.33,
+      "price": 3643.0,
+      "change": 0.54,
       "history": [
         ["2025-12-01", 2800.5],
         ["2025-12-02", 2788.5],
@@ -14613,8 +14667,7 @@
         ["2026-11-24", 3552.0],
         ["2026-11-25", 3555.5],
         ["2026-11-26", 3623.5],
-        ["2026-11-27", 3643.0],
-        ["2026-11-30", 3691.5]
+        ["2026-11-27", 3643.0]
       ],
       "intraday": [
         ["2026-11-24T08:00Z", 3551.0],
@@ -15665,6 +15718,42 @@
   ],
   "news": [
     {
+      "company": "Microsoft",
+      "title": "The latest Microsoft outage won’t be the last – incident response must catch up",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUkyQ1lVakZSaV8zeG4zeEhPM0h0clltSWJpeDA1N1lJa3F1am1Cck55b3RLOVRZTEJaWWpfck5UUnZuV3JqSWYyQ2NrcDBvakpnXzZjNmlBZHlMeU9XX0tJUk5vVy0wcGpYZFU5LVItZTJQczhlRnRHZ1F2cEVsdGtnaUNsQkFCU1hoWjl3bDVDRlhyZUt1WUp0N2tQSk9vNlN2dWF2aERHeTdybHQ2alZRbkRLamRwZnpMQWV4aFNxRmhqV1FaLUJYYVd4Zw?oc=5",
+      "time": "01.12.2026 01:00",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "IT Pro"
+    },
+    {
+      "company": "Alphabet",
+      "title": "Forget Tesla: Alphabet Has $94 Billion Riding on SpaceX’s Merger Slide",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSFVlMTl1VjZKR3lJd2lWeEtfWHZqc0c2d0ZXYTk0UU1QUllzU2xFRkJRb0tIREUzZ3EwcVNVa0l4YjJwbXJKdGZITjB2NjVQci1hb2FmdXVieVp5M0lXeEF2LXBZUGVpc0gtdnpKQVc5MFpvWDBib0g2VzFKR0VqQ3U1X0J5YzhGUlFzMXM4ang3OGM0djJuaXB4M0puc0Nobnc4Uy1qMkRPUQ?oc=5",
+      "time": "01.12.2026 00:43",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Alphabet je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "TIKR.com"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Rep. Ro Khanna Faces Questions Over Stock Trading as Nvidia Investigation Looms",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHpEX1ZQMzd0MHZUV0xpM1NDZl9JVzlVVWppbzByVkhSYVcxdmNKS25Wdll2cWJvTkpESVIxLWRabmxEOFpSaXhNeEJ1NGZXQVFUc2hER0JUUmJHZnIyT1o0cFZXMW9Razk4bEx6RXZ3Mjd5N2VvVHBOaXpaeDBwcmY5Mm9rekVDeVB5UDgtaUN2WWxXT0N0ZDEtV1ZLdzFjYlNiZDlLUFpxTElu?oc=5",
+      "time": "01.12.2026 00:42",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "SFist"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia CEO faces Capitol Hill questions over alleged spy ties, export controls",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0E1WkptaWRQdXA4UjQ4N3pBY1lISE9RS0JKZkxIR3lEZFFyc2NvMVBqQzdYVTF3SmJabnpsVmM1NTM3empRU1JoSEExN3JwTEhfVU5HRFo5clZreFJqT3RrdDZqNTYtQ01xMmRqa1lzS2hKSWlfajR3MC1jYjRVUWo0dnJ6YWFqaUdFdnFzYkdHQzZ5NXE1dS1yZ3I1OEF2YTVxTnlHYjdsU0s1YjczTmMxYU5IQQ?oc=5",
+      "time": "01.12.2026 00:22",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "cbs19.tv"
+    },
+    {
       "company": "Tesla",
       "title": "S&P500: Tesla Merger Reports and Chip Gains Put 200-Day Moving Average in Focus",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODduV2dIZGRPU2drYjNPV1lHMXctb2RTVE5LOXZ2WlJ0WTVzTzZ5OUhINjgydjgwVWhSLXkzaW5kZFc4c0tROFU1VWJLQklsVUQ0Unc0R1czNzNRLS1MZnVYR3lDdkdlR3F3WWxUVWNxVXdXZ18zWk81OUg0eEtxRzhCTzlyc3U2ZC0wTGozY2ljbFhIR2lpQUhBTDhPVWdjRkpBOGNfbjdxZFVQNVc5YmdfdE1VZWJMOWppcEQzSkdBWVp2V3pn?oc=5",
@@ -15764,8 +15853,17 @@
       "source": "The Next Web"
     },
     {
+      "company": "SpaceX",
+      "title": "Bloom Energy Stock Soars. SpaceX Could Be Its Next Big Customer.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2JqdGphY3ptOHVNLTdMQVZNbGZ3NGtKcXlGbi1ZSjhTaVBBbGJvWUhSVDF0SzZZOW9pSjE0UTB1VzhtOVd6clZyUnRMRUw3ZDNmU2lkcmowTS1NbnZfb2hIRzM2QlY0WWNSY3V5TWZVcXhITmxIMnhEQlA5S1VIWU05azQySzFuc0E?oc=5",
+      "time": "30.11.2026 22:55",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie SpaceX: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "Barron's"
+    },
+    {
       "company": "Alphabet",
-      "title": "Stock Market Today: Dow Rallies As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+      "title": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-jensen-huang-testimony/?src=A00220&yptr=yahoo",
       "time": "30.11.2026 22:52",
       "direction": "up",
@@ -15782,15 +15880,6 @@
       "source": "The Motley Fool"
     },
     {
-      "company": "NVIDIA",
-      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUxTdnl2TEVGMFNzU3hTQjg5YXl3X182aGpYUE1lMVg5WUJxZUw5cGdEM1R5ckFjaUJlc3ItaWVsbjN4VWg3UnRTVUZLWnVfaDh2dkF2Z2ZtRFZKQUJhQkR2Z0FBUzlwOFdKX252NXJEVjBjSGF2cTNBcTVXY1lHdFFwTXlZa01xZkE4WTJyMTBwdjNhZHlKWk91U1FDb2paTXdTbmY2SjRZbVpySy1YdzE4dkJjUFdBc0E?oc=5",
-      "time": "30.11.2026 22:30",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "NVIDIA Newsroom"
-    },
-    {
       "company": "SpaceX",
       "title": "SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGVlbXZ2TWZxdFcxM1VkVHg1MnVJMHAtNXhHNWdEdVI4c3pTYTZEdW5FQXlCdnVmaXRfendhUXY3T1FVcWxUTWREMEJ6NEpRRVdXUlBHYjY5NXVPaFpNeUtTRHpLZmFyVk50ZVMzYXhkMkY0c3Z2eW1hVVFGUXJhcEV4Q3BqcmFaUXc4?oc=5",
@@ -15800,15 +15889,6 @@
       "source": "WSJ"
     },
     {
-      "company": "Alphabet",
-      "title": "Google Stock Surges as Jefferies Says Gemini Neon Is Winning Over Rival AI Users",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkdQVkpUT1Y1NzJQamN2MmJ4elJjZ1hPVGkxenF4Zzh2OTJ3MWZmU3NUMDlnVHptY2o2OWl6NHdRTDkzOFpybkYzU05YZ3Z3TGtXV3BONlBmX20tMFN2aHRrUVFQcnBKSjF6VG9WSzdsWDdVRDBURFJjVjRPc294Z0tkeEktcWI5c0Q4TldTQXp1akJiQ0VfSmItTWFVSlBGUVM5TEhEb09Ld0JQSGxN?oc=5",
-      "time": "30.11.2026 22:24",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Alphabet: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "TipRanks"
-    },
-    {
       "company": "SpaceX",
       "title": "Tesla, SpaceX Shares Rise as Merger Talks of Musk's Companies Gain Momentum",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFNRelRCWHJmMzhBQWNVZHlfWjZRRHVRbGdBUDh1R2NqTGEtYjRZNzA4ODk1WkhoX1VtSWdKckZaZ242SnFqOUVwalFqZV8yNWhYcXZVQWFvUG42UGpJaDA4OGttRGRFUVk0SElud25oNVVJQThSX2F0Y0tUc090a3pWZkpkT0R0ZTZSY05CckJoTFVZbUFlVnhKVlc?oc=5",
@@ -15816,24 +15896,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Yahoo Finance"
-    },
-    {
-      "company": "SpaceX",
-      "title": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnR0U21hSWNQU3NHSmV6cnoyQ2I2XzdfWGxlTGNWV1BLZnp5cmFWdDVJSjV1OVBDUEdOQ01paFlxTVIzd3hoc2lZUGhubzhfRjQ2bjBWLXl6V0ZmZnhmZkZOY1dpVEdFYm1OUE1PZ2RBMU9SU3BNNldzQ3pBd0ZRd0NtanNTS1NHdjNKV0Vuc1VBQkhIb3hMLS1OT0JkZzZPVGJjUDkzNEFTS2RDbEE?oc=5",
-      "time": "30.11.2026 22:19",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "MarketWatch"
-    },
-    {
-      "company": "Oracle",
-      "title": "Oracle Stock Plunges 47% in 2026 as Debt Default Insurance Costs Hit Record Highs",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMExNYll2QW83S1hSYlN2dWtxR3NpZzV6Q1NFYjk5eXZ6V0doam51UDJJS3N4aVFnaGR2cGlNeGY4LUhoeVdkZV9OQ3MzLVozWUtlU0twbExGUDA3ajRJcUhVb1BVcVhsMVlxeF9VMXlNZC05Z3c2UGp2TzZ2ZHJoZnpwbUFRMlBseHJDQ2tYSUZYaHBrMENjR1I5eGpFYnJ5d0w4YWJzNFVPdw?oc=5",
-      "time": "30.11.2026 22:18",
-      "direction": "mixed",
-      "impact": "Zpráva obsahuje pozitivní i negativní signály, dopad na cenu akcie Oracle je nejasný.",
-      "source": "FinanceFeeds"
     },
     {
       "company": "TSMC",
@@ -15870,15 +15932,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Amazon je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "NeoTeo"
-    },
-    {
-      "company": "Broadcom",
-      "title": "Broadcom stock jumps 5% as Morgan Stanley names it top chip stock pick",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEdVOG1wRkhaNU1TTVZpYmJVTDExMkd0RmZkY1Rrb284OHNVR3FpSzlKMEwzS3MteGhmZWk1U1JZSER3anllV1I5QzNvemV0OFRyaE1VdE5ZQmlnd1VwRkdaQXRMUzMtLVBFS2txU2tkNjBxMm0tZ2NsWlZ1c0Z2bnhkUkJMb0gwRzRBMWxRbllyY3ZicXBwLWpRXzJjX3JOUF9jNHdyM0F6ckZ6YTJFOURvX3oxQQ?oc=5",
-      "time": "30.11.2026 20:25",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Broadcom: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "Invezz"
     }
   ],
   "indices": {
@@ -16905,8 +16958,7 @@
         ["2026-11-24", 10467.1],
         ["2026-11-25", 10426.9],
         ["2026-11-26", 10609.3],
-        ["2026-11-27", 10698.8],
-        ["2026-11-30", 10695.16]
+        ["2026-11-27", 10698.8]
       ]
     },
     "^N225": {
@@ -17152,7 +17204,8 @@
         ["2026-11-24", 58644.63],
         ["2026-11-25", 57011.62],
         ["2026-11-26", 57499.16],
-        ["2026-11-27", 58711.11]
+        ["2026-11-27", 58711.11],
+        ["2026-12-01", 60163.58]
       ]
     },
     "^HSI": {
@@ -17666,7 +17719,8 @@
       ["2026-11-25", 22.2658],
       ["2026-11-26", 22.248],
       ["2026-11-27", 22.246],
-      ["2026-11-30", 22.368]
+      ["2026-11-30", 22.3191],
+      ["2026-12-01", 22.3876]
     ],
     "EUR": [
       ["2025-12-01", 24.1619],
@@ -17927,7 +17981,8 @@
       ["2026-11-25", 24.4053],
       ["2026-11-26", 24.4053],
       ["2026-11-27", 24.4025],
-      ["2026-11-30", 24.3541]
+      ["2026-11-30", 24.4024],
+      ["2026-12-01", 24.368]
     ],
     "GBP": [
       ["2025-12-01", 27.5675],
@@ -18188,7 +18243,8 @@
       ["2026-11-25", 29.1786],
       ["2026-11-26", 29.1682],
       ["2026-11-27", 29.1567],
-      ["2026-11-30", 29.1582]
+      ["2026-11-30", 29.2167],
+      ["2026-12-01", 29.1841]
     ],
     "JPY": [
       ["2025-12-01", 0.13357],
@@ -18449,7 +18505,8 @@
       ["2026-11-25", 0.13979],
       ["2026-11-26", 0.13973],
       ["2026-11-27", 0.13966],
-      ["2026-11-30", 0.14]
+      ["2026-11-30", 0.13988],
+      ["2026-12-01", 0.1401]
     ]
   }
 }
