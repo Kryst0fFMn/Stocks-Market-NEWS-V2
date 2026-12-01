@@ -471,6 +471,49 @@
     .cmp-range:hover { color: var(--text); }
     .cmp-range.active { color: #14130f; background: var(--accent); border-color: var(--accent); }
 
+    :root { --c6: #4fd1d1; --c7: #ff9f6b; --c8: #9aa5b1; }
+    :root[data-theme="light"] { --c6: #0e8f8f; --c7: #d9692a; --c8: #7a8590; }
+
+    /* ---- karty: malý graf, cena v Kč ---- */
+    .toolrow { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-bottom: 14px; }
+    .toolrow .view-toggle { margin-bottom: 0; }
+    .price-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 16px 0 10px; }
+    .price-row .price { margin: 0; }
+    .price-sub { margin-top: 3px; color: var(--muted); font-family: var(--mono); font-size: .72rem; font-weight: 500; }
+    .spark { width: 84px; height: 30px; flex: none; }
+    .spark-line { fill: none; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+    .spark.up .spark-line { stroke: var(--green); }
+    .spark.down .spark-line { stroke: var(--red); }
+
+    /* ---- rozložení portfolia ---- */
+    .alloc-bar { display: flex; height: 22px; margin-bottom: 16px; border-radius: 999px; overflow: hidden; background: var(--panel2); }
+    .alloc-seg { height: 100%; min-width: 2px; }
+    .alloc-legend { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px 20px; font-size: .85rem; }
+    .alloc-row { display: flex; align-items: center; gap: 8px; }
+    .alloc-dot { width: 10px; height: 10px; flex: none; border-radius: 50%; }
+    .alloc-name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .alloc-pct { font-family: var(--mono); font-weight: 600; }
+    .alloc-val { color: var(--muted); font-family: var(--mono); font-size: .75rem; }
+
+    /* ---- spodní navigace (mobil a nainstalovaná aplikace) ---- */
+    .bottom-nav {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(10px); border-top: 1px solid var(--border);
+    }
+    .bnav-btn {
+      flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 0;
+      background: none; border: none; color: var(--muted); font: inherit; font-size: .68rem; cursor: pointer;
+    }
+    .bnav-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .bnav-btn.active { color: var(--accent); }
+    @media (max-width: 700px) {
+      .bottom-nav { display: flex; }
+      .tabs { display: none; }
+      body { padding-bottom: 86px; }
+    }
+
     .news-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 
     .news-item {
@@ -553,6 +596,20 @@
       <select id="marketFilter" aria-label="Filtrovat podle trhu">
         <option value="">Všechny trhy</option>
       </select>
+
+      <select id="sortBy" aria-label="Řazení akcií">
+        <option value="default">Výchozí pořadí</option>
+        <option value="up">Největší růst</option>
+        <option value="down">Největší pokles</option>
+        <option value="name">Název A–Z</option>
+        <option value="market">Podle trhu</option>
+      </select>
+
+      <select id="dirFilter" aria-label="Filtr podle směru ceny">
+        <option value="">Rostoucí i klesající</option>
+        <option value="up">Jen rostoucí</option>
+        <option value="down">Jen klesající</option>
+      </select>
     </div>
 
     <nav class="tabs">
@@ -563,9 +620,15 @@
     </nav>
 
     <section id="stocksPanel">
-      <div class="view-toggle">
-        <button class="seg active" data-view="cards">Karty</button>
-        <button class="seg" data-view="heat">Heatmapa</button>
+      <div class="toolrow">
+        <div class="view-toggle">
+          <button class="seg active" data-view="cards">Karty</button>
+          <button class="seg" data-view="heat">Heatmapa</button>
+        </div>
+        <div class="view-toggle" title="V jaké měně se ukazují ceny na kartách">
+          <button class="seg active" data-price="native">Měna akcie</button>
+          <button class="seg" data-price="czk">Kč</button>
+        </div>
       </div>
       <div id="stocks" class="stock-grid">
         <div class="empty">Načítám kotace…</div>
@@ -637,6 +700,18 @@
       <div id="trainSeriesNote" class="sync-text"></div>
       <div id="trainSeries" class="train-chart"></div>
 
+      <h3 class="rank-h">Rozložení portfolia</h3>
+      <div class="view-toggle">
+        <button class="seg" data-alloc="stock">Podle akcií</button>
+        <button class="seg" data-alloc="market">Podle trhu</button>
+        <button class="seg" data-alloc="currency">Podle měny</button>
+      </div>
+      <div id="trainAlloc" class="train-chart"></div>
+
+      <h3 class="rank-h">Riziko</h3>
+      <div id="trainRisk" class="train-summary"></div>
+      <div id="trainRiskNote" class="trade-msg err"></div>
+
       <div class="train-pick">
         <label for="trainSelect">Akcie</label>
         <select id="trainSelect"></select>
@@ -669,6 +744,13 @@
       Ověřujte informace u původního zdroje. Nejde o investiční doporučení.
     </footer>
   </main>
+
+  <nav class="bottom-nav" aria-label="Hlavní navigace">
+    <button class="bnav-btn active" data-tab="stocksPanel"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 8-9"/><path d="M15 5h5v5"/></svg><span>Akcie</span></button>
+    <button class="bnav-btn" data-tab="newsPanel"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Zprávy</span></button>
+    <button class="bnav-btn" data-tab="rankPanel"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Přehled</span></button>
+    <button class="bnav-btn" data-tab="trainPanel"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 4v3M20 12h-3"/></svg><span>Trenažér</span></button>
+  </nav>
 
   <div id="chartModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="chartTitle">
     <div class="modal-panel" id="modalPanel">
@@ -785,14 +867,19 @@
 
       root.replaceChildren();
 
-      const shownStocks = allStocks.filter(stock => {
+      const dirChoice = document.getElementById("dirFilter").value;
+      const shownStocks = sortStocks(allStocks.filter(stock => {
         const searchableText =
           `${stock.name || ""} ${stock.symbol || ""} ${stock.market || ""}`
             .toLowerCase();
 
+        const directionOk = !dirChoice ||
+          (hasChange(stock) && (dirChoice === "up" ? Number(stock.change) >= 0 : Number(stock.change) < 0));
+
         return searchableText.includes(query)
-          && (!selectedMarket || stock.market === selectedMarket);
-      });
+          && (!selectedMarket || stock.market === selectedMarket)
+          && directionOk;
+      }));
 
       if (shownStocks.length === 0) {
         root.append(makeElement("div", "empty", "Žádné odpovídající kotace."));
@@ -804,7 +891,7 @@
         const changeOf = stock =>
           (stock.change !== null && stock.change !== undefined && Number.isFinite(Number(stock.change)) ? Number(stock.change) : -Infinity);
 
-        for (const stock of [...shownStocks].sort((a, b) => changeOf(b) - changeOf(a))) {
+        for (const stock of shownStocks) {
           const change = Number(stock.change);
           const known = stock.change !== null && stock.change !== undefined && Number.isFinite(change);
           const tile = makeElement("button", "heat-tile");
@@ -855,10 +942,7 @@
           makeElement("span", "pill", stock.currency || "")
         );
 
-        card.append(
-          top,
-          makeElement("div", "price", formatPrice(stock))
-        );
+        card.append(top, stockPriceRow(stock));
 
         if (hasChange) {
           const sign = change > 0 ? "+" : "";
@@ -1773,6 +1857,8 @@
 
       renderTrainStats(sim);
       renderPortfolioChart(sim);
+      renderAllocation(sim);
+      renderRisk(sim);
 
       const positions = document.getElementById("trainPositions");
       positions.replaceChildren();
@@ -2263,6 +2349,254 @@
       });
     });
 
+    // ---- Karty: řazení, filtr směru, cena v Kč, malý graf ----
+    let priceMode = getPref("price", "native");   // "native" = měna akcie, "czk" = přepočet na koruny
+    let allocMode = getPref("alloc", "stock");    // "stock", "market" nebo "currency"
+
+    const hasChange = stock => stock.change !== null && stock.change !== undefined && Number.isFinite(Number(stock.change));
+
+    function sortStocks(list) {
+      const mode = document.getElementById("sortBy").value || "default";
+      const byName = (a, b) => String(a.name).localeCompare(String(b.name), "cs");
+      const desc = (a, b) => (hasChange(a) ? Number(a.change) : -Infinity) === (hasChange(b) ? Number(b.change) : -Infinity)
+        ? 0 : (hasChange(b) ? Number(b.change) : -Infinity) - (hasChange(a) ? Number(a.change) : -Infinity);
+      const copy = [...list];
+
+      if (mode === "up") {
+        copy.sort((a, b) => (hasChange(a) !== hasChange(b) ? (hasChange(a) ? -1 : 1) : desc(a, b)));
+      } else if (mode === "down") {
+        copy.sort((a, b) => (hasChange(a) !== hasChange(b) ? (hasChange(a) ? -1 : 1) : -desc(a, b)));
+      } else if (mode === "name") {
+        copy.sort(byName);
+      } else if (mode === "market") {
+        copy.sort((a, b) => String(a.market).localeCompare(String(b.market), "cs") || byName(a, b));
+      } else if (stockView === "heat") {
+        copy.sort(desc);   // heatmapa bez zvoleného řazení: od největšího růstu
+      }
+      return copy;
+    }
+
+    function formatCzkPrice(value) {
+      return value >= 100
+        ? czk(value)
+        : `${value.toLocaleString("cs-CZ", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} Kč`;
+    }
+
+    // malý graf za posledních ~30 dní (denní zavírací ceny + živá cena)
+    function sparkline(stock) {
+      const closes = (Array.isArray(stock.history) ? stock.history : [])
+        .slice(-22)
+        .map(entry => Number(entry[1]))
+        .filter(Number.isFinite);
+      if (closes.length && Number.isFinite(stock.price) && stock.price > 0) closes.push(stock.price);
+      if (closes.length < 5) return null;
+
+      const W = 120, H = 34, pad = 2;
+      const min = Math.min(...closes);
+      const span = (Math.max(...closes) - min) || 1;
+      const path = closes
+        .map((value, i) => {
+          const x = pad + (i / (closes.length - 1)) * (W - 2 * pad);
+          const y = pad + (1 - (value - min) / span) * (H - 2 * pad);
+          return `${i ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`;
+        })
+        .join(" ");
+
+      const up = closes[closes.length - 1] >= closes[0];
+      const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, class: `spark ${up ? "up" : "down"}`, preserveAspectRatio: "none" });
+      svg.setAttribute("aria-hidden", "true");
+      svg.append(svgEl("path", { d: path, class: "spark-line" }));
+      return svg;
+    }
+
+    function stockPriceRow(stock) {
+      const box = document.createElement("div");
+      const perShare = priceMode === "czk" ? toCzk(stock, stock.price) : null;
+
+      if (perShare !== null) {
+        box.append(makeElement("div", "price", formatCzkPrice(perShare)), makeElement("div", "price-sub", formatPrice(stock)));
+      } else {
+        box.append(makeElement("div", "price", formatPrice(stock)));
+      }
+
+      const row = makeElement("div", "price-row");
+      row.append(box);
+      const spark = sparkline(stock);
+      if (spark) row.append(spark);
+      return row;
+    }
+
+    function restoreCardControls() {
+      document.getElementById("sortBy").value = getPref("sort", "default");
+      document.getElementById("dirFilter").value = getPref("dir", "");
+      document.querySelectorAll(".seg[data-price]").forEach(button => {
+        button.classList.toggle("active", button.dataset.price === priceMode);
+      });
+    }
+
+    document.getElementById("sortBy").addEventListener("change", event => { setPref("sort", event.target.value); renderStocks(); });
+    document.getElementById("dirFilter").addEventListener("change", event => { setPref("dir", event.target.value); renderStocks(); });
+    document.querySelectorAll(".seg[data-price]").forEach(button => {
+      button.addEventListener("click", () => {
+        priceMode = button.dataset.price;
+        setPref("price", priceMode);
+        restoreCardControls();
+        renderStocks();
+      });
+    });
+    restoreCardControls();
+
+    // ---- Rozložení portfolia ----
+    const CASH_LABEL = "Hotovost";
+    const ALLOC_COLORS = ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(--c5)", "var(--c6)", "var(--c7)"];
+
+    function allocationData(sim, mode) {
+      const items = {};
+      let total = 0;
+      const add = (name, value) => {
+        if (value > 0) { items[name] = (items[name] || 0) + value; total += value; }
+      };
+
+      add(CASH_LABEL, sim.cash);
+      for (const [symbol, position] of Object.entries(sim.positions)) {
+        const stock = allStocks.find(item => item.symbol === symbol);
+        const perShare = stock ? toCzk(stock, stock.price) : null;
+        const value = perShare === null ? position.cost : perShare * position.qty;   // bez ceny: pořizovací hodnota
+
+        let name = stock ? stock.name : symbol;
+        if (mode === "market") name = stock ? stock.market : "Neznámý trh";
+        if (mode === "currency") name = stock ? (stock.currency === "GBp" ? "GBP" : stock.currency) : "Neznámá měna";
+        add(name, value);
+      }
+
+      let list = Object.entries(items).map(([name, value]) => ({ name, value })).sort((a, b) => b.value - a.value);
+      if (list.length > 8) {   // nejmenší položky sloučit, ať je přehled čitelný
+        const rest = list.slice(7).reduce((sum, item) => sum + item.value, 0);
+        list = [...list.slice(0, 7), { name: "Ostatní", value: rest }];
+      }
+      return { total, list };
+    }
+
+    function renderAllocation(sim) {
+      if (document.getElementById("trainPanel").classList.contains("hidden")) return;
+
+      document.querySelectorAll(".seg[data-alloc]").forEach(button => {
+        button.classList.toggle("active", button.dataset.alloc === allocMode);
+      });
+
+      const host = document.getElementById("trainAlloc");
+      host.replaceChildren();
+
+      const { total, list } = allocationData(sim, allocMode);
+      if (sim.trades.length === 0 || total <= 0) {
+        host.append(makeElement("div", "empty", "Rozložení se zobrazí po prvním nákupu."));
+        return;
+      }
+
+      const colorOf = (item, i) => (item.name === CASH_LABEL ? "var(--muted)" : item.name === "Ostatní" ? "var(--c8)" : ALLOC_COLORS[i % ALLOC_COLORS.length]);
+
+      const bar = makeElement("div", "alloc-bar");
+      const legend = makeElement("div", "alloc-legend");
+      list.forEach((item, i) => {
+        const share = item.value / total * 100;
+        const segment = makeElement("div", "alloc-seg");
+        segment.style.width = `${share}%`;
+        segment.style.background = colorOf(item, i);
+        segment.title = `${item.name}: ${share.toFixed(1).replace(".", ",")} %`;
+        bar.append(segment);
+
+        const row = makeElement("div", "alloc-row");
+        const dot = makeElement("span", "alloc-dot");
+        dot.style.background = colorOf(item, i);
+        row.append(
+          dot,
+          makeElement("span", "alloc-name", item.name),
+          makeElement("span", "alloc-pct", `${share.toFixed(1).replace(".", ",")} %`),
+          makeElement("span", "alloc-val", czk(item.value))
+        );
+        legend.append(row);
+      });
+      host.append(bar, legend);
+    }
+
+    document.querySelectorAll(".seg[data-alloc]").forEach(button => {
+      button.addEventListener("click", () => {
+        allocMode = button.dataset.alloc;
+        setPref("alloc", allocMode);
+        renderAllocation(loadSim());
+      });
+    });
+
+    // ---- Riziko portfolia (z denních hodnot od prvního obchodu) ----
+    function riskFromValues(values) {
+      const result = { maxDrawdown: null, volatility: null, bestDay: null, worstDay: null, days: 0 };
+      if (values.length < 2) return result;
+
+      let peak = values[0];
+      let maxDrawdown = 0;
+      for (const value of values) {
+        peak = Math.max(peak, value);
+        maxDrawdown = Math.min(maxDrawdown, (value / peak - 1) * 100);
+      }
+      result.maxDrawdown = maxDrawdown;
+
+      const returns = [];
+      for (let i = 1; i < values.length; i++) returns.push((values[i] / values[i - 1] - 1) * 100);
+      result.days = returns.length;
+      result.bestDay = Math.max(...returns);
+      result.worstDay = Math.min(...returns);
+
+      if (returns.length >= 10) {   // kolísavost dává smysl až z aspoň 10 denních změn
+        const mean = returns.reduce((a, b) => a + b, 0) / returns.length;
+        const variance = returns.reduce((sum, r) => sum + (r - mean) ** 2, 0) / (returns.length - 1);
+        result.volatility = Math.sqrt(variance) * Math.sqrt(252);
+      }
+      return result;
+    }
+
+    function renderRisk(sim) {
+      if (document.getElementById("trainPanel").classList.contains("hidden")) return;
+
+      const box = document.getElementById("trainRisk");
+      const note = document.getElementById("trainRiskNote");
+      box.replaceChildren();
+      note.textContent = "";
+
+      const data = portfolioSeries(sim);
+      if (!data) {
+        box.append(makeElement("div", "empty", "Riziko se spočítá po prvním obchodu."));
+        return;
+      }
+
+      const risk = riskFromValues(data.points.map(point => point.v));
+      const { total, list } = allocationData(sim, "stock");
+      const top = list.find(item => item.name !== CASH_LABEL && item.name !== "Ostatní");
+      const cash = list.find(item => item.name === CASH_LABEL);
+
+      const stat = (label, value, sub, cls = "") => {
+        const element = makeElement("div", "stat");
+        element.append(
+          makeElement("div", "stat-label", label),
+          makeElement("div", `stat-value ${cls}`.trim(), value),
+          makeElement("div", "stat-sub", sub)
+        );
+        box.append(element);
+      };
+
+      stat("Největší propad", `${risk.maxDrawdown.toFixed(2).replace(".", ",")} %`, "od nejvyšší hodnoty portfolia", risk.maxDrawdown < 0 ? "neg" : "");
+      stat("Kolísavost (ročně)",
+        risk.volatility === null ? "–" : `${risk.volatility.toFixed(1).replace(".", ",")} %`,
+        risk.volatility === null ? `potřeba aspoň 10 dní dat (zatím ${risk.days})` : "směrodatná odchylka denních změn");
+      stat("Nejlepší den", signedPct(risk.bestDay), "největší denní růst", tone(risk.bestDay));
+      stat("Nejhorší den", signedPct(risk.worstDay), "největší denní pokles", tone(risk.worstDay));
+      stat("Největší pozice", top ? `${(top.value / total * 100).toFixed(0)} %` : "–", top ? top.name : "žádná akcie");
+      stat("Podíl hotovosti", `${((cash ? cash.value : 0) / total * 100).toFixed(0)} %`, "z hodnoty portfolia");
+
+      if (top && top.value / total > 0.4) {
+        note.textContent = `Pozor: víc než 40 % hodnoty portfolia je v jedné akcii (${top.name}). Čím víc je portfolio koncentrované, tím víc ho jedna firma ovlivní.`;
+      }
+    }
+
     // ---- Graf akcie (kliknutí na kartu) ----
 
     const RANGE_DAYS = { "1M": 30, "3M": 91, "6M": 182, "1R": 366 };
@@ -2731,11 +3065,11 @@
 
     // ---- Karty / Heatmapa ----
     function syncViewButtons() {
-      document.querySelectorAll(".seg").forEach(button => {
+      document.querySelectorAll(".seg[data-view]").forEach(button => {
         button.classList.toggle("active", button.dataset.view === stockView);
       });
     }
-    document.querySelectorAll(".seg").forEach(button => {
+    document.querySelectorAll(".seg[data-view]").forEach(button => {
       button.addEventListener("click", () => {
         stockView = button.dataset.view;
         setPref("view", stockView);
@@ -2902,18 +3236,19 @@
       }
     }
 
-    // Přepínání záložek Akcie / Zprávy
-    document.querySelectorAll(".tab").forEach(button => {
-      button.addEventListener("click", () => {
-        document.querySelectorAll(".tab").forEach(tab => {
-          tab.classList.toggle("active", tab === button);
-        });
-
-        for (const id of ["stocksPanel", "newsPanel", "rankPanel", "trainPanel"]) {
-          document.getElementById(id).classList.toggle("hidden", id !== button.dataset.tab);
-        }
-        if (button.dataset.tab === "trainPanel") enterTrainer();
+    // Přepínání záložek: horní lišta (počítač) i spodní navigace (telefon)
+    function showTab(name) {
+      document.querySelectorAll(".tab, .bnav-btn").forEach(button => {
+        button.classList.toggle("active", button.dataset.tab === name);
       });
+      for (const id of ["stocksPanel", "newsPanel", "rankPanel", "trainPanel"]) {
+        document.getElementById(id).classList.toggle("hidden", id !== name);
+      }
+      if (name === "trainPanel") enterTrainer();
+      if (typeof window !== "undefined" && typeof window.scrollTo === "function") window.scrollTo(0, 0);
+    }
+    document.querySelectorAll(".tab, .bnav-btn").forEach(button => {
+      button.addEventListener("click", () => showTab(button.dataset.tab));
     });
 
     document.getElementById("search").addEventListener("input", renderStocks);
