@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T02:08:08.305324+00:00",
+  "updated_at": "2026-12-02T04:27:27.632007+00:00",
   "stocks": [
     {
       "name": "Microsoft",
       "symbol": "MSFT",
       "market": "USA",
       "currency": "USD",
-      "price": 487.2,
-      "change": -1.15,
+      "price": 475.46,
+      "change": -2.41,
       "history": [
         ["2025-12-02", 490.0],
         ["2025-12-03", 477.73],
@@ -258,7 +258,8 @@
         ["2026-11-24", 496.13],
         ["2026-11-25", 489.93],
         ["2026-11-27", 492.85],
-        ["2026-11-30", 487.2]
+        ["2026-11-30", 487.2],
+        ["2026-12-01", 475.46]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 494.2],
@@ -564,8 +565,8 @@
       "symbol": "NVDA",
       "market": "USA",
       "currency": "USD",
-      "price": 152.55,
-      "change": 1.37,
+      "price": 156.67,
+      "change": 2.7,
       "history": [
         ["2025-12-02", 181.46],
         ["2025-12-03", 179.59],
@@ -816,7 +817,8 @@
         ["2026-11-24", 155.38],
         ["2026-11-25", 149.3],
         ["2026-11-27", 150.49],
-        ["2026-11-30", 152.55]
+        ["2026-11-30", 152.55],
+        ["2026-12-01", 156.67]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 158.75],
@@ -1123,8 +1125,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "\"Apple Inc\"",
-      "price": 354.0,
-      "change": -1.27,
+      "price": 351.19,
+      "change": -0.79,
       "history": [
         ["2025-12-02", 286.19],
         ["2025-12-03", 284.15],
@@ -1375,7 +1377,8 @@
         ["2026-11-24", 354.07],
         ["2026-11-25", 355.58],
         ["2026-11-27", 358.54],
-        ["2026-11-30", 354.0]
+        ["2026-11-30", 354.0],
+        ["2026-12-01", 351.19]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 350.67],
@@ -1682,8 +1685,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "(Amazon OR AWS OR AMZN)",
-      "price": 258.74,
-      "change": 1.82,
+      "price": 262.48,
+      "change": 1.45,
       "history": [
         ["2025-12-02", 234.42],
         ["2025-12-03", 232.38],
@@ -1934,7 +1937,8 @@
         ["2026-11-24", 252.29],
         ["2026-11-25", 244.43],
         ["2026-11-27", 254.12],
-        ["2026-11-30", 258.74]
+        ["2026-11-30", 258.74],
+        ["2026-12-01", 262.48]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 255.3],
@@ -2241,8 +2245,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "(Alphabet OR Google)",
-      "price": 295.16,
-      "change": 7.35,
+      "price": 299.98,
+      "change": 1.63,
       "history": [
         ["2025-12-02", 315.81],
         ["2025-12-03", 319.63],
@@ -2493,7 +2497,8 @@
         ["2026-11-24", 279.05],
         ["2026-11-25", 273.1],
         ["2026-11-27", 274.96],
-        ["2026-11-30", 295.16]
+        ["2026-11-30", 295.16],
+        ["2026-12-01", 299.98]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 281.28],
@@ -2800,8 +2805,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "\"Meta Platforms\"",
-      "price": 633.47,
-      "change": 0.72,
+      "price": 647.97,
+      "change": 2.29,
       "history": [
         ["2025-12-02", 647.1],
         ["2025-12-03", 639.6],
@@ -3052,7 +3057,8 @@
         ["2026-11-24", 589.82],
         ["2026-11-25", 609.89],
         ["2026-11-27", 628.96],
-        ["2026-11-30", 633.47]
+        ["2026-11-30", 633.47],
+        ["2026-12-01", 647.97]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 593.0],
@@ -3358,8 +3364,8 @@
       "symbol": "TSLA",
       "market": "USA",
       "currency": "USD",
-      "price": 413.73,
-      "change": 3.43,
+      "price": 424.46,
+      "change": 2.59,
       "history": [
         ["2025-12-02", 429.24],
         ["2025-12-03", 446.74],
@@ -3610,7 +3616,8 @@
         ["2026-11-24", 384.68],
         ["2026-11-25", 380.14],
         ["2026-11-27", 400.0],
-        ["2026-11-30", 413.73]
+        ["2026-11-30", 413.73],
+        ["2026-12-01", 424.46]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 383.32],
@@ -3916,8 +3923,8 @@
       "symbol": "SPCX",
       "market": "USA",
       "currency": "USD",
-      "price": 137.92,
-      "change": 3.24,
+      "price": 137.5,
+      "change": -0.3,
       "history": [
         ["2026-06-12", 160.95],
         ["2026-06-15", 192.5],
@@ -4036,7 +4043,8 @@
         ["2026-11-24", 125.81],
         ["2026-11-25", 127.44],
         ["2026-11-27", 133.59],
-        ["2026-11-30", 137.92]
+        ["2026-11-30", 137.92],
+        ["2026-12-01", 137.5]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 132.53],
@@ -4342,8 +4350,8 @@
       "symbol": "BRK-B",
       "market": "USA",
       "currency": "USD",
-      "price": 574.12,
-      "change": -1.15,
+      "price": 573.72,
+      "change": -0.07,
       "history": [
         ["2025-12-02", 506.65],
         ["2025-12-03", 503.6],
@@ -4594,7 +4602,8 @@
         ["2026-11-24", 577.21],
         ["2026-11-25", 579.32],
         ["2026-11-27", 580.79],
-        ["2026-11-30", 574.12]
+        ["2026-11-30", 574.12],
+        ["2026-12-01", 573.72]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 575.91],
@@ -4881,8 +4890,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "(JPMorgan OR Dimon)",
-      "price": 322.31,
-      "change": -0.2,
+      "price": 324.11,
+      "change": 0.56,
       "history": [
         ["2025-12-02", 307.88],
         ["2025-12-03", 312.13],
@@ -5133,7 +5142,8 @@
         ["2026-11-24", 317.1],
         ["2026-11-25", 316.74],
         ["2026-11-27", 322.96],
-        ["2026-11-30", 322.31]
+        ["2026-11-30", 322.31],
+        ["2026-12-01", 324.11]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 317.85],
@@ -5399,8 +5409,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "\"Visa Inc\"",
-      "price": 428.75,
-      "change": -0.19,
+      "price": 424.97,
+      "change": -0.88,
       "history": [
         ["2025-12-02", 329.62],
         ["2025-12-03", 329.61],
@@ -5651,7 +5661,8 @@
         ["2026-11-24", 416.78],
         ["2026-11-25", 424.39],
         ["2026-11-27", 429.56],
-        ["2026-11-30", 428.75]
+        ["2026-11-30", 428.75],
+        ["2026-12-01", 424.97]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 412.52],
@@ -5903,8 +5914,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "\"Eli Lilly\"",
-      "price": 1394.3199,
-      "change": 0.14,
+      "price": 1376.9399,
+      "change": -1.25,
       "history": [
         ["2025-12-02", 1046.12],
         ["2025-12-03", 1033.56],
@@ -6155,7 +6166,8 @@
         ["2026-11-24", 1407.59],
         ["2026-11-25", 1392.22],
         ["2026-11-27", 1392.38],
-        ["2026-11-30", 1394.32]
+        ["2026-11-30", 1394.32],
+        ["2026-12-01", 1376.94]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 1375.0],
@@ -6452,8 +6464,8 @@
       "symbol": "AVGO",
       "market": "USA",
       "currency": "USD",
-      "price": 324.3,
-      "change": 3.83,
+      "price": 341.86,
+      "change": 5.41,
       "history": [
         ["2025-12-02", 381.57],
         ["2025-12-03", 380.61],
@@ -6704,7 +6716,8 @@
         ["2026-11-24", 301.08],
         ["2026-11-25", 300.86],
         ["2026-11-27", 312.34],
-        ["2026-11-30", 324.3]
+        ["2026-11-30", 324.3],
+        ["2026-12-01", 341.86]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 306.93],
@@ -7011,8 +7024,8 @@
       "market": "Tchaj-wan",
       "currency": "TWD",
       "query": "(TSMC OR \"Taiwan Semiconductor\")",
-      "price": 2325.0,
-      "change": 1.97,
+      "price": 2305.0,
+      "change": 1.1,
       "history": [
         ["2025-12-02", 1430.0],
         ["2025-12-03", 1450.0],
@@ -7256,7 +7269,7 @@
         ["2026-11-27", 2180.0],
         ["2026-11-30", 2280.0],
         ["2026-12-01", 2280.0],
-        ["2026-12-02", 2325.0]
+        ["2026-12-02", 2305.0]
       ],
       "intraday": [
         ["2026-11-26T01:00Z", 2145.0],
@@ -7334,7 +7347,16 @@
         ["2026-12-02T01:00Z", 2320.0],
         ["2026-12-02T01:15Z", 2310.0],
         ["2026-12-02T01:30Z", 2320.0],
-        ["2026-12-02T01:45Z", 2325.0]
+        ["2026-12-02T01:45Z", 2325.0],
+        ["2026-12-02T02:00Z", 2310.0],
+        ["2026-12-02T02:15Z", 2300.0],
+        ["2026-12-02T02:30Z", 2315.0],
+        ["2026-12-02T02:45Z", 2310.0],
+        ["2026-12-02T03:00Z", 2300.0],
+        ["2026-12-02T03:15Z", 2305.0],
+        ["2026-12-02T03:30Z", 2305.0],
+        ["2026-12-02T03:45Z", 2310.0],
+        ["2026-12-02T04:00Z", 2310.0]
       ]
     },
     {
@@ -9091,8 +9113,8 @@
       "symbol": "7203.T",
       "market": "Japonsko",
       "currency": "JPY",
-      "price": 3390.0,
-      "change": -1.54,
+      "price": 3406.0,
+      "change": -1.07,
       "history": [
         ["2025-12-02", 3045.0],
         ["2025-12-03", 3005.0],
@@ -9336,7 +9358,7 @@
         ["2026-11-27", 3384.0],
         ["2026-11-30", 3409.0],
         ["2026-12-01", 3443.0],
-        ["2026-12-02", 3390.0]
+        ["2026-12-02", 3406.0]
       ],
       "intraday": [
         ["2026-11-26T00:00Z", 3421.0],
@@ -9438,7 +9460,13 @@
         ["2026-12-02T01:00Z", 3403.0],
         ["2026-12-02T01:15Z", 3399.0],
         ["2026-12-02T01:30Z", 3392.0],
-        ["2026-12-02T01:45Z", 3390.0]
+        ["2026-12-02T01:45Z", 3390.0],
+        ["2026-12-02T02:00Z", 3401.0],
+        ["2026-12-02T02:15Z", 3405.0],
+        ["2026-12-02T02:30Z", 3406.0],
+        ["2026-12-02T03:30Z", 3407.0],
+        ["2026-12-02T03:45Z", 3401.0],
+        ["2026-12-02T04:00Z", 3406.0]
       ]
     },
     {
@@ -9446,8 +9474,8 @@
       "symbol": "0700.HK",
       "market": "Hongkong",
       "currency": "HKD",
-      "price": 348.0,
-      "change": -0.57,
+      "price": 342.0,
+      "change": -2.29,
       "history": [
         ["2025-12-02", 617.0],
         ["2025-12-03", 611.0],
@@ -9695,7 +9723,7 @@
         ["2026-11-27", 352.0],
         ["2026-11-30", 359.2],
         ["2026-12-01", 350.0],
-        ["2026-12-02", 348.0]
+        ["2026-12-02", 342.0]
       ],
       "intraday": [
         ["2026-11-26T01:30Z", 340.0],
@@ -9791,7 +9819,15 @@
         ["2026-12-01T07:45Z", 350.0],
         ["2026-12-01T08:00Z", 350.0],
         ["2026-12-02T01:30Z", 348.6],
-        ["2026-12-02T01:45Z", 348.0]
+        ["2026-12-02T01:45Z", 345.6],
+        ["2026-12-02T02:00Z", 343.2],
+        ["2026-12-02T02:15Z", 344.0],
+        ["2026-12-02T02:30Z", 342.8],
+        ["2026-12-02T02:45Z", 341.2],
+        ["2026-12-02T03:00Z", 339.0],
+        ["2026-12-02T03:15Z", 342.0],
+        ["2026-12-02T03:30Z", 341.6],
+        ["2026-12-02T03:45Z", 342.0]
       ]
     },
     {
@@ -9800,8 +9836,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "Anthropic",
-      "price": 106.45,
-      "change": 15.86,
+      "price": 110.76,
+      "change": 4.05,
       "history": [
         ["2026-11-19", 97.17],
         ["2026-11-20", 88.91],
@@ -9809,7 +9845,8 @@
         ["2026-11-24", 81.91],
         ["2026-11-25", 82.79],
         ["2026-11-27", 91.88],
-        ["2026-11-30", 106.45]
+        ["2026-11-30", 106.45],
+        ["2026-12-01", 110.76]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 84.3],
@@ -10116,8 +10153,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "(AMD OR \"Advanced Micro Devices\")",
-      "price": 427.78,
-      "change": 0.76,
+      "price": 463.7,
+      "change": 8.4,
       "history": [
         ["2025-12-02", 215.24],
         ["2025-12-03", 217.6],
@@ -10368,7 +10405,8 @@
         ["2026-11-24", 413.27],
         ["2026-11-25", 406.03],
         ["2026-11-27", 424.54],
-        ["2026-11-30", 427.78]
+        ["2026-11-30", 427.78],
+        ["2026-12-01", 463.7]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 437.69],
@@ -10675,8 +10713,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "\"Micron Technology\"",
-      "price": 690.46,
-      "change": 6.73,
+      "price": 731.58,
+      "change": 5.96,
       "history": [
         ["2025-12-02", 239.49],
         ["2025-12-03", 234.16],
@@ -10927,7 +10965,8 @@
         ["2026-11-24", 629.79],
         ["2026-11-25", 601.25],
         ["2026-11-27", 646.95],
-        ["2026-11-30", 690.46]
+        ["2026-11-30", 690.46],
+        ["2026-12-01", 731.58]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 674.92],
@@ -11234,8 +11273,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "(Oracle OR ORCL)",
-      "price": 110.44,
-      "change": 3.09,
+      "price": 109.23,
+      "change": -1.1,
       "history": [
         ["2025-12-02", 201.1],
         ["2025-12-03", 207.73],
@@ -11486,7 +11525,8 @@
         ["2026-11-24", 109.5],
         ["2026-11-25", 103.88],
         ["2026-11-27", 107.13],
-        ["2026-11-30", 110.44]
+        ["2026-11-30", 110.44],
+        ["2026-12-01", 109.23]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 111.8],
@@ -11788,8 +11828,8 @@
       "symbol": "INTC",
       "market": "USA",
       "currency": "USD",
-      "price": 59.2,
-      "change": 3.14,
+      "price": 62.54,
+      "change": 5.64,
       "history": [
         ["2025-12-02", 43.47],
         ["2025-12-03", 43.76],
@@ -12040,7 +12080,8 @@
         ["2026-11-24", 54.8],
         ["2026-11-25", 54.47],
         ["2026-11-27", 57.4],
-        ["2026-11-30", 59.2]
+        ["2026-11-30", 59.2],
+        ["2026-12-01", 62.54]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 56.66],
@@ -12346,8 +12387,8 @@
       "symbol": "NFLX",
       "market": "USA",
       "currency": "USD",
-      "price": 61.58,
-      "change": 1.07,
+      "price": 61.02,
+      "change": -0.91,
       "history": [
         ["2025-12-02", 109.35],
         ["2025-12-03", 103.96],
@@ -12598,7 +12639,8 @@
         ["2026-11-24", 58.87],
         ["2026-11-25", 59.41],
         ["2026-11-27", 60.93],
-        ["2026-11-30", 61.58]
+        ["2026-11-30", 61.58],
+        ["2026-12-01", 61.02]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 58.3],
@@ -12903,8 +12945,8 @@
       "symbol": "VZ",
       "market": "USA",
       "currency": "USD",
-      "price": 47.25,
-      "change": -0.61,
+      "price": 46.8,
+      "change": -0.95,
       "history": [
         ["2025-12-02", 40.61],
         ["2025-12-03", 40.67],
@@ -13155,7 +13197,8 @@
         ["2026-11-24", 47.16],
         ["2026-11-25", 47.28],
         ["2026-11-27", 47.54],
-        ["2026-11-30", 47.25]
+        ["2026-11-30", 47.25],
+        ["2026-12-01", 46.8]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 46.54],
@@ -13414,8 +13457,8 @@
       "symbol": "CMCSA",
       "market": "USA",
       "currency": "USD",
-      "price": 25.6,
-      "change": -1.84,
+      "price": 25.35,
+      "change": -0.98,
       "history": [
         ["2025-12-02", 25.32],
         ["2025-12-03", 25.71],
@@ -13666,7 +13709,8 @@
         ["2026-11-24", 25.38],
         ["2026-11-25", 25.73],
         ["2026-11-27", 26.08],
-        ["2026-11-30", 25.6]
+        ["2026-11-30", 25.6],
+        ["2026-12-01", 25.35]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 24.8],
@@ -13877,8 +13921,8 @@
       "market": "USA",
       "currency": "USD",
       "query": "\"AT&T\"",
-      "price": 23.1,
-      "change": -0.47,
+      "price": 22.77,
+      "change": -1.43,
       "history": [
         ["2025-12-02", 25.52],
         ["2025-12-03", 25.32],
@@ -14129,7 +14173,8 @@
         ["2026-11-24", 22.88],
         ["2026-11-25", 22.97],
         ["2026-11-27", 23.21],
-        ["2026-11-30", 23.1]
+        ["2026-11-30", 23.1],
+        ["2026-12-01", 22.77]
       ],
       "intraday": [
         ["2026-11-24T09:00Z", 22.39],
@@ -15716,40 +15761,67 @@
   ],
   "news": [
     {
-      "company": "Berkshire Hathaway",
-      "title": "Legendary Investor Warren Buffet Died at 96. He Issued a Warning About the Stock Market Earlier This Year.",
-      "url": "https://www.ibtimes.com/warren-buffett-dies-96-berkshire-hathaway-3810384",
-      "time": "02.12.2026 02:51",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Berkshire Hathaway: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "International Business Times"
-    },
-    {
       "company": "Alphabet",
-      "title": "Google Authenticator outage is a stark reminder of the hazards of dependence on a single source",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUFhSNHdPNzl3RzN4UEJLcExYM3hVSS1uLUtLYjlHMDYwbHBMT19XWDBFTGdQLWRmbU1iZUdOX1RseWRmajE4Q1V1TUtjanIxQzZaWGRGY1ZmVGctUS1VaW11ZWRFOGtMVndFbXRlbFo2MUdLaVU4bi1mOUI0QU1WWUxKbEpFMXRmRWNUNkFha3p3d2FkaUF4V1RIak5WRXNRVGd3VFV3eFprNXRGS2dxczZWbmFIX3BPYmtDUkd4cklFR1dCQ0RBUGRHa0xlVmlRVjYtZFEtb0kwQQ?oc=5",
-      "time": "02.12.2026 02:39",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "CSO Online"
-    },
-    {
-      "company": "Alphabet",
-      "title": "Google faces lawsuit from parents over AI in schools",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNExJXzIyaWMxaG9FWmpoaWlpSk00bnpBTkNlaVJFX2pOOHl5dm0ybFlqRXFTUGdZWmtYUXNqYmRLbV9oblZUckNZV09ZcV9FaHp6T1k4aTZZQVoxdHI1SEs5cGRWZ0licFczcWVBRFBvRUFDbUdsaHV5aEpYLXhzaC1jRkViZkpjQ1liald4dFQ?oc=5",
-      "time": "02.12.2026 02:33",
+      "title": "Google Faces Lawsuit Over Use Of Gemini AI In Classrooms",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHgtbGp0OWJ3OGNwdUl3Y24xM0c4YUZKQk11cGJWVjBDbVBueXI5eGViLU5NUWlMMXRxOUxBU2JqbTMtMzI3XzVsQWh5bFRnRDJobWdmZWRPVzM3MDdQWktPS2JNS1VXNmhQTU01U2pvVGxkWlpvaUc3WWhKQzRFaVNScDB4cmRkb3d5eVlURjFUUDNSMUFMUk0xeV9BNFRsaG9Z?oc=5",
+      "time": "02.12.2026 05:23",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "WTOP News"
+      "source": "BusinessToday Malaysia"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft (MSFT) Outlook Outage Could Cost Nearly $500 Million in Revenue",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVNPRUxFTHR2WDJQdG90cWJnTmE4U05PUVNsUlN4X3NOVjdmdVNGNWJBTWkzRzlfcEFKZUppR1ZqMTRGTmt6cUN6RGJyak5Tb1h6LTFlRmpvVkJpTVduQkFwZXdHYUE1QVFyd0s2X181RE1NSU85SG5FTGVQb3A4RkRTbmtMM0lrYUJqZXhzYndPN21sRzJ0dmJtbWR5blBsMWlEam52b2N1Rm84U0E?oc=5",
-      "time": "02.12.2026 02:18",
+      "company": "SpaceX",
+      "title": "Vermilion board seeks dismissal from SpaceX lawsuit",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWlMbm5XMDJ4aUFIRVA1ZmZkYmttWVpVLWdLM2NVOEQtNWkwZmxDYkxPXy1TdmZfSVUwYVU5MXZvMURKMi1leVdtQmpQb0dmWFhHYkRsandNYjE4SDFTWlBCeHNIdFZHMFdtd29UQjhhbVlaSG1xLUwwbEplRXRmWVJTTzVYVVFQN1IyOGlTYkVkZ19JTElZ0gGrAUFVX3lxTE40X1hwVzZMOGQ4RFZUSGdPZGI5TlhqT05wVXYwSXpucHpKX0NDRUFidzZudDlBS2dRdXl2T0w4OXdnTERLUUJOZXM1TVI0cjBoX0ZFN0pvZTNBS1ptQXhBaHdaNktFR25hTDdaenktRXBzTVNNVXFEV2EtOXlJT0luTmNGLUlXYjlLT3hxT1lPdHRIMmdzeFNYd3dQa29sa2Frblh2cC0tcXY1TQ?oc=5",
+      "time": "02.12.2026 05:08",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "GuruFocus"
+      "impact": "Může vést k poklesu ceny akcie SpaceX: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "KATC"
+    },
+    {
+      "company": "Alphabet",
+      "title": "Parents file lawsuit to remove Google’s Gemini AI from schools",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTk1MZTdpRENJT0Voa2c5MGFrWU5FNjFCeW9nLTRXazE0ZmZoNXpicW0zcVM0Wk5hMjN0dVEzZzQ0Vm95Q3VSSV9RQUNmdEV6ZE1RYTA1aUJUMC1kMEY3V3pBMDdDLUtnUHlMYVRLb3kyWWYzY3NwWWEzcHpTQ01lR2c2QWc0WW9tTUNmbw?oc=5",
+      "time": "02.12.2026 04:51",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Ticker News"
+    },
+    {
+      "company": "AMD",
+      "title": "AMD (NASDAQ:AMD) Stock Jumps 8% as Waymo Picks Its Chips for Robotaxis",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQaVdYTFdrc3o1R2dJY3pQZVQ4YWRRTWp3Ql9fT1V6eTR0TnJreTFfSzZCN3lTaDB0VXkySC1jOGxQejF0akp0NksyY1VHQmt4R2R0Yl92OGcxMTF4ZFRZeG1sYkN5aV9hSzJjZWwyYm0?oc=5",
+      "time": "02.12.2026 04:45",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie AMD: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "Stocks Down Under"
+    },
+    {
+      "company": "Alphabet",
+      "title": "Google Gemini Lawsuit: US Parents Sue Google Over AI Chatbot in School Products",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUF9OWEJlZXRXeDZnOFdaT0MtR2FZSENVZGxGa1RaSktLUGlQZnVQbS1SbUJ1OXhFTThTcG5YYkJ4MFNkZjNKVFVRN2l1LU5QR3FGS19fMmhMNFdrei1kSUIxSUZ3d2pidTAyR0VYQUlCbHBpcTBtZDAwQjRNQVhfamNwZnNQb3RLQXR5dzNKS3lBYVNUdFE?oc=5",
+      "time": "02.12.2026 04:11",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "theopenpress.in"
+    },
+    {
+      "company": "Amazon",
+      "title": "Amazon job cuts hit HR, books and Kindle units in latest layoffs",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUmZKWnpkQkJPUW05RWdBNFQ3Tko0MXd5ZFJOdk9QeWktY0gyRXFJblVmdjNmZXR6cTc3QURkMUNvYy0zMm83YUN0bldZT09qMGY5azVtbGNXbllFSGxmN3FzVjRBc05tOE5DSzVuMzBULXNXOGNRejFBYUJLaDNVajlBM2R2cUhkU0Q3YnY3WXpOd3hfMENLSlJsU2JkRGtMcXJwZ3RkcGZPczhnTWc?oc=5",
+      "time": "02.12.2026 03:44",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Amazon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "Human Resources Director"
+    },
+    {
+      "company": "Micron Technology",
+      "title": "Micron Opens $35.16 Billion Buyback Window Under Strings Attached by CHIPS Act",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQenp6dDlBNEVkYlZxRmQ1RGRlTGdUT0NkWjhUOXJ4NS1weFQ2dnBSMktYNVZwSGJtTGR1MEpHbUJLZjJEREQ2c1d6YUJaTTBJVFJid29KY25WRXp2cWtBUHRvN3FfQ0RBSDlSQXJRQjRhWFJ3eWp1V2Y5R0RHMndBSkhjOGtGbHYwNTdDc19GVVBtV3J0b0FCX1FnTzJVSVlxU0NNRDlxQWZYLXNyQXpWb0hIVnZlbEJSSUF1OEh3VXpXemxTTklRUGRTUHp6VXhrVUZMNTljcUsyd285OU9hb2dCUQ?oc=5",
+      "time": "02.12.2026 03:33",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Micron Technology: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "ad-hoc-news.de"
     },
     {
       "company": "Comcast",
@@ -15770,15 +15842,6 @@
       "source": "TIKR.com"
     },
     {
-      "company": "Alphabet",
-      "title": "Parents Sue Google Over School AI as Quebec Court Approves Lawsuit",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lNzE5TGVRVl9iXzcweWVNNjBtSnZobl83RTh0U1JEVUtJVU9qNEprNjRkVzN0NDlHdDBvd0x1Ul9MUl9XU3pQLUdEdGQ4NDhaZlQtVVVxR1ZjODRKeEJydHlRU191QQ?oc=5",
-      "time": "02.12.2026 01:57",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "cwibc.co.id"
-    },
-    {
       "company": "Microsoft",
       "title": "Outlook Outage's Cost Comes Into Focus as Microsoft Admits Microsoft 365 Commercial Cloud Revenue Took Nearly $500 Million Hit",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HUDBIdWVnQTRFTTBDRmhjR1lGNzdXS3FkTHA3d2VmZUdiZ1hrSHE0bTJBTlROdkMxN0lqWE13clBCQ01KbVBFQjctN1dtQnZiTzctVTdJN1ZQWllhdmdWMkNxdzVzRDRuOEl6RHhSRjFtYmNLU1E?oc=5",
@@ -15788,19 +15851,37 @@
       "source": "BigGo Finance"
     },
     {
-      "company": "Apple",
-      "title": "TRADE SECRETS NEWS: OpenAI asserts trade-secret counterclaim in Apple’s employee-secrets lawsuit",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbzRIaXgza3UzcklucFBmOTFZNlBrZmk1NjJ1c0lEY2FMVnhDZl9oR0FKZ1pqaktjb3FCNm92eVNfdW1DeWQwLV9Zd2N2U1NFZGdLbm45dzVtUG9uRm5mZHRIcTU4U2lEUFhfRko0MkIzeF9tMGFkZ1ltbFBJSXBMYVJtLXUtdjVyVmlQV0Y0Z2g2aFNsWHNfLUlmVTU0R0ljOWpkVl9ob1p2RXNFR2VHcndWT05NYVRrbm1raEpocW16aHVCTlBSS2VDWmlhYjdvYWtORlJXdjViaE9YRnVEY193VXppRy1IWlFTMG1vdmJwaHF6R1E?oc=5",
-      "time": "02.12.2026 01:26",
+      "company": "Berkshire Hathaway",
+      "title": "California lawsuit accuses Berkshire Hathaway-owned truck stop company of gas price manipulation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0JCQ3Z3S1FGT3U5X1JIUExsYWFqamNHaTFhMGd6OFZCMlB6QVpTNEowM3dHcTd2dmdfUGVxQUNEdzMwRDR1cmhsaURtdDBaLTlTcm94cG40R1ktUUlEdmhPTy11Z21GeTZISFZ4eEFEU29vT25vYVo0cF9ManV0VlVMQWh4dw?oc=5",
+      "time": "02.12.2026 01:22",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Apple: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "VitalLaw.com"
+      "impact": "Může vést k poklesu ceny akcie Berkshire Hathaway: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "KCRA"
     },
     {
       "company": "Microsoft",
       "title": "Quantifying the Impact of the Microsoft Outlook Outage: Potential Losses Near $500 Million; Microsoft 365 Commercial Cloud Revenue Growth Expected to Decrease by 1-2 Percentage Points",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2tnZEZqUzZ0RlFvRVRlbWdPcEpxeEhxUG9Mb1RuV2lOaV9OWnlnVTJlMFZwaUhidXFfeEpZOF9ld3Jjdy1iLTR0end0TmdURTh1NXZHLV9uQU82OHNmMHRHMmtBYzY4VTc5SDNSMnl0MmlDcUZaTWpYaVR5MzhaaWhYMTJqUGVtU3NpYUFGcXlvNW9jYXRrdmZRZlZscEZqSHVfVnVOaFJ2LWR0ZE16VnUzYlBHZw?oc=5",
       "time": "02.12.2026 01:16",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "Moomoo"
+    },
+    {
+      "company": "Apple",
+      "title": "AAPL: Apple defined, key history, primary product lineup",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YT25nRDV2WDBrbkJNcGEtUTVaMXUwRUZiQjFPWURPanYxM0RaRE9yblZHZFJMbmpWT2FmaXhCanlyWFNwM2ZF?oc=5",
+      "time": "02.12.2026 01:10",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Apple: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "9to5Mac"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Quantified Impact of Microsoft (MSFT.US) Outlook Outage: Potential Losses Near $500 Million; Microsoft 365 Commercial Cloud Revenue Growth Forecast Revised Down by 1-2 Percentage Points",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0ZRY08yOF9EZ1RSS2tqS0lLWkxJOFRjV053X3ZsRGZHTzNqZmxoZHBYTEo4R2ozVy0tYWk0Vlk5aEdVc0NuckVHYWpjLWtSMzAwZ1pWTWR2UXlLNmRRWjl3MTZMaks0THJoc0tKNzJtUUNma19nNUJNX1NpMlBLc00xSXRxWlJKNk15RmdnOXVMN2g0V01rYlhyd3F0OV80YVZjY2lNQk5wTlhTTXlGVWRkYTRLNFNFZmc?oc=5",
+      "time": "02.12.2026 01:10",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
       "source": "Moomoo"
@@ -15824,6 +15905,15 @@
       "source": "조선일보"
     },
     {
+      "company": "Micron Technology",
+      "title": "Micron Soars 6% as CEO Sees Memory Crunch Through 2028, Calls Memory a “Strategic Asset”",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWNLY3NSVHlPeVhEbmtjU3NGR3QwOEdUYnczMjRiYkRGMGRVVU9tRWk5UERnbW90ZklwUF9ob1ctbnhkQVFCU3dkU3VxTGxfUGZZUHRmdkhXZjNtMlBMNG9vRjFpNUdsT3ZndmlGMHNoVUZfTzgzX1NPLU9sOWlQU2traVdYU0VMRDduTk5pckFmNmpKS1NaWUctUkZBOXlTX3VhVlUtVy1scXp5Rkh1bG9ISjBVbUhpVGFySzJqZ2M?oc=5",
+      "time": "02.12.2026 00:42",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Micron Technology: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "TIKR.com"
+    },
+    {
       "company": "NVIDIA",
       "title": "California attorney general planning aggressive probe into Nvidia CEO Jensen Huang",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTTVpMXZfMnNWMmRsRDFzX0pCSXgxdHF0NnJub0RaeHVweHZoMVRSTV9aN29fY2dEZGJIMWZvNXFDeXlQLXBRMU9OMUFiSVpYQlpXMkFiWGVYZnhTNVdjV3ZvMlZlRmVkN0xvZEEtelhlOVRmLTI4NTc1ckdUeDRnYjRUSG1ub2staF83eXRTUVM5NlRNcFdqQUxTamhyVFp1Q2d5WEZZSWNPRTdy?oc=5",
@@ -15831,33 +15921,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "CBS News"
-    },
-    {
-      "company": "AMD",
-      "title": "AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI’s “Most Transformative Applications”",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWmtDaWx5c1hKeUdMQmVwV0lyUWFmXzFqcTVnLW9mWEQtYjROQmJjS1d5T3BDX05NNHMwR0Z2QmV0X3hDXzBubHp5dUFuUFBfSGNsX2lfU2FKa2w4WjBxX1JpQXRUbW9QVW5lY0ctaDRTV0tCN2pMbUtRRzBuZmRxTElqZjYtNlZRX2tPY1RGeUxHSXNRRlhGckZ6UTVCUmpZRlpab1ozY3l3dWVoVkpvd0xnTWpaNkhkbk1lYkxyU3ByaUxfa3FmUmxVRE1SLWNI?oc=5",
-      "time": "02.12.2026 00:37",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie AMD: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "TIKR.com"
-    },
-    {
-      "company": "Micron Technology",
-      "title": "Micron Soars 6% as CEO Sees Memory Crunch Through 2028, Calls Memory a “Strategic Asset”",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWNLY3NSVHlPeVhEbmtjU3NGR3QwOEdUYnczMjRiYkRGMGRVVU9tRWk5UERnbW90ZklwUF9ob1ctbnhkQVFCU3dkU3VxTGxfUGZZUHRmdkhXZjNtMlBMNG9vRjFpNUdsT3ZndmlGMHNoVUZfTzgzX1NPLU9sOWlQU2traVdYU0VMRDduTk5pckFmNmpKS1NaWUctUkZBOXlTX3VhVlUtVy1scXp5Rkh1bG9ISjBVbUhpVGFySzJqZ2M?oc=5",
-      "time": "02.12.2026 00:37",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Micron Technology: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "TIKR.com"
-    },
-    {
-      "company": "Comcast",
-      "title": "Versant Board Chair David Novak Resigns Due to Personal Health Reasons",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNEY3MFA1c2tnZ1hiYnRtR0ZrZVltdmpad0gzaENreUxBOTIzNFZaT2tpdUk0Y2hSX2hFWk1acXlmdUl5ZDJUM0pfRjlEN2xUeHREUVV5RHVwVktwTnpqOEg0U3VscVhQZ1lTYWZqTW92ajZpLUV4WGZwVVI4cUxCbGpSVFNmUzg?oc=5",
-      "time": "02.12.2026 00:36",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Comcast: odchod klíčového manažera zvyšuje nejistotu o dalším směřování firmy.",
-      "source": "Yahoo Finance UK"
     },
     {
       "company": "SpaceX",
@@ -15912,24 +15975,6 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie AMD: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "TIKR"
-    },
-    {
-      "company": "Broadcom",
-      "title": "Stock Market Today, Dec. 1: Marvell Technology Surges 6% Ahead of Earnings on AI Infrastructure Demand",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/",
-      "time": "01.12.2026 23:15",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Broadcom: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "Motley Fool"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta Platforms (NASDAQ:META) Stock Jumps 2.3% Following Analyst Upgrade",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZHhDYnFkR0lHN1hacWQyUFZVWGkzeXpObFRvNWI1ekVzNDlpazR0Y1hHMDNaOWRRWGZ1OE1fVVJQWWtIMEdVOWhSZXk3cE9ONDJuTUlVaGtIT2luZUw2WHo4NE5YalBULU1iUFJ4ZmRfZ0JxelphUkRnV1ZjbDVVaG1GUTYxby01OUYxRjA2SnJBNEVmMUE4VnJpLVNGUjU5bnpibGlPUE41dDZzbHlaVmRIOXFXVko4WFBXUld4RGZ2NXVZSkE?oc=5",
-      "time": "01.12.2026 23:13",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Meta: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "MarketBeat"
     }
   ],
   "indices": {
@@ -16700,7 +16745,8 @@
         ["2026-11-25", 24702.13],
         ["2026-11-26", 25215.52],
         ["2026-11-27", 25441.24],
-        ["2026-11-30", 25373.68]
+        ["2026-11-30", 25373.68],
+        ["2026-12-01", 25558.8]
       ]
     },
     "^FTSE": {
@@ -16958,7 +17004,8 @@
         ["2026-11-25", 10426.9],
         ["2026-11-26", 10609.3],
         ["2026-11-27", 10698.8],
-        ["2026-11-30", 10695.2]
+        ["2026-11-30", 10695.2],
+        ["2026-12-01", 10785.4]
       ]
     },
     "^N225": {
@@ -17205,7 +17252,8 @@
         ["2026-11-26", 57499.16],
         ["2026-11-27", 58711.11],
         ["2026-11-30", 60070.75],
-        ["2026-12-02", 61559.17]
+        ["2026-12-01", 60355.85],
+        ["2026-12-02", 60853.89]
       ]
     },
     "^HSI": {
@@ -17456,7 +17504,8 @@
         ["2026-11-26", 22226.88],
         ["2026-11-27", 22694.77],
         ["2026-11-30", 22902.43],
-        ["2026-12-02", 22586.68]
+        ["2026-12-01", 22800.89],
+        ["2026-12-02", 22550.64]
       ]
     }
   },
@@ -17721,7 +17770,7 @@
       ["2026-11-27", 22.246],
       ["2026-11-30", 22.3191],
       ["2026-12-01", 22.3924],
-      ["2026-12-02", 22.413]
+      ["2026-12-02", 22.404]
     ],
     "EUR": [
       ["2025-12-02", 24.1457],
@@ -17983,7 +18032,7 @@
       ["2026-11-27", 24.4025],
       ["2026-11-30", 24.4024],
       ["2026-12-01", 24.3689],
-      ["2026-12-02", 24.3306]
+      ["2026-12-02", 24.289]
     ],
     "GBP": [
       ["2025-12-02", 27.4684],
@@ -18245,7 +18294,7 @@
       ["2026-11-27", 29.1567],
       ["2026-11-30", 29.2167],
       ["2026-12-01", 29.1851],
-      ["2026-12-02", 29.1638]
+      ["2026-12-02", 29.1583]
     ],
     "JPY": [
       ["2025-12-02", 0.13372],
