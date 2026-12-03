@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:44:24.720062+00:00",
+  "updated_at": "2026-12-03T07:10:38.823415+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -7369,7 +7369,12 @@
         ["2026-12-03T03:30Z", 2320.0],
         ["2026-12-03T03:45Z", 2310.0],
         ["2026-12-03T04:00Z", 2320.0],
-        ["2026-12-03T04:15Z", 2315.0]
+        ["2026-12-03T04:15Z", 2325.0],
+        ["2026-12-03T04:30Z", 2330.0],
+        ["2026-12-03T04:45Z", 2325.0],
+        ["2026-12-03T05:00Z", 2325.0],
+        ["2026-12-03T05:15Z", 2325.0],
+        ["2026-12-03T05:30Z", 2315.0]
       ]
     },
     {
@@ -9126,8 +9131,8 @@
       "symbol": "7203.T",
       "market": "Japonsko",
       "currency": "JPY",
-      "price": 3422.0,
-      "change": 0.38,
+      "price": 3447.0,
+      "change": 1.11,
       "history": [
         ["2025-12-03", 3005.0],
         ["2025-12-04", 3103.0],
@@ -9371,7 +9376,7 @@
         ["2026-11-30", 3409.0],
         ["2026-12-01", 3443.0],
         ["2026-12-02", 3409.0],
-        ["2026-12-03", 3422.0]
+        ["2026-12-03", 3447.0]
       ],
       "intraday": [
         ["2026-11-27T00:00Z", 3419.0],
@@ -9480,7 +9485,16 @@
         ["2026-12-03T03:30Z", 3422.0],
         ["2026-12-03T03:45Z", 3420.0],
         ["2026-12-03T04:00Z", 3425.0],
-        ["2026-12-03T04:15Z", 3421.0]
+        ["2026-12-03T04:15Z", 3422.0],
+        ["2026-12-03T04:30Z", 3426.0],
+        ["2026-12-03T04:45Z", 3433.0],
+        ["2026-12-03T05:00Z", 3429.0],
+        ["2026-12-03T05:15Z", 3434.0],
+        ["2026-12-03T05:30Z", 3444.0],
+        ["2026-12-03T05:45Z", 3443.0],
+        ["2026-12-03T06:00Z", 3436.0],
+        ["2026-12-03T06:15Z", 3423.0],
+        ["2026-12-03T06:30Z", 3447.0]
       ]
     },
     {
@@ -9488,8 +9502,8 @@
       "symbol": "0700.HK",
       "market": "Hongkong",
       "currency": "HKD",
-      "price": 340.6,
-      "change": -1.28,
+      "price": 341.4,
+      "change": -1.04,
       "history": [
         ["2025-12-03", 611.0],
         ["2025-12-04", 612.0],
@@ -9737,7 +9751,7 @@
         ["2026-11-30", 359.2],
         ["2026-12-01", 350.0],
         ["2026-12-02", 345.0],
-        ["2026-12-03", 340.6]
+        ["2026-12-03", 341.4]
       ],
       "intraday": [
         ["2026-11-27T01:30Z", 339.6],
@@ -9841,7 +9855,15 @@
         ["2026-12-03T03:00Z", 341.4],
         ["2026-12-03T03:15Z", 340.4],
         ["2026-12-03T03:30Z", 339.8],
-        ["2026-12-03T03:45Z", 340.6]
+        ["2026-12-03T03:45Z", 340.6],
+        ["2026-12-03T05:00Z", 340.0],
+        ["2026-12-03T05:15Z", 340.0],
+        ["2026-12-03T05:30Z", 340.2],
+        ["2026-12-03T05:45Z", 341.4],
+        ["2026-12-03T06:00Z", 341.6],
+        ["2026-12-03T06:15Z", 342.2],
+        ["2026-12-03T06:30Z", 341.8],
+        ["2026-12-03T06:45Z", 341.4]
       ]
     },
     {
@@ -15758,13 +15780,103 @@
   ],
   "news": [
     {
-      "company": "SpaceX",
-      "title": "Nvidia signs deal with SpaceX to build data centres in space",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb1dQUkZKUUQ1ak9ETVhQVjZJSmhmRGNLYUFWVnN6aTd3Tjd4MExJcG02a1pVWk9JRVRnSFZRN1p2eks4a3JSVHZpamc2eEhSNS1QbXZCWkZxLUFuVTliMDk2SzZpQjl2Q05US2xhbm5qYlZXbks5a2xRdWNPeEcxTXpaaUhBV1ctMHZZNmppdG5RdGl1bUlYcG5nRW13d3QtemhsWlJR?oc=5",
-      "time": "03.12.2026 05:00",
+      "company": "Alphabet",
+      "title": "Google Gemini schools lawsuit: initial docket record",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjM1SkZwdUNHWS1PNjk0ZTFRQXhWQlpJUFoybmVxbTVVWENmZnZhZmF3MFE0Nkszb3hSMFlFdkFfNWdkNXZtM0lGdzQwMzB2WXhYR05JX1BkN1ZnaVg0RTlpaDM2RFVZazFQQkFrZVlBSWlQRDlvcm83V201djU3MGtMT1B1UQ?oc=5",
+      "time": "03.12.2026 08:08",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "NeoTeo"
+    },
+    {
+      "company": "Tesla",
+      "title": "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: ‘Just Merge and",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkxTN2ZPb1h3bVMxZURlZ3RKMnplUUxlaGM4Sjg2bDBXQkNQWWpLX2tNSVVuY0kzUFAtaDVaVjFNMElPTktjZVBZdXZaNlp0MGpya3VqZzN4aXVwR05jTnpsS2ZSdlo3a1JsX0xtTWlENHZHLWNIN0FoZE1ST2xoTTRab3ZDWW5VLXg0c2d5akF5Z2s3WHpNcnJ4S0tKeWxSTzBHYVhmbVVPaW9hLXd4ZjZ1SEVWTmJSTTlzSFRiUlBrdw?oc=5",
+      "time": "03.12.2026 08:00",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Benzinga"
+    },
+    {
+      "company": "Alphabet",
+      "title": "Google Sued Over Gemini AI on School Chromebooks",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXkxZjhycU1YVkZzWTJGbjdoMnJBaWwxN3pHbHRscFhGRTIyYmZyZkZLRm81RXdtNkRzMVJiR3FzeHBRa0hHalkwWU1STFdfd1U0WjNkOUN1SXEtOGpuNHVUUEhnS1YyWWxTcUJ1MzhSeU5LOUhKcTBLaDNXS0VqVWYxMTZoMjBzeVIyUGsyNVFSNVVUMlFzX2U3MS1QdmVuYjlCUE1sWW1TbHBsVVBoZjlsTQ?oc=5",
+      "time": "03.12.2026 07:36",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "openclassactions.com"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft’s commercial business CEO Judson Althoff on Outlook outage: We let the world down, it was not a",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdXZCek5yeV82WlQ3QXdJNVMwX1R3TXAwRFlKR2NlazFnRDVxckFBRlNRem5zUzNyOFpvUTc4amlaSmZMcUZ1V3k2S3k0azhHcDNYb0ZwY0NLUnQ5WU54T25rbmJWSG9sVTljQkVHRkhUTjhZdzBEcEtkWXZmZ3N0OVRVeGQwM3RDdUJXUkk5TkJMRVlBclVONnpCQTVKX2VORUlTdHVhS3BEMGpmTkpTbklCRmRuU2xtcjNXbnplVVBRS3AtNzZPVnozS192czdVdElLaXZuNnMtNE5MZ1JWenNrYlZ0U1VuX1E3V21wM0VvSnM5bWFKNy12OVlGOW5mVkZMVW1FbVpSWHlNb2RpOVJRZlJ4OGYtNmtRMUx3aF83eVE5WlZMbkVR0gGvAkFVX3lxTE5zTW5CZ1ZOc3h0aUw3WHBubm5oX3Bzcms3OXRBemItNkdvMjJlbUtVNVI1NzhUcWxnbXRldkZ3OTl2ZHBocFZfNUFneVQyR3NRUi1aSjJJVGVwd0pRODhMSEg2OEtHdk1KQ1B3ZVdwZzU5NGk4djQtYWR3V3dycVJvRVNfaWctcUg4cnRJSVVPYzZ0SVcwVXF5UV9KRDUxVVJLSW5yTWxSQjdhUUltZThHcFVSbUNoYUFUdDNLUHNLUU9LT1k4UU9va2lESVFvUkE3dXZZZmZOWUxIdHpTcWx6UDBtNm1iT2tRbW83c1U1cnFSQVk5Y0hlck9NbGVHVmYxTTF6WFVLOG1iRVVlWVVyb2NlbzVwcUd5QWhpaWc4TEVUT09lbmZDVGM5YzBoVQ?oc=5",
+      "time": "03.12.2026 07:36",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "The Times of India"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Snowflake and Microsoft strengthen AI alliance with multi-billion-dollar cloud deal",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlA5ZEdOOEFYZ1FGaFYxa3dKTkZVNWxrSV9KTDNzRzR5VHBaeS1aNEpVMDYzbGk3UnZJX0tBclYzZ04wV0xWMm93RmI5RDlRRXFPN2MyTjdPTURHaURqc1ZuR1FpMDc0aWRzYUx6YlFYa3V5dDMwenlNZHRuN2ZGNC13MnJmRzFJVTh4ajRsVWdUa2tWRXJZZWJxYkFnVFI3MEFxak5BbVVySUpZdnE4MEVGWDA4N2tv?oc=5",
+      "time": "03.12.2026 07:30",
       "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie SpaceX: nový kontrakt nebo partnerství může zvýšit budoucí tržby.",
-      "source": "New Age BD"
+      "impact": "Může vést k nárůstu ceny akcie Microsoft: nový kontrakt nebo partnerství může zvýšit budoucí tržby.",
+      "source": "Indian Television Dot Com"
+    },
+    {
+      "company": "Tesla",
+      "title": "StoneX Reaffirms Bullish Thesis for Tesla Stock Price Prediction 2027 Amid SpaceX Merger Deal",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRE9DOFJVTHhZUl9QVVp5aGRBQ3J6b2puQ1Y1NUdLR0FKTDFBUWlJNjBSYU5jUmtnVUFoRTlTQ1FmSk1KOThGcUVMN0tOUlE1Nm1tZ01XVW5IalNtd0ZIUDZGdlhGcEQ0MFhyUEZoamxvZktPYk9mX0FrMWU0TkR3RFI0SHBaeWtWUGl5Y1lRR0ItM2VocEpIeURrZ2ZZeFVGcUFpWDhHR0hlQ0tiQUc5M2xvZzVZZ3NXZVdvZjZLSEItQ2RzX3FtQUNxdw?oc=5",
+      "time": "03.12.2026 07:04",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "CryptoRank"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia lawyer's comments show no one oversaw export controls, US lawmakers say",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHBZWFMtbFk2OU5TZzBMY0xZR1c3T1F6NWJGX3E2aERscHNJWnppcjl1d09WYkNrVFRFTkhZTWREeWsxUnZNekFuczhtWWFqVGtZTVJldElvOGZwU2F4YjVsRjdqUDJGV25UTlBKYXhxbWsweXdvRHRvRGdnNHkwWnQzX3g0UmxaWU9hNkhqbFFpcTFHUGxhQS1B?oc=5",
+      "time": "03.12.2026 06:58",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Yahoo"
+    },
+    {
+      "company": "TotalEnergies",
+      "title": "TotalEnergies Acquires 2 GW Operational Solar Assets And 5 GW Development Pipeline From Germany’s Enerparc",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1Rfc3kzQ0s3OHRiWTRobEFyby1TbWNZTVJEME1jNGRZQk9ha2VrODJreWZoSnZpdExrX0lyQnhJZW5zWXRVc2FtS0ZBNG9RV2dUZGlNUGdfeFlsX0pFOXo1aXRnWk0tOTM0VEJERjdyQXdRZzlLSUJKN2dsMGwxOWl4b0ZPMXhOVV96ZGNJY2t4MmppczNabnh4eEtjWjk1b2kzY1pyUEdiV25CQXdSMnNWdnZDMzV5WFpTN2JPcWxaRU9SWG1qN3MtTi1FdmVJMzJZX3dHX1pKZw?oc=5",
+      "time": "03.12.2026 06:30",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie TotalEnergies je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "SolarQuarter"
+    },
+    {
+      "company": "Alphabet",
+      "title": "Parents File Class-Action Lawsuit to Remove Gemini AI from Google Classroom Products - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSnpQWDVRcXY1MVI2TUVOMTJud3ZBd252cy1HMDJKN2lRY2JLOWgtZnlwOEI4NE56NHJxOHFyT05EQlo4Qi1fR1ZVSk05R18wdkhON3pTVkR3ZGdRcGY0M3JoM0o5RkQxdnVKcWJlSldjR3B1d0g1VW5BcDNEdWxEVHZEMA?oc=5",
+      "time": "03.12.2026 06:30",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "IndexBox"
+    },
+    {
+      "company": "Tesla",
+      "title": "When is Tesla's shareholder meeting? Thursday at 4 p.m. ET, and the SpaceX merger is not on the ballot",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUkpBQzRmNWFjQkJ3d0dkS245YW9KMjRvOUxqU2c4UU4tOUZxUGdIMFBsZ084VWhsdE5xR3haYkd0bmtfQ2xDTGFoZjE1RUpyaVU2X0MyT3M3V3lzdkhmYWc4UVNwQTFTWDAzQ2VMV1NQa2pIVjVDN1JLRFY1cHdVWkJiSHJvOFpRQWNlbmVRZVZ3VU1SWjVPNXY4TVRyek5aV3dFQml4VzFmcV9zeUZTRzR2VHVEOFlrMl9OT1o0QjA2V203YTN3?oc=5",
+      "time": "03.12.2026 05:59",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Nacionale"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft faces a major Outlook outage: ‘no signs of a cyberattack’",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nX1ppajJjUGdlMEtURHhTcjJhY3VGVEg1TFdiZ0wzTV9lQllPeGIybjhFdkhfWnpTTFQxZmF4LUw5d3doeFM3VGd3ZENTVzhCZVVra2VhbXN6VE9iRFFhMm43T3BHUdIBXEFVX3lxTE92WEFPajIzbDZKYThvQlMxVklLMk9vV0VyS0FfNGxhRG1NNFlfUTc1emZSaUxEUUZIYzFrT3dpZENXYTlfSVlJX0FpT0FSWFZqenF4dHpkc2s1R0pW?oc=5",
+      "time": "03.12.2026 05:47",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "Modern Ghana"
     },
     {
       "company": "SpaceX",
@@ -15776,13 +15888,13 @@
       "source": "BigGo Finance"
     },
     {
-      "company": "Alphabet",
-      "title": "Class-action lawsuit seeks to ban Google's Gemini AI from classrooms",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQLVlGRXJQbnZoSXhwNXBfV2ZfalU3Tzl1d2NLMF8ybHQzNDc3c2NITzV2RTJvZzIyejdFczZ3THVIYmVDOUN0WEkxLU1RZmdLbE5EUlRfZDhPd2JkWDd0a1REaXdzUUdnd0lQZGNGd1l1aWI0Q05MeHRhZXFqRzFqcUh4S1JCc1pPT2RyZC1IZk1YZ0R2QzBLVWdrZkFlZjFGb091c0tLTmV3bnZpQXZmVlhHWGRKR2dPNGZSVk4yQTJpSWJLTkF6VVh1ZXJmQktVREJrUzZ1SnhEcVhiSHczVUdYX21CeWJ6bFVJd0pvZFFybzF4enJSS2kzTU5uUEN3aVV1Zmd1R1prakJRRk5QbkpIa2t6Z3BXY0dXVg?oc=5",
-      "time": "03.12.2026 04:16",
+      "company": "JPMorgan",
+      "title": "Ex of JPMorgan Banker Requests Order to Protect Identity in Exec's Sexual Harassment Lawsuit",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHNob2FIcG5leGU2a3g0NXpDRnlmZzlFSHBITlhrN2J0alhaOFRqRHFkVFhqblB5S2p5RTZpQjlOYTI5NmFEUHhPcXdSYU9rdGVKT1IwNWxWbnRhM1hEVkhlMWpPRExjajVSZVA5SGNkaWhTUG03S1BXQWZVX0hyd3FESEgxQUFhem5iXzN3Si1Kdw?oc=5",
+      "time": "03.12.2026 04:11",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "ABC10"
+      "impact": "Může vést k poklesu ceny akcie JPMorgan: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "TMZ"
     },
     {
       "company": "Apple",
@@ -15794,12 +15906,12 @@
       "source": "Kalkine Media"
     },
     {
-      "company": "Tesla",
+      "company": "SpaceX",
       "title": "SpaceX Tesla Merger: 50% Vote, 2 Big Hurdles",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0hsSVZaVkpOajdid1ZUdUxlNGxxVGN5SzE0cVNhWDdyUVg5czBOTDhia3dwbmo2dU9rZjF0VnJpaE8wQXBUZy1iQnl3TVliMWxMOTk0a3dUS1NSNkVsY0E5Mk1tS2tjRUhjQW9GOGFWU0FSaURGVW1yLTV0UGw5QUlpbUZQQkwxNjZUajZITQ?oc=5",
       "time": "03.12.2026 03:50",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "shattered.io"
     },
     {
@@ -15812,22 +15924,13 @@
       "source": "Wisevoter"
     },
     {
-      "company": "Microsoft",
-      "title": "Taiwan's Openfind offers businesses backup email channel for Microsoft 365 outages",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zQjB1Y2NGdXlmaEt6RU0xNFNFMlliZjUtSjFqVlNJUXUyUzFwaGU1VkZFeFUtaUduY2hCUGRodWQwMHdoQnhkZzlaa2ZnSzlId09CN2hJd1I?oc=5",
-      "time": "03.12.2026 03:44",
+      "company": "NVIDIA",
+      "title": "Nvidia's Top Lawyer Contradicts CEO on US Export Curbs to China",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1pQaGNWRmJUdzVsRTZuS2dtYnU4ZTM3LXlrakNDSE1kbHZpVVNDQkJTVDNtcGg3WnBBZmUxWjNuVEZOdVpzVFhOc2JvMWRzQXpRbzV4NXZybmFPWmZnSFZiSnVTS2ZSaXJFWWw0VlloczZfVHFvcHJxWC03TEk4d1kySEdTV3dsOHZkR3ZPdlNQLU81X21zMzRB?oc=5",
+      "time": "03.12.2026 03:48",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Taiwan News"
-    },
-    {
-      "company": "Tesla",
-      "title": "Tesla Stock After Spacex Merger: 20% Premium May Be Needed",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zWk5Hb3VaSE1YeVVQTTZTcXZFTmloSmZRYTc5M3FtZUU2ZHdyakdPMmdpUGtTemFfTllkd1pHODBkUUFMNkZOV0d2cHQ4am85UWNv?oc=5",
-      "time": "03.12.2026 03:24",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "شبكة تواصل الإخبارية"
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Global Banking & Finance Review"
     },
     {
       "company": "NVIDIA",
@@ -15839,31 +15942,13 @@
       "source": "Bloomberg.com"
     },
     {
-      "company": "Tesla",
-      "title": "StoneX Reaffirms Bullish Thesis for Tesla Stock Price Prediction 2027 Amid SpaceX Merger Deal",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc19TTW1FM3VxZnNoZ1lUU1dhS2xsYm8wQkxKOTM5cmJCV29felVpNFA5QWxnYVo1UHp3c3FseEpaa01FNGhYSVJiVUJOVDZxTnZOT1lpT2xvTTBCUDJMeTAtN3pIbWtZS3JMMnZHZHRXZ0FINmRyODBMTmNyZ1lKZGJjY2dNc2dtS01wb0JsU3loRm9SZ2M0YmpiUGRESzNYOWxvcE5SZTVfUktDQUc5VzExbjFzMFlPTjkwQXZn0gHDAUFVX3lxTE9JTGljTm92SW1mSGVlVkdhQzJzUC1WYXQ0U2Q5VjBxa0VMS2FWZHZydWMzeUxlRm8yQ2tzUTdfdEZ2cFNJb3ZqSGRJMGNnaW5nNnBuelRSX1VqaTVBRWtycEQxRmR3ZGw5QjFkRklzS1hDOWlrX3I5aUQzR01ZRm0zM1lOTUlGSWpGOXhOX1pLUlR5NThhRmpjV2t5MUUyRHFpYVF1NzMyQnZ4RGRnS1UwY1NWQ3VEOGVQOFFfSFh2dzk5SQ?oc=5",
-      "time": "03.12.2026 02:13",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Coinpedia"
-    },
-    {
-      "company": "Microsoft",
+      "company": "Amazon",
       "title": "Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSkI4RF9JUUFHaEV1bkE4WkdGWWRSVkpKYmxxOEZOYjk0QXNadGxIV0pFbGJ5SFF1SDBDVnNuWUlqUkF1SWxMSS1qWXozSWh4Mm1BdFROQ2xMSmEyQ0ZPNTV6MnhnMy1MdzREM21lcFM3VXRKNnktZ3ZSWlUwakF3VkdtOHdEeGdIV1JUOXVKc185V2F6UExBUUJYWS0xV3lRalBQbFVfMDVPcUUzSExJMXV5YkE1WnQtRUJwbnJheWpUU3VGazZtUEtYanFaS2V6WUdCcFo5SkdkelhQTVViY2pTemNBdldHamFrNnk5YU13VnZ3NGIwbXdMVFA?oc=5",
       "time": "03.12.2026 02:13",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "impact": "Dopad na cenu akcie Amazon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
       "source": "Yahoo Tech"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia’s Huang Feted at GTC While Company Lawyer Gets Probed",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSElzbW5OR2N5TTROT2VoVHIzSmx0U05XekZVUDAtV0JYc1dOQUpiOFJHYzdBQVQzVXdzYlc2WXpJaWYzanFiYWNpVDNjcVgwblhJRUE0NHFCM0YwemNVdkMxNlZ2MGRyZkVtLVhaU1NKZ1NUSU12TjNoQTNKTlJUWjZSYXdYT24zMEUzaU9xMUVfVVFrak1kRDgxODVEdi1YTFllZkg4LVNpTEYyVnVpRA?oc=5",
-      "time": "03.12.2026 01:41",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Bloomberg.com"
     },
     {
       "company": "Amazon",
@@ -15875,22 +15960,13 @@
       "source": "The Economic Times"
     },
     {
-      "company": "NVIDIA",
-      "title": "Nvidia general counsel faces questions from lawmakers about export controls and Chinese smuggling",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONnBCR0pjcUdjSUtHRWVhNURxR2lpRkVwTTZiUVpPZ09VQ3g3VU1wX0lVOV9zaDg1d1E5b0RaRjM4cFg2OWYyTUxkbTdiT3hZeE9pTGdfb20yRFM2aG01dlg5YTBXZURMTzBrVGNhUDVKcmFnR0JUNVpDTVpUS2dXX3lmbndmSFU5eDI0bDRwMnVKT3VlMWt1WW1aVEg2UnlFME5OMmtGZktjUdIBrwFBVV95cUxNMnhEcmd2dkhlejdBZmQwZEoyV0s2TzhLT2UwMExGWGVfbXZCMTROZ3phaE4tS3hCR3V6RXJkS0R6SThLakdkdkNTUTZSbk9SZ3EwR2MyVVVpOTBNOWtmRDQwcFZaaV9pY2NLbkY5MEZhWlA2SmVkWDAwZjVZMzBmNy1oOTFlWENwejI4Q1E3REtMc0gxVEt4eFZYYXVkOGZ6LTExTzV6Z1h3NzV0ak1B?oc=5",
-      "time": "03.12.2026 00:39",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-      "company": "Alphabet",
-      "title": "Parents file lawsuit to remove Google Gemini AI from school products",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmZ2bkRfY3FRQmw5XzBQTV9aaDl2NFo4QnRScjQ0Z29JZWhNb214bm1zYk9OaHVuM2JUVDNYMjZ0MEFGU0tyYk43dWhHM1gzbTRnUXF5eE40VFBTbFc4ZzFMb1A0N19uRG5sNk9kS2V4cGN1ZlpIYmlNNndIenV0SkNIeW5kQkl2U0MzZTh4V0U4MnhfR0JV?oc=5",
-      "time": "03.12.2026 00:21",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "The San Joaquin Valley Sun"
+      "company": "JPMorgan",
+      "title": "Yara stock: JPMorgan upgrades to Overweight, lifts target to 470 Norwegian crowns",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSU92RDJjSWJfM3loMFhndWJnMlFjTGN1YWF2U3Q5a3ExdXljU3dxNzV5Z0E1SlppZ1lLMHk0X196UGJCcF9PX29UN3l3WVdJTDU5eHBueTdfWlYxWmxaYjVaa1BPbzJmMy13SEtvbDhXTTRYV3Q5ckg0aWcxTklJWEV0YXI1N1F3Z2pzZ3oyd3pwNUgzeTJ5X08zZjNfY0VKLWx0TUlYaWtxWFFNMW9jUnJYc1JRMGdZRFctN3JBUF9McmNLOGJVYzhhU2Roaks4MVlfZw?oc=5",
+      "time": "03.12.2026 00:23",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie JPMorgan: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
+      "source": "AD HOC NEWS"
     },
     {
       "company": "Tencent",
@@ -15911,15 +15987,6 @@
       "source": "Motley Fool"
     },
     {
-      "company": "Microsoft",
-      "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
-      "url": "https://www.barrons.com/articles/snowflake-earnings-stock-price-69f87eef?siteid=yhoof2&yptr=yahoo",
-      "time": "02.12.2026 23:54",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Microsoft: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "Barrons.com"
-    },
-    {
       "company": "Amazon",
       "title": "Amazon settles $20 million lawsuit for disposing hazardous materials in California counties",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFFjRVR3Q01iN3VkWXNzWVdHUG5qaE01S2hRXzVGWXN0cTNyQ0JLS20xMml2cHljZVo5YjZZd2ZDWFVTV2F6ZWRLZllBR1VDRWJUSjRsNTdjZGdYeFZ3Y2lnVS1kRkc1YjRiX1RXME8yeFJlWWNoV1ZsVmR6Z0dIckVJTU4tNHV3WWd4MWxoWlJBNXNhVGlxVHVTbWpPMU93RUE2UFhzX0c5dUNSVHRrZXJ1NGpmaGpLNllMMnVZQQ?oc=5",
@@ -15927,51 +15994,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Amazon: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "KALW"
-    },
-    {
-      "company": "Broadcom",
-      "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/",
-      "time": "02.12.2026 23:30",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Broadcom: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
-      "source": "Motley Fool"
-    },
-    {
-      "company": "Verizon",
-      "title": "Verizon Communications (NYSE:VZ) Stock Jumps 2.1% - Still a Buy?",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOEJqUS1ERXNCYlNfM2xrT1IwejFTZGdQaUFwQXNmYVJOMzRRTms4T2s0cllEVmszWnlMdjNscDhoeUV0TmpjOFZPZlNKVU9vRnduOHNlNTA1V0ZaLUVnZHN4R0xubWU0dWxQbmNLOGlRYmNwTTNXb0pTeVFKZVZRR0wxYnNBR25fN2t1cmkxTXRxSzlpOHpRMERKRVVoODhlS0VNMHQzTzNmem1oMnF3UmtpbHphemtq?oc=5",
-      "time": "02.12.2026 23:29",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Verizon: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "MarketBeat"
-    },
-    {
-      "company": "Shell",
-      "title": "Shell’s Carbon Capture Project Linked to Alberta Earthquakes: An Independent Investigation into Quest, Seismic Risk and the Limits of Underground CO₂ Storage",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOSnBTOVVFei0ya096bFdtRkwwQkdmdG5Odm91dWE5aXdQT3I1blRJd1NxakV5aTByVlhZaE9ZZFpRX0tVMnppelJaNHRqdmNUYU94cndhTTVvQzNRcmJnT05sN0poamt6blRibFJheHVINUhZMGJDbjJuOTZQbmM2UFlkdmxaUEZLc01sT1ZEUjdwLTlyTFBUVTgtaHJGRjh6YlZkNE5HeExPUzZ3M0JpdXZwTHBfS3lXU1N2ak9raERXNVlIMGNKRmEzanA0TnM1bmUzWXpYeEJMZnBwZ1JBb3ZVWnJpWDlPUXVfa3ZDR0RYNElGM0lpWnctUk1QbmVuX3ZKYUZ4WGhSSWZFSi1TU0dQcWZvcWk5dnMzY1plNmJLUThuM2JmRXJHOFN4UQ?oc=5",
-      "time": "02.12.2026 23:03",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Shell: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Royal Dutch Shell Plc .com"
-    },
-    {
-      "company": "Alphabet",
-      "title": "Google faces lawsuit from parents over AI in schools",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNmN1eWFNUnF6SjB3MnlJazM2cnZmNkpoSHhZcnhsOHVzMU9KanZKcWd4V3hMSDdKU1hGdzc0ek5hWGIwV1ZlTGxLZDYyeV8tT0tabU5naUpPa0FiNW4xcnhMTFpmYUZiWktfY1lodGtGdXAxOS1RZHJLTy11M1NTR0MxdVF6WXdO?oc=5",
-      "time": "02.12.2026 22:51",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Sterling Journal-Advocate"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
-      "url": "https://finance.yahoo.com/video/salesforce-announces-openai-partnership-stock-sinks-on-guidance-215159247.html",
-      "time": "02.12.2026 22:51",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Anthropic: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Yahoo Finance Video"
     }
   ],
   "indices": {
@@ -17250,7 +17272,7 @@
         ["2026-11-30", 60070.75],
         ["2026-12-01", 60355.85],
         ["2026-12-02", 60632.73],
-        ["2026-12-03", 61648.38]
+        ["2026-12-03", 61609.9]
       ]
     },
     "^HSI": {
@@ -17502,7 +17524,7 @@
         ["2026-11-30", 22902.43],
         ["2026-12-01", 22800.89],
         ["2026-12-02", 22663.35],
-        ["2026-12-03", 22472.38]
+        ["2026-12-03", 22535.94]
       ]
     }
   },
@@ -17767,7 +17789,7 @@
       ["2026-11-30", 22.3191],
       ["2026-12-01", 22.3924],
       ["2026-12-02", 22.3956],
-      ["2026-12-03", 22.4887]
+      ["2026-12-03", 22.475]
     ],
     "EUR": [
       ["2025-12-03", 24.1353],
@@ -18029,7 +18051,7 @@
       ["2026-11-30", 24.4024],
       ["2026-12-01", 24.3689],
       ["2026-12-02", 24.3192],
-      ["2026-12-03", 24.322]
+      ["2026-12-03", 24.321]
     ],
     "GBP": [
       ["2025-12-03", 27.4401],
@@ -18291,7 +18313,7 @@
       ["2026-11-30", 29.2167],
       ["2026-12-01", 29.1851],
       ["2026-12-02", 29.1473],
-      ["2026-12-03", 29.1354]
+      ["2026-12-03", 29.1301]
     ],
     "JPY": [
       ["2025-12-03", 0.13322],
@@ -18553,7 +18575,7 @@
       ["2026-11-30", 0.13988],
       ["2026-12-01", 0.14029],
       ["2026-12-02", 0.13936],
-      ["2026-12-03", 0.1396]
+      ["2026-12-03", 0.1394]
     ]
   }
 }
