@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:10:38.186336+00:00",
+  "updated_at": "2026-12-05T19:26:14.374312+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15995,6 +15995,42 @@
   ],
   "news": [
     {
+      "company": "Netflix",
+      "title": "Netflix appears to have a movie night problem as YouTube surges",
+      "url": "https://www.thestreet.com/investing/netflix-movie-night-problem-bofa-warner-bros-hire-youtube",
+      "time": "05.12.2026 20:03",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Netflix: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "TheStreet"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft's AI ambitions are costing these families their sleep, lawsuit claims",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1huZnRtYzF1ei1fVkJla2VBRmlkbUpJRnYzNGkyZTU0YkxIaHpLZ2RRUXBMSFJSSHcySUh1QnRmcFZmQ1lTTFEwSlA5UUFuY3RuTWtoMDNOUllSUzNQenZfWnRwdlBMdWhYSlRLUlJnWDhaUUVaZnU5a2t3VlMzZERaRGJ3U2tOMERtM1RKbkNieXR2bTFZQzN2QmE5R2daYlRLZ014bk5Iajc4TGFKLXdIbHk5MXZJQTNvNU5tckg?oc=5",
+      "time": "05.12.2026 19:24",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Notebookcheck"
+    },
+    {
+      "company": "JPMorgan",
+      "title": "JPMorgan lawsuit takes new turn as accuser's witnesses retract claims against Lorna Hajdini, lawyers quit: ‘It's just a bluff’ | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOUWduMW5uOVlTVEgxTTUtaGs1ME9BTnY4aWRZYWpraGFjV2lvTFdGTlM5Z096ZXQweHphWGdpTDBvcFhJbGYwaVhHcnhRN0FuX2N6QkR3MTBRY01EMFQ2TDllZm9lZ2ZuOWIwZkxORldmcHJVU0tRR3BlMXlIcDRhbllTRi16NG5MWEt2RFVqREY3dVhpb20tN2JyUjZpR2dWdHFWSHZDWG11V0lzVXRjSF9jckJBcXl3TmtNVFMtc1NCekxRak45aURqcllmUzlDYjlBV3Y0T0tpSGc0SGEta0taNDhDcVhrYkNMdlpadmxQczdiYm1Gc0lkcjhFSkJwQzUyajYzMzF6b1JVeFdYWmhmeFZYdVltb0VN0gGgAkFVX3lxTFB1ZkFGT3dHTVBJanliX04zV01LSmd0ZzNVYkRUZERKd3p5R1k3TzJSWjFJaVdZWEx2a2pWWDUydFg4ZlBIUDgwQ3pZdjRKLTFiM3BKU0pkV0gxdmNoblVzLURlNEt1Q0FJdXFPa19IRFVzSGtSMTd2SmtkVEwzZ0pKdHQtYjdhU2FWYVQ1bmJqVzJLeEk2LUs0VlZLa3J2dmNFc2FYd25zZnNkN2VYZ0NTX3NhbkthaHd0MkI5aDk0eURhSlc3U2l2TU1kRlRIbll2V3V2SWdYQkVFVEpNcjdaMmFWbk9DNEgwX0NWWjhHN3J5MTgxVl9menB2c0pHTkhiZEkzSlR2aUJBaWpYcjlibjZ5MlV0YnJaeE5wR3dfZQ?oc=5",
+      "time": "05.12.2026 19:19",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie JPMorgan: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Hindustan Times"
+    },
+    {
+      "company": "TSMC",
+      "title": "Trump Backs TSMC’s Fifth US Chip Factory Amid Nvidia & AMD Export Probe",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1o3Tm1YQWVnWDk5TWxZcjEwU2EzMlU3WEVTZXVZaFVQRm1hT1RVeHMtQjlwajBlbjRYZ0xLb1N4MGNISWlseEZ1RmVGM1dmY1FmVURONFdxOV9YaWowNWp5RjB0aHJta2lQOFNSTm5HclFhZ0d3UGxjMVpxSzdMUi1QRFBXb2lPeFJqdzdDVi14al9KMU9rR2VuN3NxcF9uSEJEX2dZU1plRll0ZjlMTg?oc=5",
+      "time": "05.12.2026 17:52",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "CryptoRank"
+    },
+    {
       "company": "Microsoft",
       "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
       "url": "https://www.barrons.com/articles/bitcoin-price-ai-quantum-3c945808?siteid=yhoof2&yptr=yahoo",
@@ -16031,6 +16067,15 @@
       "source": "24/7 Wall St."
     },
     {
+      "company": "NVIDIA",
+      "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdlRJaWtnVkZISjhwZzlGdndDaDRuOHpmcjJUMXF6cGh6ZlBlWVdicUlDSXExa085amNLMEx2VWg3UldVV2JxYWZ6ZFI0Y1FFenp2SmFMNV9HNDlwcUFFb1dyUHBSYlNPUHhrLXNJcDNsekY2X2NUNkNBcHNjaUFZQkU4NlFUcTRRZzlrbGlyS3dEVXpqZTdxWnlGNUdMdjZWbjRrZXNWNkV4X0RQSnVFRlJQWE5fSk9Va3B2REJPRGVfdmwxS0FoRjdHU2FFNkNvVkVIMUJMNNIB1wFBVV95cUxNdlRJaWtnVkZISjhwZzlGdndDaDRuOHpmcjJUMXF6cGh6ZlBlWVdicUlDSXExa085amNLMEx2VWg3UldVV2JxYWZ6ZFI0Y1FFenp2SmFMNV9HNDlwcUFFb1dyUHBSYlNPUHhrLXNJcDNsekY2X2NUNkNBcHNjaUFZQkU4NlFUcTRRZzlrbGlyS3dEVXpqZTdxWnlGNUdMdjZWbjRrZXNWNkV4X0RQSnVFRlJQWE5fSk9Va3B2REJPRGVfdmwxS0FoRjdHU2FFNkNvVkVIMUJMNA?oc=5",
+      "time": "05.12.2026 16:42",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "PBS"
+    },
+    {
       "company": "Microsoft",
       "title": "How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5",
@@ -16049,6 +16094,15 @@
       "source": "Inc.com"
     },
     {
+      "company": "NVIDIA",
+      "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
+      "time": "05.12.2026 16:15",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Axios"
+    },
+    {
       "company": "Tesla",
       "title": "Tesla (NASDAQ: TSLA) Shareholders Face Valuation Trap And Voting Dilution If SpaceX (NASDAQ: SPCX) Merger Goes Ahead",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNmlWeG54T1E3cldXY2ZYU1lTTFNfd3o5NUI0NHA1WXhDNkN3eEQxZEM1aVpLY1Y1eFVwOHEyQW5WQWxIemQwLU5yaWF3Qmh5QmM4eFBCbU0yVHN5UHloZkY4UTdNRU1YVW14WnlZcWhHWHA4dzBvam1ucUFwLUFmWWNaWkRZZUlHa1JYUUtQN1NtWlhOeEtueDVGSW44bWFuWGRBZmtZTTlCNExobnNad2ZiemFvOEstT1dnWXdURW1WZkl2SDlPMFlLN1RnOG5oWG9RQTBhNzg5bmo3UDFoUXJ3d2E3bWplc1VCTEd4cHY?oc=5",
@@ -16065,33 +16119,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Wccftech"
-    },
-    {
-      "company": "Microsoft",
-      "title": "After 6 layoffs, including 2 at Microsoft, man says savings and retirement funds are nearly gone",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWxLS05aUDBQMVZpTWtfakdnbXktVTYtMVN0NTFOY1FieDE0NWJ6WjNJQzYyUGJPNTdvUDVwN3hvbzNQNzJzbUw0bmlnM2NaLXNmZ0dmeTc5RTloV0tYX1pWQXJiUnRiQ3pueWhoUWdvTktpdTgxY0VMLXdOdjZFUFRZY21hZWtKaWxLNmF3bnJEQnVXWFB0NGNvQXd5czVVWnlnU0tJMGRFTHNiR2g1UnJYYnJVQUhvc0ljeDBwRmRzOVJlOV9BNEk4S0VCMzhzSUYzQVpCdUR3TzluN1FvcGZyZ9IB6AFBVV95cUxNaUluOWRkRUFzMlBUT3FxVGRnUUw2b2JMOUJLUjBlanFGSklrTElGN205b3JVYVR6bmVoUFJ0Y1VwYlJILWVyb3VFWkRUcGtGbGF0Tmd4cUFtenhvbVNTT0lVT1d1VE9iOHBBNFBTTDNoaHhYRGFFRUx3WmpTb29yWFlOOHVndGVsVGdUSzhzckpieFRjb2lIelp6aUh3S3ZDZjVXTFQwNGlITm9tRTEyNkRzT0hTVG8xaUh3T1VGZXM2TTNCV0ljWE5QYS1pZHdpWkNDb2RhSVdjTjlvX1lRYlZyUFA3d29R?oc=5",
-      "time": "05.12.2026 15:35",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
-      "source": "Moneycontrol.com"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
-      "time": "05.12.2026 15:24",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Axios"
-    },
-    {
-      "company": "TSMC",
-      "title": "Trump Backs TSMC’s Fifth US Chip Factory Amid Nvidia & AMD Export Probe",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0ViNml0bmtwcklmX3RjUWFsS1hqRGhUeklKemRiVzdoRGt2Z1hsb3JQSzJMQ0FYa05IUXltT1FRWi0yUXlDZlRWdGFGUlNXU05fcWVlb3NteGFtRVExd04xTFdMRnlldl9RNTJnRDcwWTlzZmlVSk5ld0RXbE1qOEpNVnByUGxYY3loQkpZVnJkRXhIZVF1Rkg5ekZIdHphUEtj?oc=5",
-      "time": "05.12.2026 15:19",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Coinpaper"
     },
     {
       "company": "Eli Lilly",
@@ -16139,15 +16166,6 @@
       "source": "Yahoo Tech"
     },
     {
-      "company": "NVIDIA",
-      "title": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
-      "time": "05.12.2026 12:57",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
       "company": "Toyota",
       "title": "U.S. auto tariff bill on pace to exceed $100 billion in 2026 + Ken Garff Automotive Group buys 2 Toyota stores",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOUFUcWdEWmdpWkltQ0lDNk41ckZNSjIxZm5ZZ2U2UmJ3WXR2N3ZHTkFEdjh2WTRyUDVqeFhpRXhLcVlUQzN2TjZkc2VoRWFTaENmR1Z2WFFWUFd3S3pzdkNqQ1B3Q2F0RnBwaUl0b3lXQjBEcDhyVGZLaWhxbW0zUjlRVm9jXzVyOWIwdWkwaHJRMGJfOWRfTTJ2Xy1zY3VVUDl0RDAyUS0tQ3FTQTFQUlpfQ2JuQnpRZkE1ZjNSVHdRZGxHbUZubG9lNHc?oc=5",
@@ -16191,24 +16209,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Netflix: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "LawFold.com"
-    },
-    {
-      "company": "Alphabet",
-      "title": "Google AI chatbot lawsuit: what the complaint alleges",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWUxc2E4cnhfUjg3THVlM1BpVVkyUWI3ZDdVRHRVbEpuMTJONVlLRHNkck5GV3V1NHZhdkpJM0VjM1UzUHpUcERiMjlTWFBYYkxVT1FOR0hiVEdqYUFnQVBfcnpKMmNYWC1ycWJfQUJhRXM3MFpNSlNQdDZ0alBYcEJ3REN2OEZ2ajQ4S0ZIUHEwV1p5TkE?oc=5",
-      "time": "05.12.2026 06:26",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "NeoTeo"
-    },
-    {
-      "company": "TotalEnergies",
-      "title": "TotalEnergies to Acquire Enerparc Assets",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YbDV3MDIxYUNYNEd0TGRaaXN4ZWljb0tMaW93X2tZNXd6MnBFTmdVQnY4Z1FBeGhOdDBtZU9WSmNyTXpEYlhaS0xFLWtnVzRFWUtYT2w3RW04QjUtUjZ2VFc5VjhVLV95eEtLdUxENENYUnN5UlNIWkZTOHBxSXc?oc=5",
-      "time": "05.12.2026 06:06",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie TotalEnergies je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Machine Maker"
     }
   ],
   "indices": {
