@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:44:48.795711+00:00",
+  "updated_at": "2026-12-05T06:44:01.247862+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15980,6 +15980,33 @@
   ],
   "news": [
     {
+      "company": "NVIDIA",
+      "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVNMa3FBZk1TYnk2Yi1CU3ZUVXF4TW5mMHQ3N1I5cHFFVmtpTnF2UUxmM0diOWNJTlppX3ZPM0ZXXy10SkhDLV9jdU51YlF6ZjB5MzZzRFI1ajBucE1kcE1QTzNJd3VyZVlUWDQ5cDZXaFQtTHBsZHNReVV5R3QydTl4OXUtYWpTcjMyZjFOZi1Ea0UwblltMA?oc=5",
+      "time": "05.12.2026 07:30",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "TelegraphHerald.com"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia delays quarterly report amid probe into CEO’s affairs",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSThhSF9sZmNaSTBPZjc3NGxpU0l0VFdKbjRiQXV4aS1RR1RmT1l2UnNNR3pmRVZwNmFiekl2Zk9rcldVMmJ5VDI0aUdicmhwdFlBWjBn?oc=5",
+      "time": "05.12.2026 06:48",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Media Selangor"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia CEO Jensen Huang was asked if he had a ‘memory disorder’ during congressional hearing where he responded ‘I don’t know’ or ‘I do not recall’ 260 times",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOU2dGaHlkMkZ5dVMxWWhtLTljR3JOUEJmS3U1eFljLUhJNFlCb0NXZllTS0NzZTQ1WWE1N2o5R2hSYmdQOUJWdkRXWGRsMmVqSzhjcHpfVFVXYUtOcE1DaGNNMkRQX1MzOHRScnR0aDEzbG1fZnlYUFc4ZUVBeW05ZENKaHFxanlHOGZYSWJBT0hWVXAtb3NZTEpWRS1MUTVlb1JITUpCV2pKUW5od2JaWVlvUTFibjNtMnlFdUgwUmVqMzZLbGFaN0VEYjZpV2M0MVdFM3dER1RNOWVGelJhT042c0JiUUVOeUFBVVkzRU4zR0ZMenFjaVNPTkFKSWRPc1NsaUN2UFBmbmNGRjlERkxKdmFyMlNW?oc=5",
+      "time": "05.12.2026 06:31",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "New York Post"
+    },
+    {
       "company": "Alphabet",
       "title": "Google AI chatbot lawsuit: what the complaint alleges",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWUxc2E4cnhfUjg3THVlM1BpVVkyUWI3ZDdVRHRVbEpuMTJONVlLRHNkck5GV3V1NHZhdkpJM0VjM1UzUHpUcERiMjlTWFBYYkxVT1FOR0hiVEdqYUFnQVBfcnpKMmNYWC1ycWJfQUJhRXM3MFpNSlNQdDZ0alBYcEJ3REN2OEZ2ajQ4S0ZIUHEwV1p5TkE?oc=5",
@@ -16005,42 +16032,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie TotalEnergies je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Machine Maker"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTZkZEx5MktGcUR3RXMxOFRnc3ZaZHZxX1VoejlMZjV0Nm8tNkVvaUVOcTBsUjdXajVKMnlYUHd0VklULUc2M2FEc2ZPajR5UDAtYWxadGQ5dnhzWVVWZWM1anpHTTdiMndBX3pVM2wxaHdKeEozcGNFSVRwSnlQcjJzczdyTEU?oc=5",
-      "time": "05.12.2026 04:49",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
-      "source": "NPR"
-    },
-    {
-      "company": "Tesla",
-      "title": "Tesla annual meeting ends with no SpaceX merger update as board, pay and auditor votes finalized",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNME1iYjRqNE9YeGtJS3BDd3AwaVRJMllIVk9ZZ25JRGRidXdIT0Rmc0Z3Y3pnYlFES01yWllwS3duQmNwdXRZWGdVZmhNOE5fellzQ1lCU2l3VmFobWVud1R5am9qS1pQWDJ2THFTODJDRzVUcm5odGR0a19CWVBRN2hIMHhUSkpsZUNzQWJRWmUwejZ3MWtFcE5oS0dGRmFHVWdR?oc=5",
-      "time": "05.12.2026 04:18",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "CEO Economy"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnZfR0dJY19lMzZ2UGtOY0tpMTlRY1YxLVJFUkVFbE1YX0VfRHA5b2ZjWktMc05kbVdoeTNpcXR1WGZWWW9PbWEtNkQyWVVhYWhaNFJkd2dwbXU1ZVVsdVlzTUdfRV90dUpOWG9Jd2F6aGFkMTRHYlRkekxweVd3NUp2dXBZcFRzRDJHUThZRjV3Yk9ySDA2dnFPRkV0dWZEeVRKTExURlpCUEV3SnQ3bWpWZVZWNnNWQzZPS0JTd2RJbm0xWjk3cDJB?oc=5",
-      "time": "05.12.2026 04:11",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
-      "source": "WSVN"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia delays quarterly report amid probe into CEO's affairs",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQW1GYUhHSC0yRDVncU1tc0FneXNvR1V1TzNZZkMwZDNjQUoxckNOM1pwaF8zWkZ6cU4ySDI2SkM1aUZSWXoxa0VJeUZMM3FGSjlockZIMTM1T1pERHRmLUFlMnZLLWg5TUZIR0otTUpUR0xZdzlVSEU5UGRmV2Q4Vmt0M3hNX0xxUUNSRDNWUEY3Mkl0V1VtZmpMb01jUGxJRlE?oc=5",
-      "time": "05.12.2026 03:33",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Yahoo Finance"
     },
     {
       "company": "Anthropic",
@@ -16072,11 +16063,11 @@
     {
       "company": "Tesla",
       "title": "Elon Musk’s Tesla Scraps AI4.5 Chip Over Memory Issues, Eyes AI5 and AI6 for Cars: Report",
-      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-scraps-ai4-233005719.html",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbFFYZDdjOWtpV1RUc3EtMTd1aWd0dEJWT3Uxblk1bnpOOWZvNzljUFVWSTdvaU1pN3FFRUw4SU11dXNuOW9oTWxLVFE1bldaalZ6b1BhVURtVHB2cnpncXNteFlSUll1ZnFNTlN1OXRDaFRsdnJrOEFGNEJKVm1GRnNyOV9XU3pGbTRTUUxpTk9McUZD?oc=5",
       "time": "05.12.2026 00:30",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Tesla: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Benzinga"
+      "source": "Yahoo Finance"
     },
     {
       "company": "Intel",
@@ -16095,6 +16086,15 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Stocks Down Under"
+    },
+    {
+      "company": "Tesla",
+      "title": "Tesla And C Merger Not Finalized, Chair Denholm Says",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajVOeVRfd0NhQnp4c0c2M2M5RzlBdHZlek41VnB0NGVjeW54UmV5dWxTS01pZUtjMmxWb1A0TVRsb1pBVTBjVWo5VVRiVUd4bE1QVm5ZYVJnVWNteDk2ZzlMVzdXMmMtclBjbDRMZmpyRW5DNWtjRnBtZ01ENlZOOHNibUVabEFQNnVB?oc=5",
+      "time": "04.12.2026 23:13",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Nasdaq"
     },
     {
       "company": "SpaceX",
