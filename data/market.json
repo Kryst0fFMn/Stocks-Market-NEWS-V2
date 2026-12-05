@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:26:14.374312+00:00",
+  "updated_at": "2026-12-05T20:20:02.635939+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15995,6 +15995,24 @@
   ],
   "news": [
     {
+      "company": "Micron Technology",
+      "title": "Micron Stock Trades at 4x Forward Earnings Ahead of Dec. 17 Results, With $35 Billion Buyback Set to Begin",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91U0l2R25NYU1xREJaR0RNdGZ2MF9wNkVxT01mYzg4Z3NxTnVuZUtwSWF1X1RLWmZ6QnR4TDBKVWJIdmtQOF96OWpYNVNoYzkxa20wT090R3RPaDBjbTJ4bjJvRmJBT0YxMlBkVkdEcGVMX0I2Z3c?oc=5",
+      "time": "05.12.2026 20:25",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Micron Technology: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "BigGo Finance"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
+      "time": "05.12.2026 20:16",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "CNBC"
+    },
+    {
       "company": "Netflix",
       "title": "Netflix appears to have a movie night problem as YouTube surges",
       "url": "https://www.thestreet.com/investing/netflix-movie-night-problem-bofa-warner-bros-hire-youtube",
@@ -16094,15 +16112,6 @@
       "source": "Inc.com"
     },
     {
-      "company": "NVIDIA",
-      "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
-      "time": "05.12.2026 16:15",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Axios"
-    },
-    {
       "company": "Tesla",
       "title": "Tesla (NASDAQ: TSLA) Shareholders Face Valuation Trap And Voting Dilution If SpaceX (NASDAQ: SPCX) Merger Goes Ahead",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNmlWeG54T1E3cldXY2ZYU1lTTFNfd3o5NUI0NHA1WXhDNkN3eEQxZEM1aVpLY1Y1eFVwOHEyQW5WQWxIemQwLU5yaWF3Qmh5QmM4eFBCbU0yVHN5UHloZkY4UTdNRU1YVW14WnlZcWhHWHA4dzBvam1ucUFwLUFmWWNaWkRZZUlHa1JYUUtQN1NtWlhOeEtueDVGSW44bWFuWGRBZmtZTTlCNExobnNad2ZiemFvOEstT1dnWXdURW1WZkl2SDlPMFlLN1RnOG5oWG9RQTBhNzg5bmo3UDFoUXJ3d2E3bWplc1VCTEd4cHY?oc=5",
@@ -16140,7 +16149,7 @@
     },
     {
       "company": "JPMorgan",
-      "title": "Big US Banks Cut Quarterly Stock Buybacks as JPMorgan Nearly Stopped",
+      "title": "Big Bank Buybacks Fell 38% in Q3 as JPMorgan Nearly Stopped",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHBmY08tUHN5QXAxZjN5OWxqYUVtRlRGaThZR21MUDFtOUpJdFZKc3FtQTRkMnZ6TzBPX0huMFdYbmJBVjJhTWRGbndpTWVlamlMdVNuejB6SXFEQnk3WnhIMnlueE9Dc0M4Uk1CRVhVQlo3ZjNaYmllQkJZdUc3SnBFUGdpSWM?oc=5",
       "time": "05.12.2026 14:41",
       "direction": "up",
@@ -16199,15 +16208,6 @@
       "time": "05.12.2026 08:25",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie TotalEnergies: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "LawFold.com"
-    },
-    {
-      "company": "Netflix",
-      "title": "Movies Lawsuit Q4 2026: Full List of Active Court Cases",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVFBTZ1E1OS1FWV82aFVEbGZEVVB1bmZOSzhoemhTQ1Vwa1BERVVXRlVHWFBTOTFDUk5yQVdBSmJnZWFac0RUdmZwTTFTRHFtMXgtTktR?oc=5",
-      "time": "05.12.2026 08:22",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Netflix: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "LawFold.com"
     }
   ],
