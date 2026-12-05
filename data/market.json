@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:15:08.076015+00:00",
+  "updated_at": "2026-12-05T22:14:15.460699+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15987,15 +15987,6 @@
   ],
   "news": [
     {
-      "company": "Tesla",
-      "title": "SpaceX And Tesla Merger Is Sooner Than Expected",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YZEtOanJXTy1ILXJGeHAwdlBjTUt6OG0tTGplS1ZfcWxJT0hMeWptX0lRUDhHNHkzcXBMZlpmdXRmMmxIOGYzeDFDNmpuTV81bzhNLTZKMnBUTDlsTG84T2ltOXVsbU1RWjlaSUc4QVhEYXJiT2VCcQ?oc=5",
-      "time": "05.12.2026 21:57",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "AUTOJOSH"
-    },
-    {
       "company": "Micron Technology",
       "title": "Micron Stock Trades at 4x Forward Earnings Ahead of Dec. 17 Results, With $35 Billion Buyback Set to Begin",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91U0l2R25NYU1xREJaR0RNdGZ2MF9wNkVxT01mYzg4Z3NxTnVuZUtwSWF1X1RLWmZ6QnR4TDBKVWJIdmtQOF96OWpYNVNoYzkxa20wT090R3RPaDBjbTJ4bjJvRmJBT0YxMlBkVkdEcGVMX0I2Z3c?oc=5",
@@ -16158,6 +16149,15 @@
       "source": "Stock Titan"
     },
     {
+      "company": "Tesla",
+      "title": "Tesla Stayed Quiet on SpaceX at Its Annual Meeting. Reports Say a Merger Could Come by Christmas",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVI5dm9vOGpTeVpYWEtLV2ZBSktsRlhVVTdCRXNpdU51VkpaeDlIY1VnU19xT3NNWVZ5eWlQSGh0c2EwT0N0cFlOSWpOSGhZOTVIRzdOcjh4X3FSNXp5Nlc0Mk5rdGJjQm1GdjNQZmlta3l4WTdRWkxVMDA3RVdrRU1uVWppelhfcmFaZWtzdmV1TjVfczdDNG5QZDBpeTZSYklLY3pleVR5QnF1Z2ZqdDQ2NnJaNHVteUZmeXIyNlVsVHZCR0VraUZOTThzQjA?oc=5",
+      "time": "05.12.2026 14:18",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "TIKR.com"
+    },
+    {
       "company": "Amazon",
       "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
@@ -16185,21 +16185,21 @@
       "source": "The Wall Street Journal"
     },
     {
-      "company": "Micron Technology",
-      "title": "Micron Technology stock: Buyback restart follows tighter supply outlook",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVk0Ql9ZTnRyY0J4aWFTbkZrcFdKZXJCN0RSWGljbXBwMGphbG1DQ2o4bHF2SF9BT0R2cDJSUnY2MGhjdndqSGNEaFp1akNzSlVUSmtKY1FxLWFQeXZjdUlqMkdLWm1hNnh3bFA4OEhOZmlNdTV6RTNqRXByZWYxM0wxWFRXYWRtblFJZUdKZURYU3V5TERrQ3p5bTlucjZ3ek9MUHBBVmxSWk5TMWUzX1BvNWFaTGRuZmhRcE5pT29MUS1ibnhZNzZHaWZNQQ?oc=5",
-      "time": "05.12.2026 10:57",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Micron Technology: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "AD HOC NEWS"
-    },
-    {
       "company": "TotalEnergies",
       "title": "Climate Change Lawsuit Guadeloupe: Complete 2026 Guide Now",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jS25OVUtWNm9tdHhtbVhSdnpoRTVhbzlya0hRQzhlZlhPN29GVEtTdUVvU0p4bllwYXF5bXFZbTdYUnJETGRoY3lPMUJ2S0Zfai1acXhJZUxJRWp5MDZBSklqMjc?oc=5",
       "time": "05.12.2026 08:25",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie TotalEnergies: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "LawFold.com"
+    },
+    {
+      "company": "Netflix",
+      "title": "Movies Lawsuit Q4 2026: Full List of Active Court Cases",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVFBTZ1E1OS1FWV82aFVEbGZEVVB1bmZOSzhoemhTQ1Vwa1BERVVXRlVHWFBTOTFDUk5yQVdBSmJnZWFac0RUdmZwTTFTRHFtMXgtTktR?oc=5",
+      "time": "05.12.2026 08:22",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Netflix: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "LawFold.com"
     }
   ],
