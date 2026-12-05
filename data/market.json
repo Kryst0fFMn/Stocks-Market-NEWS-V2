@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:15:54.434306+00:00",
+  "updated_at": "2026-12-05T18:10:38.186336+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -16004,12 +16004,12 @@
       "source": "Barrons.com"
     },
     {
-      "company": "NVIDIA",
+      "company": "Anthropic",
       "title": "Retail investors dump stocks as AI buying surges",
       "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/05/retail-investors-dump-stocks-ai-nvidia/93090269007/",
       "time": "05.12.2026 17:22",
       "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie NVIDIA: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "impact": "Může vést k nárůstu ceny akcie Anthropic: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "USA TODAY"
     },
     {
@@ -16076,6 +16076,15 @@
       "source": "Moneycontrol.com"
     },
     {
+      "company": "NVIDIA",
+      "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
+      "time": "05.12.2026 15:24",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Axios"
+    },
+    {
       "company": "TSMC",
       "title": "Trump Backs TSMC’s Fifth US Chip Factory Amid Nvidia & AMD Export Probe",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0ViNml0bmtwcklmX3RjUWFsS1hqRGhUeklKemRiVzdoRGt2Z1hsb3JQSzJMQ0FYa05IUXltT1FRWi0yUXlDZlRWdGFGUlNXU05fcWVlb3NteGFtRVExd04xTFdMRnlldl9RNTJnRDcwWTlzZmlVSk5ld0RXbE1qOEpNVnByUGxYY3loQkpZVnJkRXhIZVF1Rkg5ekZIdHphUEtj?oc=5",
@@ -16121,15 +16130,6 @@
       "source": "TIKR.com"
     },
     {
-      "company": "NVIDIA",
-      "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
-      "time": "05.12.2026 13:11",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Axios"
-    },
-    {
       "company": "Amazon",
       "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
@@ -16137,6 +16137,24 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Amazon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
       "source": "Yahoo Tech"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
+      "time": "05.12.2026 12:57",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "company": "Toyota",
+      "title": "U.S. auto tariff bill on pace to exceed $100 billion in 2026 + Ken Garff Automotive Group buys 2 Toyota stores",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOUFUcWdEWmdpWkltQ0lDNk41ckZNSjIxZm5ZZ2U2UmJ3WXR2N3ZHTkFEdjh2WTRyUDVqeFhpRXhLcVlUQzN2TjZkc2VoRWFTaENmR1Z2WFFWUFd3S3pzdkNqQ1B3Q2F0RnBwaUl0b3lXQjBEcDhyVGZLaWhxbW0zUjlRVm9jXzVyOWIwdWkwaHJRMGJfOWRfTTJ2Xy1zY3VVUDl0RDAyUS0tQ3FTQTFQUlpfQ2JuQnpRZkE1ZjNSVHdRZGxHbUZubG9lNHc?oc=5",
+      "time": "05.12.2026 12:16",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Toyota: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Car Dealership Guy News"
     },
     {
       "company": "JPMorgan",
@@ -16166,6 +16184,15 @@
       "source": "LawFold.com"
     },
     {
+      "company": "Netflix",
+      "title": "Movies Lawsuit Q4 2026: Full List of Active Court Cases",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVFBTZ1E1OS1FWV82aFVEbGZEVVB1bmZOSzhoemhTQ1Vwa1BERVVXRlVHWFBTOTFDUk5yQVdBSmJnZWFac0RUdmZwTTFTRHFtMXgtTktR?oc=5",
+      "time": "05.12.2026 08:22",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Netflix: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "LawFold.com"
+    },
+    {
       "company": "Alphabet",
       "title": "Google AI chatbot lawsuit: what the complaint alleges",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWUxc2E4cnhfUjg3THVlM1BpVVkyUWI3ZDdVRHRVbEpuMTJONVlLRHNkck5GV3V1NHZhdkpJM0VjM1UzUHpUcERiMjlTWFBYYkxVT1FOR0hiVEdqYUFnQVBfcnpKMmNYWC1ycWJfQUJhRXM3MFpNSlNQdDZ0alBYcEJ3REN2OEZ2ajQ4S0ZIUHEwV1p5TkE?oc=5",
@@ -16182,33 +16209,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie TotalEnergies je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Machine Maker"
-    },
-    {
-      "company": "ASML",
-      "title": "ASML posts record sales, but its CEO says supply still can’t catch AI demand",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OOC1ReEN3TmliaDZxSU9OeThHQUlaaXJ0NG54YVBCb0F6aVJQOVdaMEVqQUJEekEzY21ZNTQ0Y1lucU1GSlppcDV1ZTJEcmV4REdyT2wyenNpaDN4dVBqZktaZmNSaFlsWDh6cXFSOHd1WERLUm4wZ3c5NlY?oc=5",
-      "time": "05.12.2026 01:47",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie ASML: schválení nebo silná poptávka mohou zvýšit tržby.",
-      "source": "Crypto Briefing"
-    },
-    {
-      "company": "TSMC",
-      "title": "Trump touts his tariffs at TSMC Arizona expansion as Taiwan firm to invest additional $100 billion",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY3NneDdvWVJ1LVNQaVIzbFoyaVpGdlZ1Q0lneVhFSG8zNlh1bnJ5Q29SQ19tWC1Ga3h2MU9iWXZmZE1ndkFleEVtUzlUeUxNd1Rvc0plWlVkejNrZHFTVWo2MTFZWVIycnBQdWIwOTFlY1lrRmppU29ndURWZmRkcEtjUGExNXhTWWNRbzBIaV9hcVE4QTVveS10OElxb01YR3FlQm5kS1FfRFRFLTR6a3VCa2ZUSzZsYlpGMFFsdm5IV1JLUmFjSlRyb1A1WVRyQ2J5RzlQVm9jelFZSDI0VmJR?oc=5",
-      "time": "05.12.2026 01:26",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "ANI News"
-    },
-    {
-      "company": "Intel",
-      "title": "Intel (NASDAQ:INTC) Stock Plunges 7% as AI Sell-Off Overshadows Tesla Chipmaking Hopes",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DSzVyanRkRDVwNWFfb2tHblNHYXUwUkN6WDFRcThPTFNIU29hMjVWbVljS3NicnNFSG8xSVVXRDFod0hUYWxleUZpazNRMld6RFN6TFZYYkVZQWhIWjJtcW9GTG9CaUstaGk1R1JjMWg4dmNaV0RR?oc=5",
-      "time": "05.12.2026 00:23",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Intel: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Stocks Down Under"
     }
   ],
   "indices": {
