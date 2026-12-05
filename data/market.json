@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T16:14:27.409847+00:00",
+  "updated_at": "2026-12-05T17:15:54.434306+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15995,6 +15995,24 @@
   ],
   "news": [
     {
+      "company": "Microsoft",
+      "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
+      "url": "https://www.barrons.com/articles/bitcoin-price-ai-quantum-3c945808?siteid=yhoof2&yptr=yahoo",
+      "time": "05.12.2026 17:29",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Barrons.com"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Retail investors dump stocks as AI buying surges",
+      "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/05/retail-investors-dump-stocks-ai-nvidia/93090269007/",
+      "time": "05.12.2026 17:22",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie NVIDIA: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "USA TODAY"
+    },
+    {
       "company": "SpaceX",
       "title": "Bloom Energy stock jumps nearly 39% on SpaceX fuel cell permit filing",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15WmFlQ3hCcFRQaUNBMU15NTByWlFaMlBfWUNPSFk3UTJuZjRqY2FkZUJCVzAyTUhuSnZHZDlMNk8wenRVUWZhaFpOaHJ6Rll2ZElsMzJPczk?oc=5",
@@ -16002,6 +16020,24 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie SpaceX: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "Cryptonews.net"
+    },
+    {
+      "company": "Broadcom",
+      "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
+      "url": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/",
+      "time": "05.12.2026 17:08",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "24/7 Wall St."
+    },
+    {
+      "company": "Microsoft",
+      "title": "How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5",
+      "time": "05.12.2026 16:32",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "Nacionale"
     },
     {
       "company": "Tesla",
@@ -16020,6 +16056,15 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "www.foreignpolicyjournal.com"
+    },
+    {
+      "company": "TSMC",
+      "title": "Chamath Palihapitiya Says Jensen Huang’s “King Of The Kings” Era Will Not Come Back, As TSMC’s C.C. Wei Issues NVIDIA A Snub",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOd09JTkJ0VHJoSzZ0b002clhEeXZFM3htTFNydjBfREtwbTZ3U0lEdnpJWDVsWXlON3ZITmxXR01NQWFZOE9kSkhnQVFJZ2NOOXJsdUwwQ003UUg2RndSMlp4NW5EWHFKREF6YV9MdnpwX1M3ZlM4N1lqS1hXdXdIZ2FxVDRvZzFsYlJneW1TM2V5dVFZeWg1WnN5bVpfSXlZYVZRNDJSS3dXcDhQYXdNcmxfWk1kT25ISjhjU3k4WXd3cEJNMTN5SkVtZFVRN3BXemVRWklubnZuc1Vzc1FyVVJpcXdhR2tVQ2fSAe8BQVVfeXFMT3ZiV25kSG1Jd01NcHdmWEdpYzZmTktHazlxU1EtdE5JRW1EMjQ2TE5fRmdubDFVYWpycXVnOXhhTENxUzlEbkRYSnlXbEo2RTBIcnhXY1Y1QXRSaS1KSTNLT1FyQ1JIVk9iY1F4MUZ0N0RpYmtoLWp5eWJFSXNkWTQ2OWtpdWU4VDI4LXd1X1Noc3plRS1XMkd6WXY0RzI1X0g1Qy11TENqLUZJT19kblFiNTYyOExIcjBjTzNUaTl6MXVTd1Q3anR2cUJ5NEZFWHU2VFRlTm5mNlJWRGtIVDRxaWVkWkZzbUhUMFFvSmM?oc=5",
+      "time": "05.12.2026 15:50",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Wccftech"
     },
     {
       "company": "Microsoft",
@@ -16076,15 +16121,6 @@
       "source": "TIKR.com"
     },
     {
-      "company": "Microsoft",
-      "title": "Get your cash out of US banks now and change passwords quickly, warns Yang: ‘Rolling outages’ are coming",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/cash-us-banks-now-change-131500058.html",
-      "time": "05.12.2026 14:15",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Moneywise"
-    },
-    {
       "company": "NVIDIA",
       "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
@@ -16094,22 +16130,13 @@
       "source": "Axios"
     },
     {
-      "company": "Microsoft",
+      "company": "Amazon",
       "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
       "time": "05.12.2026 12:57",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "impact": "Dopad na cenu akcie Amazon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
       "source": "Yahoo Tech"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
-      "time": "05.12.2026 12:57",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
       "company": "JPMorgan",
@@ -16139,15 +16166,6 @@
       "source": "LawFold.com"
     },
     {
-      "company": "Oracle",
-      "title": "Oracle plunges 9.44% as OpenAI revenue concerns put $97.52 in focus",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRG0xOVp1ZFFZS3I2RUxNUEtWMjBkUDZ6aU4zVHVHRjBDeWRLa3d3MzFONVhNVlFfRGZQNDc1SnRxcGFINU9kYVhPdGdEVVNNNHhpUUVMajRSS0hRaVRfdDU0WlpkRC1DYktWTW9TT011VFZzOEpaZzZtbnpQbXFCZW4taVZ3aEhHWmxnUllxNzhIX0QzS0t2R2pPLXBGNnZrcV9ZQktVVQ?oc=5",
-      "time": "05.12.2026 07:16",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Oracle: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "JournalArta"
-    },
-    {
       "company": "Alphabet",
       "title": "Google AI chatbot lawsuit: what the complaint alleges",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWUxc2E4cnhfUjg3THVlM1BpVVkyUWI3ZDdVRHRVbEpuMTJONVlLRHNkck5GV3V1NHZhdkpJM0VjM1UzUHpUcERiMjlTWFBYYkxVT1FOR0hiVEdqYUFnQVBfcnpKMmNYWC1ycWJfQUJhRXM3MFpNSlNQdDZ0alBYcEJ3REN2OEZ2ajQ4S0ZIUHEwV1p5TkE?oc=5",
@@ -16164,15 +16182,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie TotalEnergies je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Machine Maker"
-    },
-    {
-      "company": "Anthropic",
-      "title": "TeraWulf (WULF) Investors Are Losing Appetite Over This Multi-Billion-Dollar Plan",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-investors-losing-appetite-015838396.html",
-      "time": "05.12.2026 02:58",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Anthropic: nový kontrakt nebo partnerství může zvýšit budoucí tržby.",
-      "source": "Insider Monkey"
     },
     {
       "company": "ASML",
@@ -16199,15 +16208,6 @@
       "time": "05.12.2026 00:23",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Intel: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Stocks Down Under"
-    },
-    {
-      "company": "Broadcom",
-      "title": "Why Are AMD and Broadcom Stocks Falling Today? OpenAI Growth Fears Trigger AI Chip Sell-Off",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWVjIxbmVXNGFvcUkybkozaEszV1lzazI4WHpMYU5ZN0x2MHdjX2xTeDBlLUVabzV1aTlPNi1JejJka08zQnZhdFoxRElDbV9RQmhxRFdPTDJnNEZ2eGRNamJqUGVOWXFFM3JkVjBpZ0c0X0pFTGFYRk1HVjNrQQ?oc=5",
-      "time": "05.12.2026 00:10",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Stocks Down Under"
     }
   ],
