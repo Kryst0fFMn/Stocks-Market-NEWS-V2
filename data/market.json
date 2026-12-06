@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:34:07.750234+00:00",
+  "updated_at": "2026-12-06T21:32:12.615737+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15987,6 +15987,15 @@
   ],
   "news": [
     {
+      "company": "Micron Technology",
+      "title": "Micron (NASDAQ:MU) Stock in Focus as $35 Billion Buyback Window Opens After AI Sell-Off",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JSU5TcEVSbzk3RUFKNXd1VE1BWklacVpScGw1RzAxektWdk9sTkFuN0RLc1hwS3JNeEMxdEM1MzBLc1g3MjFnNjBZa2gxTzFxdDZFWFdvdmxpdHpXcGNNNHRxNmtIV0hlUWlTZFRWcFhGZ0FVb1pjMw?oc=5",
+      "time": "06.12.2026 22:19",
+      "direction": "mixed",
+      "impact": "Zpráva obsahuje pozitivní i negativní signály, dopad na cenu akcie Micron Technology je nejasný.",
+      "source": "Stocks Down Under"
+    },
+    {
       "company": "NVIDIA",
       "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5",
@@ -16032,6 +16041,15 @@
       "source": "Yahoo Finance"
     },
     {
+      "company": "Toyota",
+      "title": "Toyota's Truck Engine Recall Just Expanded",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOWxDeDBYd3lNNFd3M3BjeXJweVZEMm9qS29VOFBTRGtPSGxlQ1dzcFFXdTRlSmdGWmM1MXhpZU9ZMTg2eHNPM0hnRjZLTWpUcHpVaUdIRkdDSVVqTmhQajFEQk10OWEyOW93LUFIREhfOXduQUdmT21lWXNCTGlyc0V6MFB2Zw?oc=5",
+      "time": "06.12.2026 16:13",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Toyota: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "Motor1.com"
+    },
+    {
       "company": "Amazon",
       "title": "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030",
       "url": "https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/",
@@ -16066,15 +16084,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "The Globe and Mail"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Vineland Lawsuit Puts Microsoft's Nebius Capacity Deal Under the Microscope as Cloud Guidance and Di",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQXhES2V1b0N0bmR3N3hPRVgzOU9ZakE2cF90OUx3OGJwRTV2TzhfaVdkQVZHRUoxd0g3U2VYelRLV1d2d3RiMU9NRVdyNUdsSmc4SkhTNXo0MnlhTWh2a2dILXN3TTQ0VDJRbzNTTGNGVjZWOEhJNzhjNmdMdmd1Vkh1X0dzcUYzNkJLcFZhMTZDaFE4c3lDcnhnQWZBNHFoc3MxVjZhY3c5S1h5WDdBRWJRbXl5Znl2RDByS2VxTHYyeU1fcGVlRzM2eFQxSHQ4MWEtZHVSbnRHTnpTQlhCY1RPQjdnT1B0VWpCaVpjd195LUxWZ1E1X0xFbDZFdw?oc=5",
-      "time": "06.12.2026 13:33",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "AD HOC NEWS"
     },
     {
       "company": "Microsoft",
@@ -16158,12 +16167,12 @@
       "source": "The Korea Times"
     },
     {
-      "company": "Alphabet",
+      "company": "Microsoft",
       "title": "Google and Microsoft Outage: 74 Countries, $7B Hit",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFBuREM3SWctQnd4cmRkYWlwdW5oN0RCVW5mMDFJXzFjNGFTNlpxQ2ZaVll4bV9WYzBrNS1jakk1VjVyNUt2VFVxR0o1MVpENVV4MHpvd0xjQkRZcGsxY1JYN2NJTFBkWmg4RU1Ca3pET0JsaU1GOThwcUJWRW0ydWVmUlJLNmQxbnhpUGZ6NA?oc=5",
       "time": "06.12.2026 06:04",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
       "source": "shattered.io"
     },
     {
@@ -16176,6 +16185,15 @@
       "source": "디지털투데이"
     },
     {
+      "company": "Meta",
+      "title": "Meta Stock Surges on Muse AI Launch as $659 Breakout Comes Into Focus",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnJjbktPSkcwRmctUkRMLTNzLS1qY3dPSnB4eWtvVERsRktpcXhsVnk0UnpIM2RHM0JBNV9XTXZZT0VCYmxGLVk2bnFfanBKRkpuSzNvQmVMNlVEWFUzWjhMZEJ5empFYjFDVzdOSzFkYU1qbmdYZGRZVndiWEdDbUEySDctb0ZtbER3WF9fMWNTUmhjZDhTWnc1RFgwSENvVU5jRy1CVDYzcUVWQnRhNENZaFFycHhN?oc=5",
+      "time": "06.12.2026 00:15",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Meta: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "TradingKey"
+    },
+    {
       "company": "Intel",
       "title": "A lawsuit alleges Intel misled investors about ...",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2pGTFNjTFc2NkhLRWNieGNvblFZM21vVWRpN1pKZkVONnRPUFJDS3phZXVuVC1LRm9ra3pWdDQ5dUh6SlN5QmFjVklnR2lPYU1aZHYtdWtWQm9zMEdneVBhU01WeDhPa2pDZG9zcVFLaktXaWFGZWRKU3N3bC1WdngweGFodmFuVFpF?oc=5",
@@ -16183,24 +16201,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Intel: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Pluang"
-    },
-    {
-      "company": "Micron Technology",
-      "title": "Micron Stock Trades at 4x Forward Earnings Ahead of Dec. 17 Results, With $35 Billion Buyback Set to Begin",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91U0l2R25NYU1xREJaR0RNdGZ2MF9wNkVxT01mYzg4Z3NxTnVuZUtwSWF1X1RLWmZ6QnR4TDBKVWJIdmtQOF96OWpYNVNoYzkxa20wT090R3RPaDBjbTJ4bjJvRmJBT0YxMlBkVkdEcGVMX0I2Z3c?oc=5",
-      "time": "05.12.2026 20:25",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Micron Technology: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "BigGo Finance"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
-      "time": "05.12.2026 20:16",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "CNBC"
     }
   ],
   "indices": {
@@ -18260,7 +18260,7 @@
       ["2026-12-02", 24.3192],
       ["2026-12-03", 24.3124],
       ["2026-12-04", 24.3176],
-      ["2026-12-06", 24.361]
+      ["2026-12-06", 24.365]
     ],
     "GBP": [
       ["2025-12-04", 27.5688],
