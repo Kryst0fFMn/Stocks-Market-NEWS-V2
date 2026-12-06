@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:42:26.072815+00:00",
+  "updated_at": "2026-12-06T04:48:47.444679+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15988,6 +15988,24 @@
   "news": [
     {
       "company": "Microsoft",
+      "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+      "time": "06.12.2026 05:23",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "Yahoo Tech"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia CEO Jensen Huang faces 57% chance of departure before 2028: Kalshi",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUENnVGw1NlN3QVhLOGxwOFBKMS1pSnotMzAxQ2RNdUFQa0x2VVdtU3pJN2pCS1RaNGpYajktdGl4UXJEUnpDSldWSG1XNXhXMkthazJQZWpNbkdpV1A2N05pTWgwR1pETDJPTmZCaUdVNDRyTlZWMjd3dFlrMXZNVkZscjJGTUQ3eXVncE0zS3pzQ0xfejUtRl93emRtZlV1?oc=5",
+      "time": "06.12.2026 04:56",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: odchod klíčového manažera zvyšuje nejistotu o dalším směřování firmy.",
+      "source": "Crypto Briefing"
+    },
+    {
+      "company": "Microsoft",
       "title": "Federal Lawsuit Over Generators Puts Nebius Group's (NASDAQ: NBIS) $17.4 Billion Microsoft Deal At Risk",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGVOZXJqdUJaeGJDamlZNVFsdF80ZkxYY091MHFoZGw5Y2RPR056TFhIMkpzTXNhbmRISXh5RExnZ2V1V0NLeG9CUnJneENIZWh2eUEwS1NkYWNxakQ3RFdzUTh0YVNUMEJOejVRekhHWXBhMmdLWWVmQzBYNEV3dkZ6ME9XMF9PSEx6Tko1MHJ2bXUzTWUyVUFiNW9Oa0FhTldVaE0yYWxYZG85ak9PRGVRa0RsWGtnRVg0Z1YzUXlUWWtQT29qUnJVdVNrdUxudzZ1VzZvYlR6VVpGZXRmMg?oc=5",
       "time": "06.12.2026 03:27",
@@ -16014,12 +16032,12 @@
       "source": "Benzinga"
     },
     {
-      "company": "NVIDIA",
+      "company": "Tesla",
       "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
       "url": "https://www.fool.com/investing/2026/12/05/does-elon-musk-have-the-votes-for-a-tesla-spacex-merger/",
       "time": "06.12.2026 02:25",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie NVIDIA je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Motley Fool"
     },
     {
@@ -16075,15 +16093,6 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Netflix: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "TheStreet"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft's AI ambitions are costing these families their sleep, lawsuit claims",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1huZnRtYzF1ei1fVkJla2VBRmlkbUpJRnYzNGkyZTU0YkxIaHpLZ2RRUXBMSFJSSHcySUh1QnRmcFZmQ1lTTFEwSlA5UUFuY3RuTWtoMDNOUllSUzNQenZfWnRwdlBMdWhYSlRLUlJnWDhaUUVaZnU5a2t3VlMzZERaRGJ3U2tOMERtM1RKbkNieXR2bTFZQzN2QmE5R2daYlRLZ014bk5Iajc4TGFKLXdIbHk5MXZJQTNvNU5tckg?oc=5",
-      "time": "05.12.2026 19:24",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Notebookcheck"
     },
     {
       "company": "JPMorgan",
@@ -16149,12 +16158,30 @@
       "source": "24/7 Wall St."
     },
     {
-      "company": "Tesla",
+      "company": "Apple",
+      "title": "Apple Stock Hits Record Highs as Michael Burry Shorts, Betting Earnings Growth Can't Support High Valuation",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX01WaDNySFhCaUdoZXVfc3FkVXJxTnZfbHpSSlRRWFB3VzRlMkNIUGw0dE9xeGk5RmEtZ2xhODUwSjM1Z1RuZzc1T1pHS1BpT0RGajNQMWRqQW0wRXZvZGROS1J4YVRWY2J3Z3dEV1FDUmkxa0pmbzlsMlVMeXVNVVB5ZXEyVTZkeS1qTlpBZGQ5WHlYOXlrNWdpWEFmU0pzeXJpUnBKVXV5eVRiU2V6UFZEOG1TQzQ?oc=5",
+      "time": "05.12.2026 16:45",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Apple: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "TradingKey"
+    },
+    {
+      "company": "Intel",
+      "title": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
+      "time": "05.12.2026 16:35",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Intel: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "TradingKey"
+    },
+    {
+      "company": "SpaceX",
       "title": "Jensen Huang Just Gave Tesla Shareholders a Very Good Reason to Worry About a SpaceX Merger",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQlV1LUo3RkJxU1pld3N2bzVkSy12XzE3TWZxM3VVVW5ZbWpPRFp1X2FDUmVuVXBFTXZaWVpoVnFPWlMxejROZzl0YVJqUGJ3MjZTR1lWTnpDd0hDblIwdHZDaWtsV0tuX1g1VEdqVFZMTW5kMzA1OEpheVRRVjU3d093SjFJTUpvVzdpT2thVUN0V2cydUN2ZXZEeDJZWjlKQ2tPbnFhVUlLNFBTeWZqSEtGVkdaVERQbk5hcEhJcGk5REpHNzRTN2ExTQ?oc=5",
       "time": "05.12.2026 16:31",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Inc.com"
     },
     {
@@ -16174,33 +16201,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Wccftech"
-    },
-    {
-      "company": "Eli Lilly",
-      "title": "Eli Lilly: Rich GLP-1 Opportunities At Hefty Premiums; Downgrade To Hold (NYSE:LLY)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUFJDNUxTSEoteTZheHduQWthY21DM1RFRkVxakNjMElMVFNjSWF0WWtRb2F4cXNSNWZEOTY3bkhlWlgwa0s4MUVuekYtMlk2bnZtcUpLMi1jZmNIMklPYVpWbnNmV3pVYTBsbUV6elRrRVFTQ2Q2b2Z5Xy13Q1BSUmhzVnhlWEZfLVUwd1NLQ3AzS1VxeENKdWxIaFhZNE1Ib3NXTkNjZVh2NTRrU3BjNQ?oc=5",
-      "time": "05.12.2026 15:14",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Eli Lilly: analytici zhoršují hodnocení, což může zvýšit prodejní tlak.",
-      "source": "Seeking Alpha"
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Big US Banks Cut Quarterly Stock Buybacks as JPMorgan Nearly Stopped",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHBmY08tUHN5QXAxZjN5OWxqYUVtRlRGaThZR21MUDFtOUpJdFZKc3FtQTRkMnZ6TzBPX0huMFdYbmJBVjJhTWRGbndpTWVlamlMdVNuejB6SXFEQnk3WnhIMnlueE9Dc0M4Uk1CRVhVQlo3ZjNaYmllQkJZdUc3SnBFUGdpSWM?oc=5",
-      "time": "05.12.2026 14:41",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie JPMorgan: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "Stock Titan"
-    },
-    {
-      "company": "Amazon",
-      "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
-      "time": "05.12.2026 12:57",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Amazon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
-      "source": "Yahoo Tech"
     }
   ],
   "indices": {
