@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:08:55.731427+00:00",
+  "updated_at": "2026-12-06T01:46:13.033193+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15995,6 +15995,33 @@
   ],
   "news": [
     {
+      "company": "NVIDIA",
+      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
+      "url": "https://www.fool.com/investing/2026/12/05/does-elon-musk-have-the-votes-for-a-tesla-spacex-merger/",
+      "time": "06.12.2026 02:25",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie NVIDIA je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Motley Fool"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
+      "url": "https://www.fool.com/investing/2026/12/05/ford-s-latest-move-in-europe-shows-why-detroit-wants-chinese-cars-banned-in-america/",
+      "time": "06.12.2026 01:35",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Motley Fool"
+    },
+    {
+      "company": "Broadcom",
+      "title": "KOSPI slumps again as FOMC, Broadcom earnings loom",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2pUb3FZb1hBbHRpdnVfN3dkSnFELWFxZjNSVHhoT2ZybG5Ta0x6WEM3c2N1bDU5X25va280WWJCRjY3bm1KZ2JLYlpzRFhRbHVkRFNMaUdWTGJoaFJLcFpSOUZ4VkVWUFJLSm1WT05HeWNwUG50MG0ySFBHcUtEX284RW5fempmeFRnd3RmRGNnbHo0anNnVmFNTQ?oc=5",
+      "time": "06.12.2026 01:10",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "디지털투데이"
+    },
+    {
       "company": "Intel",
       "title": "A lawsuit alleges Intel misled investors about ...",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2pGTFNjTFc2NkhLRWNieGNvblFZM21vVWRpN1pKZkVONnRPUFJDS3phZXVuVC1LRm9ra3pWdDQ5dUh6SlN5QmFjVklnR2lPYU1aZHYtdWtWQm9zMEdneVBhU01WeDhPa2pDZG9zcVFLaktXaWFGZWRKU3N3bC1WdngweGFodmFuVFpF?oc=5",
@@ -16056,24 +16083,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie JPMorgan: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Hindustan Times"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia CEO answered \"I don't know\" and \"I don't recall\" 260 times during congressional hearings",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYU5JZk9zTzBOUElJX1VjWmpOS2FfN3F6Nzh2REVlRW9jc0J2OVNja2FmVkVnaUlaSnF5YndfUE5pRElxc1FndGpWekJrWGN1cVplZ0hwdkZyVXJ4RG9BeEpKaXprYlJXbDZMalBubXpvTmNmSVoyWE5iMTJubURNZFM1cUZmZ1lFNVotWWZ0Vm1DSUhZTjBrTWpLbERLWFFKREZ4N3l6Yloxdm93dVJhV0lB0gGwAUFVX3lxTE1sVFVFMHlFZkwzME50ZTRteVNJNUdTMXZlUFNIdjAxTHBqZmlDeU1xQVBRZlFRTHpMNXo2UmJSR2xJSV9Rdk80WkFjZXFsazdIeUZQWUhFMUNpYXBHVWE5QnlJa2owNk9qRDVFdGtmcDlCZHlkclBGZHkxMkVDMkM5TFM2d2lTZlp6Ni11ZGdTQlctOHlBbk1wNDZDM1BnSi1UV2d4dTZRQUxzYVNtSnBP?oc=5",
-      "time": "05.12.2026 18:54",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
-      "source": "Українські Національні Новини (УНН)"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "House Republicans consider issuing subpoena to Nvidia CEO Jensen Huang",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3pZd2VEY016a3NySzVPaWgzeTc4SWJNTXJLLV93SFlZT0I0a0g2dEQ2SkpKUmhqQ1NpUkplNXN2YVFOYVNUZk9QTVhRWjI2TWVTVXFYeVhEdlZOdnBsbWxqZHJSYldVOVZCMG1SdmlmRnhBQnpaOFowRHU5R1drNzJxUWlsT1lXV2c2dG9CZWEwcTJfRWE1Nm8tS29GRjRHMWc4enpQY1NUQdIBrwFBVV95cUxQdWxUWkMzS3RpQ0UzTXRZdEtONHprbng0TnBTRVJLY3pTN09lSWxBc2JYYVQ1Y19xYzhFbndEdDZCM1hkU3Q4bDRQR0NRLTZEMU1IcTE2Rzd2dWwzT3owTDdyQ3ZnbmpFUzRfUDFSZ05IWjRhV1lWTjloV1RoV2JkU2dzakxhT19UVUtJRWtteTBnMlVyYURvMnJEbXJ6UVYxc3dyM05sV1VCd0s2cHhF?oc=5",
-      "time": "05.12.2026 18:30",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
       "company": "TSMC",
@@ -16167,7 +16176,7 @@
     },
     {
       "company": "JPMorgan",
-      "title": "Big Bank Buybacks Fell 38% in Q3 as JPMorgan Nearly Stopped",
+      "title": "Big US Banks Cut Quarterly Stock Buybacks as JPMorgan Nearly Stopped",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHBmY08tUHN5QXAxZjN5OWxqYUVtRlRGaThZR21MUDFtOUpJdFZKc3FtQTRkMnZ6TzBPX0huMFdYbmJBVjJhTWRGbndpTWVlamlMdVNuejB6SXFEQnk3WnhIMnlueE9Dc0M4Uk1CRVhVQlo3ZjNaYmllQkJZdUc3SnBFUGdpSWM?oc=5",
       "time": "05.12.2026 14:41",
       "direction": "up",
@@ -16200,15 +16209,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Toyota: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Car Dealership Guy News"
-    },
-    {
-      "company": "JPMorgan",
-      "title": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
-      "url": "https://www.wsj.com/business/the-jpmorgan-sexual-assault-lawsuit-is-having-one-problem-after-another-be2c686e?siteid=yhoof2&yptr=yahoo",
-      "time": "05.12.2026 11:30",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie JPMorgan: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "The Wall Street Journal"
     }
   ],
   "indices": {
