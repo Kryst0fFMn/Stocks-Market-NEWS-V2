@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:10:08.527321+00:00",
+  "updated_at": "2026-12-06T00:08:55.731427+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15995,6 +15995,15 @@
   ],
   "news": [
     {
+      "company": "Intel",
+      "title": "A lawsuit alleges Intel misled investors about ...",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2pGTFNjTFc2NkhLRWNieGNvblFZM21vVWRpN1pKZkVONnRPUFJDS3phZXVuVC1LRm9ra3pWdDQ5dUh6SlN5QmFjVklnR2lPYU1aZHYtdWtWQm9zMEdneVBhU01WeDhPa2pDZG9zcVFLaktXaWFGZWRKU3N3bC1WdngweGFodmFuVFpF?oc=5",
+      "time": "06.12.2026 00:03",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Intel: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Pluang"
+    },
+    {
       "company": "Microsoft",
       "title": "Microsoft shares fall 2–4% as OpenAI revenue stall and cloud outage weigh",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1FNc3hYRXJCcjNZb20zYnMzcktvMVU0eDlYZTdGSTdzZUZZWWpQcXV3Umhsbnp5eVp2SnZ6OEEzTHE4X2lOcFY5cG96OWxpeF9vcTN4Z20tbkxQOE1DMXpfUENwSXlMVHVvem1oNVN0WDgySkdjN09GODRaQUVTRVlvQ09KaG9fcl9iWm5HU2hISHhDY3B5QXNKQXZoMzBw?oc=5",
@@ -16200,15 +16209,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie JPMorgan: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "The Wall Street Journal"
-    },
-    {
-      "company": "TotalEnergies",
-      "title": "Climate Change Lawsuit Guadeloupe: Complete 2026 Guide Now",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jS25OVUtWNm9tdHhtbVhSdnpoRTVhbzlya0hRQzhlZlhPN29GVEtTdUVvU0p4bllwYXF5bXFZbTdYUnJETGRoY3lPMUJ2S0Zfai1acXhJZUxJRWp5MDZBSklqMjc?oc=5",
-      "time": "05.12.2026 08:25",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie TotalEnergies: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "LawFold.com"
     }
   ],
   "indices": {
