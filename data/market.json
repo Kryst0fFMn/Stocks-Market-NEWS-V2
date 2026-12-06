@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:39:27.373341+00:00",
+  "updated_at": "2026-12-06T20:34:07.750234+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15987,6 +15987,15 @@
   ],
   "news": [
     {
+      "company": "NVIDIA",
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5",
+      "time": "06.12.2026 21:12",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "CNBC"
+    },
+    {
       "company": "Microsoft",
       "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited.",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWROT1B4aFAzWmJEbXFfWmdCRWMxUmlxeFFyQ1VPcjFzbzg0aGhxNHVycmViODRkTFRuaGRyeW9uV0Y3MGlOSHd4eVE3U2V4R3N5bUNpejJMZUFub2dTZG4zckVVUFVDd2M5NDFySngxQjNhOGRpSU0wSFZXWVhJR005R29VRnlYT1ZpekRNSW5CYmFxakk1RXFYdUlkZWctN3R4ZC13WjBTSmw3dUJfM0RKUVZSLTVXY1c0dzFoeGxjWXlxYVd3V1BnNVVMYkE?oc=5",
@@ -16095,15 +16104,6 @@
       "source": "Yahoo Finance"
     },
     {
-      "company": "Micron Technology",
-      "title": "Micron Looks Past a Friday Chip Selloff Toward December Print and Restarted Buybacks",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaUlvWjJKd1h3SlQyMENORDUtSkxOeGQ1OEN1Z1FxT2RFZ1FYbTI0cFRBT0NPYnRFbUdHVkZ3cEhDcDZuVXZiNjZkQXZqZFV6X0FRcHZTMEQydHJJdWhDVU1GZFpld2Q3WDllYmYxVGpjZ0Y0cThtSUpjOGhETjQ2M2JVQ0JHOEUxUnU4RU1kQjl5UEI2dHdUTmZqbk5ERDdXdUlOOHhvNUtrbTN2UHg4V0o5UW1qSVN1WnpfZXZrZ1hPTEhweGdubDVfMjA5ZGRSdGVBLXBWb1gzV1B0MGo4dHRrQ2d0OVRDZUxNVA?oc=5",
-      "time": "06.12.2026 10:32",
-      "direction": "mixed",
-      "impact": "Zpráva obsahuje pozitivní i negativní signály, dopad na cenu akcie Micron Technology je nejasný.",
-      "source": "AD HOC NEWS"
-    },
-    {
       "company": "TSMC",
       "title": "Trump Says TSMC Will Likely Build Texas Plant, Revives 300% Tariff Threat",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVQ3Ui1fTTJmT2trTnVYaWFyMGdzUlM1TWxraFphbDA4OGlWU2RUSW9KN1RmV0U3TUQzZDJMN293d2RrelptZWZsb2pVMWQ3c1lXQ0c5Z2F3NUxMMFF6OG1qa0lvYWhxVkRKRDAxZXNkaUswRHQ0MkFkWFdPLVNZLVBjRnNUQTZFZ3VrQ0lMT2FwQzRjNzY5WVBmU0pjUQ?oc=5",
@@ -16151,7 +16151,7 @@
     {
       "company": "TSMC",
       "title": "Samsung, SK caught in US chip tariff crossfire",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaC1PWXdZM1ZtX3B1S1c2SjNaV1JLZGYxdk51Y1N3cnRtSzN0MG1UTFRHUjFaTXlmVnFwcEo3Q3ZEVnRKMW9vb3J6Q0RIMk16andEVnJxcU83SWU1bkVEcEJJZHV1SUZPb21iWVl4cV9ITTJkbGVfSTFuZlk2aXJGMGZaWE1rNmstVjYzMzVqNVVFTEZqUXlDcE42VDk3c2I4VVNoONIBqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtd9IBqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtdw?oc=5",
       "time": "06.12.2026 06:59",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
@@ -18523,7 +18523,7 @@
       ["2026-12-02", 29.1473],
       ["2026-12-03", 29.184],
       ["2026-12-04", 29.1579],
-      ["2026-12-06", 29.239]
+      ["2026-12-06", 29.24]
     ],
     "JPY": [
       ["2025-12-04", 0.13315],
