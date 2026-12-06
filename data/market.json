@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:01:33.357642+00:00",
+  "updated_at": "2026-12-06T07:15:21.239238+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15995,13 +15995,31 @@
   ],
   "news": [
     {
-      "company": "Broadcom",
-      "title": "TSMC Arizona Plant Opens Amid Wafer Scramble as AI Demand Surges",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBBRk9TazMyM29VSFZvVS1tU3ZXM1Q2NUJxZDVuNXlsX3d1UzdOVWNZX3JvWWdhSDNQbVpwY0xxSF9CSU9IMlNiMHY2R2RKenp0RnZ1QUVreTA1WERvRndYYUpwUVVSVnFCUlktcDk4NTZjWm52X2lyY2QtRFI3a0lKcWl6cTV5?oc=5",
-      "time": "06.12.2026 06:12",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Broadcom: schválení nebo silná poptávka mohou zvýšit tržby.",
-      "source": "조선일보"
+      "company": "Tesla",
+      "title": "SPCX Stock $132.01: Lock-Up Ends Tuesday, No Tesla Deal",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVpBY05BRjg5MENPOGpKNzBNT2dFY0dydFdBOWdyOUtmdHVxN1RfdGxzc0QzdzlDdVlKQkgwUEU1bzJfMExMUmtiZzllVHFZVXozY1I5ZElLMUpBeTFPckNYYlhCb3Jhd1hJRUdNMFJmeGJ0OGp4MU1wUVRncm5BQ3JnNmRHazBuNGwyWVJwd1oyWXQ3enF4MXVKUWphR00yRGhhbV9aVTMxc2M?oc=5",
+      "time": "06.12.2026 07:51",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Tesla: prodej akcií nebo konec lock-upu zvyšuje nabídku akcií na trhu.",
+      "source": "FinanceFeeds"
+    },
+    {
+      "company": "Oracle",
+      "title": "Billionaire Larry Ellison is being sued for $2 billion over AI data-center claims",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkNPLUE1aHZhVUM2Y1d3Rm1YUjNhMGxZekZsUmxPZE5aR0phWFlQelk5eVc5NGQ5MHdvZ3hSc0RqNGN1YWh2Yk9tZ0dUMU1HYTV3OC1OOWxXdUVfWEV3X0F0RlFieFA1RTctWHBpQkRmTTJfWkRDT2NoOHNSSWx5YThCeHl2LUs3QjRmVU1hRW1PaUhldEJHU01JQThnT0VPZ3hPaDgyUmh6eDk2Y2hOWjRhbw?oc=5",
+      "time": "06.12.2026 07:02",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Oracle: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "CEOWORLD magazine"
+    },
+    {
+      "company": "TSMC",
+      "title": "Samsung, SK caught in US chip tariff crossfire",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaC1PWXdZM1ZtX3B1S1c2SjNaV1JLZGYxdk51Y1N3cnRtSzN0MG1UTFRHUjFaTXlmVnFwcEo3Q3ZEVnRKMW9vb3J6Q0RIMk16andEVnJxcU83SWU1bkVEcEJJZHV1SUZPb21iWVl4cV9ITTJkbGVfSTFuZlk2aXJGMGZaWE1rNmstVjYzMzVqNVVFTEZqUXlDcE42VDk3c2I4VVNoONIBqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtdw?oc=5",
+      "time": "06.12.2026 06:59",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "The Korea Times"
     },
     {
       "company": "Microsoft",
@@ -16020,15 +16038,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Microsoft je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
       "source": "Yahoo Tech"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Nvidia CEO Jensen Huang faces 57% chance of departure before 2028: Kalshi",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUENnVGw1NlN3QVhLOGxwOFBKMS1pSnotMzAxQ2RNdUFQa0x2VVdtU3pJN2pCS1RaNGpYajktdGl4UXJEUnpDSldWSG1XNXhXMkthazJQZWpNbkdpV1A2N05pTWgwR1pETDJPTmZCaUdVNDRyTlZWMjd3dFlrMXZNVkZscjJGTUQ3eXVncE0zS3pzQ0xfejUtRl93emRtZlV1?oc=5",
-      "time": "06.12.2026 04:56",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: odchod klíčového manažera zvyšuje nejistotu o dalším směřování firmy.",
-      "source": "Crypto Briefing"
     },
     {
       "company": "Microsoft",
@@ -16058,12 +16067,12 @@
       "source": "Benzinga"
     },
     {
-      "company": "Tesla",
+      "company": "SpaceX",
       "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
       "url": "https://www.fool.com/investing/2026/12/05/does-elon-musk-have-the-votes-for-a-tesla-spacex-merger/",
       "time": "06.12.2026 02:25",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Motley Fool"
     },
     {
@@ -16130,13 +16139,13 @@
       "source": "Українські Національні Новини (УНН)"
     },
     {
-      "company": "TSMC",
-      "title": "Trump Backs TSMC’s Fifth US Chip Factory Amid Nvidia & AMD Export Probe",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1o3Tm1YQWVnWDk5TWxZcjEwU2EzMlU3WEVTZXVZaFVQRm1hT1RVeHMtQjlwajBlbjRYZ0xLb1N4MGNISWlseEZ1RmVGM1dmY1FmVURONFdxOV9YaWowNWp5RjB0aHJta2lQOFNSTm5HclFhZ0d3UGxjMVpxSzdMUi1QRFBXb2lPeFJqdzdDVi14al9KMU9rR2VuN3NxcF9uSEJEX2dZU1plRll0ZjlMTg?oc=5",
-      "time": "05.12.2026 17:52",
+      "company": "NVIDIA",
+      "title": "House Republicans consider issuing subpoena to Nvidia CEO Jensen Huang",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3pZd2VEY016a3NySzVPaWgzeTc4SWJNTXJLLV93SFlZT0I0a0g2dEQ2SkpKUmhqQ1NpUkplNXN2YVFOYVNUZk9QTVhRWjI2TWVTVXFYeVhEdlZOdnBsbWxqZHJSYldVOVZCMG1SdmlmRnhBQnpaOFowRHU5R1drNzJxUWlsT1lXV2c2dG9CZWEwcTJfRWE1Nm8tS29GRjRHMWc4enpQY1NUQdIBrwFBVV95cUxQdWxUWkMzS3RpQ0UzTXRZdEtONHprbng0TnBTRVJLY3pTN09lSWxBc2JYYVQ1Y19xYzhFbndEdDZCM1hkU3Q4bDRQR0NRLTZEMU1IcTE2Rzd2dWwzT3owTDdyQ3ZnbmpFUzRfUDFSZ05IWjRhV1lWTjloV1RoV2JkU2dzakxhT19UVUtJRWtteTBnMlVyYURvMnJEbXJ6UVYxc3dyM05sV1VCd0s2cHhF?oc=5",
+      "time": "05.12.2026 18:30",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "CryptoRank"
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
       "company": "Amazon",
@@ -16184,6 +16193,15 @@
       "source": "TradingKey"
     },
     {
+      "company": "Toyota",
+      "title": "Toyota's Truck Engine Recall Just Expanded",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOWxDeDBYd3lNNFd3M3BjeXJweVZEMm9qS29VOFBTRGtPSGxlQ1dzcFFXdTRlSmdGWmM1MXhpZU9ZMTg2eHNPM0hnRjZLTWpUcHpVaUdIRkdDSVVqTmhQajFEQk10OWEyOW93LUFIREhfOXduQUdmT21lWXNCTGlyc0V6MFB2Zw?oc=5",
+      "time": "05.12.2026 16:42",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Toyota: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "Motor1.com"
+    },
+    {
       "company": "Intel",
       "title": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
@@ -16191,24 +16209,6 @@
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Intel: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "TradingKey"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Jensen Huang Just Gave Tesla Shareholders a Very Good Reason to Worry About a SpaceX Merger",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQlV1LUo3RkJxU1pld3N2bzVkSy12XzE3TWZxM3VVVW5ZbWpPRFp1X2FDUmVuVXBFTXZaWVpoVnFPWlMxejROZzl0YVJqUGJ3MjZTR1lWTnpDd0hDblIwdHZDaWtsV0tuX1g1VEdqVFZMTW5kMzA1OEpheVRRVjU3d093SjFJTUpvVzdpT2thVUN0V2cydUN2ZXZEeDJZWjlKQ2tPbnFhVUlLNFBTeWZqSEtGVkdaVERQbk5hcEhJcGk5REpHNzRTN2ExTQ?oc=5",
-      "time": "05.12.2026 16:31",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Inc.com"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Tesla (NASDAQ: TSLA) Shareholders Face Valuation Trap And Voting Dilution If SpaceX (NASDAQ: SPCX) Merger Goes Ahead",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNmlWeG54T1E3cldXY2ZYU1lTTFNfd3o5NUI0NHA1WXhDNkN3eEQxZEM1aVpLY1Y1eFVwOHEyQW5WQWxIemQwLU5yaWF3Qmh5QmM4eFBCbU0yVHN5UHloZkY4UTdNRU1YVW14WnlZcWhHWHA4dzBvam1ucUFwLUFmWWNaWkRZZUlHa1JYUUtQN1NtWlhOeEtueDVGSW44bWFuWGRBZmtZTTlCNExobnNad2ZiemFvOEstT1dnWXdURW1WZkl2SDlPMFlLN1RnOG5oWG9RQTBhNzg5bmo3UDFoUXJ3d2E3bWplc1VCTEd4cHY?oc=5",
-      "time": "05.12.2026 16:15",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Foreign Policy Journal"
     }
   ],
   "indices": {
