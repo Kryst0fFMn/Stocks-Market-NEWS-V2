@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:25:15.253370+00:00",
+  "updated_at": "2026-12-06T10:23:31.914475+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15995,13 +15995,22 @@
   ],
   "news": [
     {
+      "company": "Oracle",
+      "title": "Larry Ellison and other Oracle leaders face $2 billion lawsuit over AI data centre spending; investor cla",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOemtEWFhqZ3lVeDg4LWNmZ1E2MUV0Vkh4aE1sVHAycWM1a2FMbWVFQ1BIeHdta1RMNENvQlYxNWV0R2ZYdUcxTV9OYnQxT2FqdTV1ZXBsOFI0ZWpNSVdvRG5wNWVzVmZsQlNMVnIxVmxfUS1NdmNUQVZSb0hVR255VDRxQ1daX3ZweXpLWmE0QUd3MUhNbFlRcGtzX0MyTWJ2bGdNQllaaVZRNmRtVUR0SGQzdDRPSlV3eWg3SlJEV1p4SE1TNnREX0d3RUpxeko4UEJWRW5BVzVBeXlhRE9vcHY0a1MyMEVyM0tsa3NMa2VFMFlkeUlfQVV1TUVMRnFFZEdxS0NLN2xvcGw1WXpxSjZ5U2FZYTdjcVZIUG04M3Z3NHRBcUhtTzNoVWU0TW4yamtrcnJ0RUFQSGFvdW9SWHNR0gHHAkFVX3lxTE16S0hTRXN1V2NfX201ZWlRbzZST2plS19PS2lzb1BmNEV2MGk3aVBjNktXVi1qOU9vZ0R3S1JVdkNNaEZTN3hGV05jSDBWTUtVN0p5aFNJdkVPblpfNWNJUnQ5WXR1OTBmZWI2V0c5MzNoQ09GcEswWVN5OHkyVjVtYkFacEJPdlpFWlNfNU5XRElMMWhJU1p4eC1tdWQzOW10aU8xVEZWeW50S2ZtampYaE1zZGlfeGlXVUE1UnIwUS11UHVZOE5GLUhLb3pkWURjUG5lSVJfZ1hUYWlqclVSbk5KejFkTGxIVU9FZGlISF9rWmUyWm0tT1pfRDZlM0ZaS1YzNmQ5NHBYRWdrbEZRWUdxY3lrTG43SWt5VUdzeW9OODdCWkdlZVZhaG1XZEFEeXJYSnNfTHlpSDVKM3lYRkdJOFl0dw?oc=5",
+      "time": "06.12.2026 11:04",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Oracle: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "The Times of India"
+    },
+    {
       "company": "Tesla",
       "title": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVTNhU0RHYkxjVjNUa3psNXo3MUp2QVMzYnZDWUt2NEV5eW4xMzJqMTVXTWxraDNfbXl2T3FvUlRHbmhtTXd2cFhsNFhuTkVraTB6TThwY2RGZVhFY1E0eUtPTUE1NmNuaWYwOE42dTFWOWR5TnJETnVtREE4QTh5a3RfWmRkc0Y0UVU0eEZqZU5wVGxGcTRLdXAyYzhTUXprNzU1S09aYi1kY2p2R1c2QUlXOVZFM2l3ZW9vSHN0R0RXWGVnUTZGdQ?oc=5",
-      "time": "06.12.2026 10:15",
+      "url": "https://www.fool.com/investing/2026/12/06/spacex-and-tesla-are-closing-in-on-a-merger-should-you-buy-spacex-stock-before-they-do/",
+      "time": "06.12.2026 10:35",
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "The Motley Fool"
+      "source": "Motley Fool"
     },
     {
       "company": "TSMC",
@@ -16040,21 +16049,30 @@
       "source": "Motley Fool"
     },
     {
+      "company": "Tesla",
+      "title": "SPCX Stock $132.01: Lock-Up Ends Tuesday, No Tesla Deal",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVpBY05BRjg5MENPOGpKNzBNT2dFY0dydFdBOWdyOUtmdHVxN1RfdGxzc0QzdzlDdVlKQkgwUEU1bzJfMExMUmtiZzllVHFZVXozY1I5ZElLMUpBeTFPckNYYlhCb3Jhd1hJRUdNMFJmeGJ0OGp4MU1wUVRncm5BQ3JnNmRHazBuNGwyWVJwd1oyWXQ3enF4MXVKUWphR00yRGhhbV9aVTMxc2M?oc=5",
+      "time": "06.12.2026 07:51",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Tesla: prodej akcií nebo konec lock-upu zvyšuje nabídku akcií na trhu.",
+      "source": "FinanceFeeds"
+    },
+    {
       "company": "Broadcom",
       "title": "The Week Ahead: Fed Decision Followed by November CPI, Broadcom Earnings, Micron Buyback and SpaceX Lockup in Focus",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWVNLaTg3M1dleUprbDdNVU9QRDFHSW5MVnJnR2ZPYmF6cUFWMlBZcXlaOHZXdnZJMW5OX2k4ZFluTjNJME5zU2hzUHNRVElRR2VnZ2tpQXIxakFYMFUydVNUaWhzSzdTbm50ZmdxWk0zYVdOZFZCSUNiWFRSZUR2LUI5TkQ3cHF3NndmYWlxV2Jjd3JwSjhaWWN6YlllZ3FsaWJLMXhEajNwN0NUSmtyQUxnNkNiQzNjbmYydXJCekJGZGhUQkxINVhCdi1rMERkaEZNN1B4V0FsNGRWMy1Ld1BOUmtqLUk?oc=5",
-      "time": "06.12.2026 07:12",
+      "time": "06.12.2026 07:17",
       "direction": "mixed",
       "impact": "Zpráva obsahuje pozitivní i negativní signály, dopad na cenu akcie Broadcom je nejasný.",
       "source": "TradingKey"
     },
     {
-      "company": "Tesla",
+      "company": "SpaceX",
       "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG95dDBYOWo3eEdYQWRpU2ZMMFJhUE9STnhZYTZPWnFDdV9pUHpuMDFYbVRIcGRnSnAyajBHV2R2TUE5UUpFOWlDRjZ3UWhCMXB4MHc3UWFCR2NtclJXU2pubDJBQ29TR3JtQ2d5R1NSNkJzeG9wZllCekFQTzRCQjNnZE5TOHFucWpFUTFjZ1l3SFNkazE5ZA?oc=5",
       "time": "06.12.2026 07:09",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "WSJ"
     },
     {
@@ -16110,15 +16128,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "shattered.io"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
-      "url": "https://finance.yahoo.com/technology/articles/tesla-said-little-spacex-merger-013006591.html",
-      "time": "06.12.2026 02:30",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Benzinga"
     },
     {
       "company": "Broadcom",
@@ -16200,15 +16209,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Amazon: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Barrons.com"
-    },
-    {
-      "company": "Broadcom",
-      "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
-      "url": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/",
-      "time": "05.12.2026 17:08",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "24/7 Wall St."
     }
   ],
   "indices": {
