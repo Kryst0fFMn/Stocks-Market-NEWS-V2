@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:42:05.045734+00:00",
+  "updated_at": "2026-12-06T03:42:26.072815+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15987,6 +15987,15 @@
   ],
   "news": [
     {
+      "company": "Microsoft",
+      "title": "Federal Lawsuit Over Generators Puts Nebius Group's (NASDAQ: NBIS) $17.4 Billion Microsoft Deal At Risk",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGVOZXJqdUJaeGJDamlZNVFsdF80ZkxYY091MHFoZGw5Y2RPR056TFhIMkpzTXNhbmRISXh5RExnZ2V1V0NLeG9CUnJneENIZWh2eUEwS1NkYWNxakQ3RFdzUTh0YVNUMEJOejVRekhHWXBhMmdLWWVmQzBYNEV3dkZ6ME9XMF9PSEx6Tko1MHJ2bXUzTWUyVUFiNW9Oa0FhTldVaE0yYWxYZG85ak9PRGVRa0RsWGtnRVg0Z1YzUXlUWWtQT29qUnJVdVNrdUxudzZ1VzZvYlR6VVpGZXRmMg?oc=5",
+      "time": "06.12.2026 03:27",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Foreign Policy Journal"
+    },
+    {
       "company": "Tesla",
       "title": "Tesla-SpaceX Merger Talks: 2 Committees, 0 Deals Signed",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1ZjbUxRaWl0M05iVVZUdXFvaUdPb3Y2MUYzejJaOTd1SE55OWpOWDlPY1QwUEpjc2hiUmZxVFk0RjFiUFpjVGdvNDJkeG1OaE14bGVkS0NLWjNMWDFJRWJib3NIY3RUU1VOVUxMWmtYYnh6YUxMVFZCRVJVM3dsRWNtTktWc0dVVDlTT2FHUjRhejA?oc=5",
@@ -16011,15 +16020,6 @@
       "time": "06.12.2026 02:25",
       "direction": "mixed",
       "impact": "Dopad na cenu akcie NVIDIA je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Motley Fool"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
-      "url": "https://www.fool.com/investing/2026/12/05/ford-s-latest-move-in-europe-shows-why-detroit-wants-chinese-cars-banned-in-america/",
-      "time": "06.12.2026 01:35",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Motley Fool"
     },
     {
@@ -16095,6 +16095,15 @@
       "source": "Hindustan Times"
     },
     {
+      "company": "NVIDIA",
+      "title": "Nvidia CEO answered \"I don't know\" and \"I don't recall\" 260 times during congressional hearings",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYU5JZk9zTzBOUElJX1VjWmpOS2FfN3F6Nzh2REVlRW9jc0J2OVNja2FmVkVnaUlaSnF5YndfUE5pRElxc1FndGpWekJrWGN1cVplZ0hwdkZyVXJ4RG9BeEpKaXprYlJXbDZMalBubXpvTmNmSVoyWE5iMTJubURNZFM1cUZmZ1lFNVotWWZ0Vm1DSUhZTjBrTWpLbERLWFFKREZ4N3l6Yloxdm93dVJhV0lB0gGwAUFVX3lxTE1sVFVFMHlFZkwzME50ZTRteVNJNUdTMXZlUFNIdjAxTHBqZmlDeU1xQVBRZlFRTHpMNXo2UmJSR2xJSV9Rdk80WkFjZXFsazdIeUZQWUhFMUNpYXBHVWE5QnlJa2owNk9qRDVFdGtmcDlCZHlkclBGZHkxMkVDMkM5TFM2d2lTZlp6Ni11ZGdTQlctOHlBbk1wNDZDM1BnSi1UV2d4dTZRQUxzYVNtSnBP?oc=5",
+      "time": "05.12.2026 18:54",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "Українські Національні Новини (УНН)"
+    },
+    {
       "company": "TSMC",
       "title": "Trump Backs TSMC’s Fifth US Chip Factory Amid Nvidia & AMD Export Probe",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1o3Tm1YQWVnWDk5TWxZcjEwU2EzMlU3WEVTZXVZaFVQRm1hT1RVeHMtQjlwajBlbjRYZ0xLb1N4MGNISWlseEZ1RmVGM1dmY1FmVURONFdxOV9YaWowNWp5RjB0aHJta2lQOFNSTm5HclFhZ0d3UGxjMVpxSzdMUi1QRFBXb2lPeFJqdzdDVi14al9KMU9rR2VuN3NxcF9uSEJEX2dZU1plRll0ZjlMTg?oc=5",
@@ -16138,15 +16147,6 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "24/7 Wall St."
-    },
-    {
-      "company": "Microsoft",
-      "title": "How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5",
-      "time": "05.12.2026 16:32",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Nacionale"
     },
     {
       "company": "Tesla",
