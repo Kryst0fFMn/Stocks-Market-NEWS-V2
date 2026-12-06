@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:17:29.031980+00:00",
+  "updated_at": "2026-12-06T12:14:33.593824+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15995,6 +15995,15 @@
   ],
   "news": [
     {
+      "company": "Microsoft",
+      "title": "Snowflake (SNOW) Following Strong Earnings And Microsoft AI Deal, Is The Valuation Already Priced In",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVU93dlBMUTF6RE9fUWF3bzZGd2N3X3l6RW8tNmdyZW9fUWxGNDVhS28ybGRyTUpFSEtJM0VocjJucDkwSHFuaElYdG54MmlzZUpZb21oNVdHS0JOYlI5ajZKQ05nank2T0pjWmg3TmI2VUU3VVZ4dDhNd3hRelc2UnZ5SG9hUFpEWkx0WDJuUTJYbldlZllBTGxYY2tDWGRYUkFlOWhHd3dsc0JpLURHTEUxS1M0WWRmVDBQNUUzNVlkWFNE0gHKAUFVX3lxTFBZRzduTHNWdVRZUm03dHc3N3pPRnVxRnRCVWlIYkhmR0lfRmstemFSSWE4aGF1ZUNYdzlMazhpblQzVG1jVm5rNVZWMVY0RE4ySVpjNG11UDJWTFVBdEVyOTRzbk1qaU9aWDg2Yk8zbl9KOGVOV2lpYmpXUVA4VlpqR0RqNTk0cHdxb1o5MHRuQlNBanRzLVEtQ0RIVUY0S2ZreHFoVnA4UFQtd2xseFFoRnI3T2lwYjBDbVhFdWxTVk5vem1FTVFCOEE?oc=5",
+      "time": "06.12.2026 12:14",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Microsoft: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
+      "source": "Simply Wall St"
+    },
+    {
       "company": "Oracle",
       "title": "Larry Ellison Oracle Lawsuit: $2B AI Data Center Claim",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObW1nZ1RpOUlDZE93d1E3OHZNZ2VlTHhGeWRmYnVLMlkyUFBxMC1KUlJ6MmplS01WSG1JR1RGa2tka0ZkUWd3OHB0X1BVVEJHUml6ekJhVVNmRm5UM1k4aS1XcnZfdF9PNS14TDdQaV9SdmxmZ0VLZElMM1hKOGdEUVpQZ0pmMUpwN3RkSXlMOHR0akdKeFN3?oc=5",
@@ -16040,6 +16049,15 @@
       "source": "富途牛牛"
     },
     {
+      "company": "Oracle",
+      "title": "Billionaire Larry Ellison is being sued for $2 billion over AI data-center claims",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkNPLUE1aHZhVUM2Y1d3Rm1YUjNhMGxZekZsUmxPZE5aR0phWFlQelk5eVc5NGQ5MHdvZ3hSc0RqNGN1YWh2Yk9tZ0dUMU1HYTV3OC1OOWxXdUVfWEV3X0F0RlFieFA1RTctWHBpQkRmTTJfWkRDT2NoOHNSSWx5YThCeHl2LUs3QjRmVU1hRW1PaUhldEJHU01JQThnT0VPZ3hPaDgyUmh6eDk2Y2hOWjRhbw?oc=5",
+      "time": "06.12.2026 09:00",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Oracle: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "CEOWORLD magazine"
+    },
+    {
       "company": "Tesla",
       "title": "Key facts: Optimus outlook; recall petition rejected; merger query unanswered",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnZoUmNzSEVpUlZiMmVwQzh3dUJXWGlET1JkdzBEVUl1TE54V204Y0xNZjF3X0kxMF9xTnlYUW54ZTRUSUFNQm5YZ2NjUmlDR0Z2eTk4cy1MRUd4OVVNb2U1Nlk0c1FZU0dIbk5xY0xoLVpFeTFwR1RWVm1kRkFHYW9TUHBaVDhBQlBBcGotUXZYZjBvVmp0Y0FOemFpY2hFYi1NMi1CSUZTenVDVDV4MlZNR0FNTG4yWEYyaFN2WGVyTi0zM2RqXzFscDc2aEVuakE?oc=5",
@@ -16065,24 +16083,6 @@
       "direction": "mixed",
       "impact": "Zpráva obsahuje pozitivní i negativní signály, dopad na cenu akcie Broadcom je nejasný.",
       "source": "TradingKey"
-    },
-    {
-      "company": "SpaceX",
-      "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG95dDBYOWo3eEdYQWRpU2ZMMFJhUE9STnhZYTZPWnFDdV9pUHpuMDFYbVRIcGRnSnAyajBHV2R2TUE5UUpFOWlDRjZ3UWhCMXB4MHc3UWFCR2NtclJXU2pubDJBQ29TR3JtQ2d5R1NSNkJzeG9wZllCekFQTzRCQjNnZE5TOHFucWpFUTFjZ1l3SFNkazE5ZA?oc=5",
-      "time": "06.12.2026 07:09",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "WSJ"
-    },
-    {
-      "company": "Oracle",
-      "title": "Billionaire Larry Ellison is being sued for $2 billion over AI data-center claims",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkNPLUE1aHZhVUM2Y1d3Rm1YUjNhMGxZekZsUmxPZE5aR0phWFlQelk5eVc5NGQ5MHdvZ3hSc0RqNGN1YWh2Yk9tZ0dUMU1HYTV3OC1OOWxXdUVfWEV3X0F0RlFieFA1RTctWHBpQkRmTTJfWkRDT2NoOHNSSWx5YThCeHl2LUs3QjRmVU1hRW1PaUhldEJHU01JQThnT0VPZ3hPaDgyUmh6eDk2Y2hOWjRhbw?oc=5",
-      "time": "06.12.2026 07:02",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Oracle: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "CEOWORLD magazine"
     },
     {
       "company": "TSMC",
@@ -16112,15 +16112,6 @@
       "source": "Yahoo Tech"
     },
     {
-      "company": "Microsoft",
-      "title": "Federal Lawsuit Over Generators Puts Nebius Group's (NASDAQ: NBIS) $17.4 Billion Microsoft Deal At Risk",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGVOZXJqdUJaeGJDamlZNVFsdF80ZkxYY091MHFoZGw5Y2RPR056TFhIMkpzTXNhbmRISXh5RExnZ2V1V0NLeG9CUnJneENIZWh2eUEwS1NkYWNxakQ3RFdzUTh0YVNUMEJOejVRekhHWXBhMmdLWWVmQzBYNEV3dkZ6ME9XMF9PSEx6Tko1MHJ2bXUzTWUyVUFiNW9Oa0FhTldVaE0yYWxYZG85ak9PRGVRa0RsWGtnRVg0Z1YzUXlUWWtQT29qUnJVdVNrdUxudzZ1VzZvYlR6VVpGZXRmMg?oc=5",
-      "time": "06.12.2026 03:27",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Foreign Policy Journal"
-    },
-    {
       "company": "SpaceX",
       "title": "Tesla-SpaceX Merger Talks: 2 Committees, 0 Deals Signed",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1ZjbUxRaWl0M05iVVZUdXFvaUdPb3Y2MUYzejJaOTd1SE55OWpOWDlPY1QwUEpjc2hiUmZxVFk0RjFiUFpjVGdvNDJkeG1OaE14bGVkS0NLWjNMWDFJRWJib3NIY3RUU1VOVUxMWmtYYnh6YUxMVFZCRVJVM3dsRWNtTktWc0dVVDlTT2FHUjRhejA?oc=5",
@@ -16128,6 +16119,15 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "shattered.io"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN09hSm5abldvVTVNMXRiSHBkTElqcDNuVHp4ZEdWUkpuV1JYNUpheDY3NEdGWHhOUXVFTDN2X2djVFlfX3VOcFM5ZkIxc3lFR2tVS1FiRnBZRDlxc3FOWGJYR0NPaENKS1BaLWhOdFVwUnZyR1pLQjhoeHVKZ0FUT3FSaWhtcGhjLUZwcVBqcFEtc0h0VnRB?oc=5",
+      "time": "06.12.2026 02:30",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Yahoo Finance"
     },
     {
       "company": "Broadcom",
