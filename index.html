@@ -514,6 +514,78 @@
       body { padding-bottom: 86px; }
     }
 
+    /* ---- zprávy: přepínač, počty, skupiny ---- */
+    .news-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 12px; }
+    .news-top .view-toggle { margin-bottom: 0; }
+    .news-chips { display: flex; gap: 8px; }
+    .news-chip {
+      padding: 6px 12px; background: none; border: 1px solid var(--border); border-radius: 999px;
+      color: var(--muted); font-family: var(--mono); font-size: .8rem; font-weight: 600; cursor: pointer;
+    }
+    .news-chip:hover { color: var(--text); }
+    .news-chip.up { color: var(--green); }
+    .news-chip.down { color: var(--red); }
+    .news-chip.mixed { color: var(--accent); }
+    .news-chip.active { background: var(--panel2); border-color: currentColor; }
+    .news-group-li { list-style: none; }
+    .news-group, .an-card, .signals-details, .how-details {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 4px 14px;
+    }
+    .news-group > summary, .an-card > summary, .signals-details > summary, .how-details > summary {
+      padding: 10px 0; cursor: pointer; list-style-position: inside;
+    }
+    .news-group > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+    .ng-name { font-weight: 600; }
+    .ng-counts { color: var(--muted); font-family: var(--mono); font-size: .8rem; }
+    .ng-time { margin-left: auto; color: var(--muted); font-size: .78rem; }
+    .news-group .news-list { padding-bottom: 12px; }
+
+    /* ---- zprávy a signály v okně akcie ---- */
+    .chart-news { margin-top: 22px; }
+    .chart-news-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 10px; }
+    .chart-news-head h4 { margin: 0; font-family: var(--serif); font-size: 1.15rem; }
+    .chart-news-sum { color: var(--muted); font-family: var(--mono); font-size: .8rem; }
+    .chart-news .news-list { gap: 10px; }
+    .link-btn {
+      margin-top: 10px; padding: 7px 14px; background: none; border: 1px solid var(--border); border-radius: 999px;
+      color: var(--muted); font: inherit; font-size: .82rem; cursor: pointer;
+    }
+    .link-btn:hover { color: var(--accent); border-color: var(--accent); }
+    .signals-details { margin-top: 16px; }
+
+    /* ---- signály pro a proti ---- */
+    .sig-head { margin: 4px 0 14px; font-weight: 600; }
+    .sig-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; }
+    .sig-col h5 { margin: 0 0 8px; font-size: .85rem; }
+    .sig-col.pro h5 { color: var(--green); }
+    .sig-col.con h5 { color: var(--red); }
+    .sig-col.note h5 { color: var(--muted); }
+    .sig-list { margin: 0; padding-left: 18px; font-size: .85rem; line-height: 1.5; }
+    .sig-list li { margin-bottom: 8px; }
+    .sig-why { display: block; color: var(--muted); font-size: .78rem; }
+    .sig-empty { color: var(--muted); list-style: none; margin-left: -18px; }
+    .sig-foot { margin-top: 14px; color: var(--muted); font-size: .75rem; line-height: 1.5; }
+    .sig-col.note { margin-top: 14px; }
+    @media (max-width: 700px) { .sig-cols { grid-template-columns: 1fr; } }
+
+    /* ---- záložka Analýza ---- */
+    .how-details { margin: 14px 0; font-size: .85rem; }
+    .how-list { margin: 0 0 10px; padding-left: 20px; color: var(--muted); line-height: 1.6; }
+    .analysis-list { display: grid; gap: 10px; }
+    .an-card > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+    .an-name { font-weight: 600; }
+    .an-sym { color: var(--muted); font-family: var(--mono); font-size: .75rem; }
+    .an-chg { font-family: var(--mono); font-size: .8rem; font-weight: 600; }
+    .an-badges { margin-left: auto; font-family: var(--mono); font-size: .8rem; }
+    .an-label { flex-basis: 100%; color: var(--muted); font-size: .8rem; }
+    .an-label.pos { color: var(--green); }
+    .an-label.neg { color: var(--red); }
+    .an-body { padding: 4px 0 14px; }
+
+    /* hledání a filtry úplně nahoře patří jen k Akciím */
+    body[data-tab]:not([data-tab="stocksPanel"]) .controls { display: none; }
+    body[data-tab]:not([data-tab="stocksPanel"]) .tabs { margin-top: 26px; }
+
     .news-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 
     .news-item {
@@ -615,6 +687,7 @@
     <nav class="tabs">
       <button class="tab active" data-tab="stocksPanel">Akcie</button>
       <button class="tab" data-tab="newsPanel">Zprávy</button>
+      <button class="tab" data-tab="analysisPanel">Analýza</button>
       <button class="tab" data-tab="rankPanel">Přehled</button>
       <button class="tab" data-tab="trainPanel">Trenažér investic</button>
     </nav>
@@ -640,6 +713,13 @@
         Odhad dopadu je automatický a vychází jen z klíčových slov v titulku zprávy.
         Skutečná reakce akcie může být jiná. Nejde o investiční doporučení.
       </div>
+      <div class="news-top">
+        <div class="view-toggle">
+          <button class="seg active" data-newsview="time">Podle času</button>
+          <button class="seg" data-newsview="company">Podle firem</button>
+        </div>
+        <div id="newsChips" class="news-chips"></div>
+      </div>
       <div class="news-filters">
         <input id="newsSearch" type="search" placeholder="Hledat ve zprávách…" aria-label="Hledat ve zprávách">
         <select id="newsCompany" aria-label="Filtrovat podle firmy"><option value="">Všechny firmy</option></select>
@@ -656,6 +736,34 @@
       <ul id="news" class="news-list">
         <li class="empty">Načítám zprávy…</li>
       </ul>
+    </section>
+
+    <section id="analysisPanel" class="hidden">
+      <div class="note">
+        Analýza ukazuje, co mluví pro a proti dalšímu vzestupu každé akcie podle jednoduchých pravidel
+        (trend, momentum, RSI, zprávy). Popisuje minulost a aktuální zprávy a nepředpovídá budoucnost.
+        Nejde o investiční doporučení: nikdo neví, kdy je „správná chvíle“, a signály se často mýlí.
+      </div>
+      <details class="how-details">
+        <summary>Jak se signály počítají</summary>
+        <ul class="how-list">
+          <li><b>Trend:</b> cena nad nebo pod 50denním průměrem a 50denní průměr nad nebo pod 200denním.</li>
+          <li><b>Momentum:</b> změna ceny za 3 měsíce (hranice ±10 %) a za měsíc (±5 %).</li>
+          <li><b>RSI (14 dní):</b> nad 70 = „překoupeno“ (častější korekce), pod 30 = „přeprodáno“ (častější odraz).</li>
+          <li><b>Zprávy:</b> kolik zpráv za posledních 7 dní má možný růst a kolik pokles (podle klíčových slov v titulku).</li>
+          <li><b>Poznámky a rizika</b> se nepočítají do skóre: vzdálenost od ročního maxima, kolísavost, krátká historie.</li>
+        </ul>
+      </details>
+      <div class="news-filters">
+        <input id="anSearch" type="search" placeholder="Hledat akcii…" aria-label="Hledat akcii">
+        <select id="anSort" aria-label="Řazení analýzy">
+          <option value="up">Nejvíc signálů pro vzestup</option>
+          <option value="down">Nejvíc signálů pro pokles</option>
+          <option value="name">Název A–Z</option>
+        </select>
+        <select id="anMarket" aria-label="Filtrovat podle trhu"><option value="">Všechny trhy</option></select>
+      </div>
+      <div id="analysisList" class="analysis-list"></div>
     </section>
 
     <section id="rankPanel" class="hidden">
@@ -748,6 +856,7 @@
   <nav class="bottom-nav" aria-label="Hlavní navigace">
     <button class="bnav-btn active" data-tab="stocksPanel"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 8-9"/><path d="M15 5h5v5"/></svg><span>Akcie</span></button>
     <button class="bnav-btn" data-tab="newsPanel"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Zprávy</span></button>
+    <button class="bnav-btn" data-tab="analysisPanel"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Analýza</span></button>
     <button class="bnav-btn" data-tab="rankPanel"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Přehled</span></button>
     <button class="bnav-btn" data-tab="trainPanel"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 4v3M20 12h-3"/></svg><span>Trenažér</span></button>
   </nav>
@@ -784,6 +893,12 @@
         </div>
         <div id="tradeMsg" class="trade-msg"></div>
       </div>
+
+      <div id="chartNews" class="chart-news"></div>
+      <details id="chartSignals" class="signals-details">
+        <summary id="chartSignalsSummary">Signály pro a proti</summary>
+        <div id="chartSignalsBody"></div>
+      </details>
       </div>
     </div>
   </div>
@@ -974,70 +1089,6 @@
       }
     }
 
-    function renderNews(items) {
-      if (Array.isArray(items)) allNews = items;
-      fillNewsFilters();
-
-      const root = document.getElementById("news");
-      const count = document.getElementById("newsCount");
-      root.replaceChildren();
-
-      if (allNews.length === 0) {
-        count.textContent = "";
-        root.append(makeElement("li", "empty", "Momentálně nejsou dostupné žádné zprávy."));
-        return;
-      }
-
-      const shown = allNews.filter(newsMatches);
-      count.textContent = `Zobrazeno ${shown.length} z ${allNews.length} zpráv`;
-
-      if (shown.length === 0) {
-        root.append(makeElement("li", "empty", "Žádné zprávy neodpovídají zvolenému filtru."));
-        return;
-      }
-
-      for (const item of shown) {
-        const li = makeElement("li", "news-item");
-        const company = item.company || "Firemní zprávy";
-        const time = item.time || "Čas neuveden";
-        const title = item.title || "Zpráva bez titulku";
-
-        li.append(makeElement("div", "meta", `${company} · ${time}`));
-
-        const link = document.createElement("a");
-        link.textContent = title;
-
-        try {
-          const url = new URL(item.url);
-          if (url.protocol === "https:" || url.protocol === "http:") {
-            link.href = url.href;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-          }
-        } catch {
-          // Pokud odkaz není platná URL, zobrazíme titulek bez klikacího odkazu.
-        }
-
-        li.append(link);
-
-        const direction = ["up", "down", "mixed"].includes(item.direction) ? item.direction : "neutral";
-        const labels = {
-          up: "▲ Možný růst",
-          down: "▼ Možný pokles",
-          mixed: "◆ Nejasný dopad",
-          neutral: "● Bez jasného dopadu"
-        };
-
-        const impact = makeElement("div", `impact ${direction}`);
-        impact.append(makeElement("span", "impact-badge", labels[direction]));
-        if (item.impact) {
-          impact.append(makeElement("span", "impact-text", item.impact));
-        }
-        li.append(impact);
-
-        root.append(li);
-      }
-    }
 
     async function loadData() {
       const status = document.getElementById("updated");
@@ -1091,6 +1142,7 @@
         renderNews(data.news);
         renderRanking();
         renderCompare();
+        renderAnalysis();
         renderTrainer();
       } catch (error) {
         status.textContent = "Data se nepodařilo načíst";
@@ -2597,6 +2649,433 @@
       }
     }
 
+    // ---- Zprávy: čas, jedna položka, počty, uspořádání ----
+    let newsView = getPref("newsView", "time");   // "time" = podle času, "company" = podle firem
+    let newsSignature = "";
+    let newsRenderedAt = 0;
+
+    function timeAgo(ts) {
+      if (!Number.isFinite(ts) || ts <= 0) return "";
+      const minutes = Math.floor((Date.now() / 1000 - ts) / 60);
+      if (minutes < 1) return "právě teď";
+      if (minutes < 60) return `před ${minutes} min`;
+      const hours = Math.floor(minutes / 60);
+      if (hours < 24) return `před ${hours} h`;
+      const days = Math.floor(hours / 24);
+      return days === 1 ? "včera" : `před ${days} dny`;
+    }
+
+    function countDirections(items) {
+      const counts = { up: 0, down: 0, mixed: 0, neutral: 0 };
+      for (const item of items) counts[["up", "down", "mixed"].includes(item.direction) ? item.direction : "neutral"]++;
+      return counts;
+    }
+
+    function newsItemElement(item, options = {}) {
+      const li = makeElement("li", "news-item");
+      const company = item.company || "Firemní zprávy";
+      const ago = timeAgo(item.ts);
+      const when = `${item.time || "Čas neuveden"}${ago ? ` · ${ago}` : ""}`;
+      li.append(makeElement("div", "meta", options.compact ? when : `${company} · ${when}`));
+
+      const link = document.createElement("a");
+      link.textContent = item.title || "Zpráva bez titulku";
+      try {
+        const url = new URL(item.url);
+        if (url.protocol === "https:" || url.protocol === "http:") {
+          link.href = url.href;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+        }
+      } catch {
+        // Pokud odkaz není platná URL, zobrazíme titulek bez klikacího odkazu.
+      }
+      li.append(link);
+
+      const direction = ["up", "down", "mixed"].includes(item.direction) ? item.direction : "neutral";
+      const labels = { up: "▲ Možný růst", down: "▼ Možný pokles", mixed: "◆ Nejasný dopad", neutral: "● Bez jasného dopadu" };
+      const impact = makeElement("div", `impact ${direction}`);
+      impact.append(makeElement("span", "impact-badge", labels[direction]));
+      if (item.impact) impact.append(makeElement("span", "impact-text", item.impact));
+      li.append(impact);
+      return li;
+    }
+
+    const NEWS_CHIPS = [["up", "▲", "Možný růst"], ["down", "▼", "Možný pokles"], ["mixed", "◆", "Nejasný dopad"], ["neutral", "●", "Bez jasného dopadu"]];
+
+    function renderNewsChips() {
+      const box = document.getElementById("newsChips");
+      box.replaceChildren();
+
+      const counts = countDirections(allNews.filter(item => newsMatches(item, true)));
+      const active = document.getElementById("newsImpact").value;
+      for (const [key, symbol, title] of NEWS_CHIPS) {
+        const chip = makeElement("button", `news-chip ${key}${active === key ? " active" : ""}`, `${symbol} ${counts[key]}`);
+        chip.title = `${title}: klepnutím vyfiltruješ`;
+        chip.addEventListener("click", () => {
+          const select = document.getElementById("newsImpact");
+          select.value = select.value === key ? "" : key;
+          renderNews();
+        });
+        box.append(chip);
+      }
+    }
+
+    function renderNewsGroups(root, items) {
+      const groups = new Map();
+      for (const item of items) {
+        const key = item.company || "Ostatní";
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(item);
+      }
+
+      const ordered = [...groups.entries()]
+        .sort((a, b) => ((b[1][0].ts || 0) - (a[1][0].ts || 0)) || (b[1].length - a[1].length));
+
+      ordered.forEach(([company, list], index) => {
+        const counts = countDirections(list);
+        const details = document.createElement("details");
+        details.className = "news-group";
+        details.open = index < 3;
+
+        const summary = document.createElement("summary");
+        summary.append(
+          makeElement("span", "ng-name", company),
+          makeElement("span", "ng-counts", `▲ ${counts.up} · ▼ ${counts.down} · ◆ ${counts.mixed}`),
+          makeElement("span", "ng-time", timeAgo(list[0].ts))
+        );
+
+        const inner = makeElement("ul", "news-list");
+        list.forEach(item => inner.append(newsItemElement(item, { compact: true })));
+        details.append(summary, inner);
+
+        const li = makeElement("li", "news-group-li");
+        li.append(details);
+        root.append(li);
+      });
+    }
+
+    function renderNews(items) {
+      if (Array.isArray(items)) {
+        const signature = items.map(item => item.url).join("|");
+        // stejné zprávy a nedávné vykreslení: nepřekreslovat (zůstanou otevřené skupiny)
+        if (allNews.length > 0 && signature === newsSignature && Date.now() - newsRenderedAt < 10 * 60 * 1000) return;
+        newsSignature = signature;
+        allNews = items;
+      }
+      fillNewsFilters();
+
+      const root = document.getElementById("news");
+      const count = document.getElementById("newsCount");
+      root.replaceChildren();
+      renderNewsChips();
+      newsRenderedAt = Date.now();
+
+      if (allNews.length === 0) {
+        count.textContent = "";
+        root.append(makeElement("li", "empty", "Momentálně nejsou dostupné žádné zprávy."));
+        renderChartNews();
+        return;
+      }
+
+      const shown = allNews.filter(item => newsMatches(item));
+      count.textContent = `Zobrazeno ${shown.length} z ${allNews.length} zpráv`;
+
+      if (shown.length === 0) {
+        root.append(makeElement("li", "empty", "Žádné zprávy neodpovídají zvolenému filtru."));
+      } else if (newsView === "company") {
+        renderNewsGroups(root, shown);
+      } else {
+        for (const item of shown) root.append(newsItemElement(item));
+      }
+      renderChartNews();
+    }
+
+    function syncNewsViewButtons() {
+      document.querySelectorAll(".seg[data-newsview]").forEach(button => {
+        button.classList.toggle("active", button.dataset.newsview === newsView);
+      });
+    }
+    document.querySelectorAll(".seg[data-newsview]").forEach(button => {
+      button.addEventListener("click", () => {
+        newsView = button.dataset.newsview;
+        setPref("newsView", newsView);
+        syncNewsViewButtons();
+        renderNews();
+      });
+    });
+    syncNewsViewButtons();
+
+    // ---- Signály pro a proti (jednoduchá pravidla z cen a zpráv; popis, ne předpověď) ----
+    const fmtP = value => `${value.toFixed(1).replace(".", ",")} %`;
+    const signedP = value => `${value > 0 ? "+" : ""}${fmtP(value)}`;
+    const closesOf = stock => (Array.isArray(stock.history) ? stock.history : [])
+      .map(entry => Number(entry[1]))
+      .filter(value => Number.isFinite(value) && value > 0);
+
+    function sma(values, n) {
+      return values.length < n ? null : values.slice(-n).reduce((a, b) => a + b, 0) / n;
+    }
+
+    function rsi14(values) {
+      const n = 14;
+      if (values.length < n + 1) return null;
+      let gains = 0;
+      let losses = 0;
+      for (let i = values.length - n; i < values.length; i++) {
+        const change = values[i] - values[i - 1];
+        if (change >= 0) gains += change;
+        else losses -= change;
+      }
+      if (gains + losses === 0) return 50;
+      if (losses === 0) return 100;
+      return 100 - 100 / (1 + gains / losses);
+    }
+
+    function returnOverDays(closes, price, days) {
+      return closes.length > days ? (price / closes[closes.length - 1 - days] - 1) * 100 : null;
+    }
+
+    function volatility60(closes) {
+      if (closes.length < 30) return null;
+      const slice = closes.slice(-61);
+      const returns = [];
+      for (let i = 1; i < slice.length; i++) returns.push(slice[i] / slice[i - 1] - 1);
+      const mean = returns.reduce((a, b) => a + b, 0) / returns.length;
+      const variance = returns.reduce((sum, r) => sum + (r - mean) ** 2, 0) / (returns.length - 1);
+      return Math.sqrt(variance) * Math.sqrt(252) * 100;
+    }
+
+    function recentNewsFor(stock) {
+      const cutoff = Date.now() / 1000 - 7 * 86400;
+      return allNews.filter(item => item.company === stock.name && (!item.ts || item.ts >= cutoff));
+    }
+
+    function newsReason(item) {
+      const reason = String(item.impact || "").split(": ").slice(1).join(": ").replace(/\.$/, "");
+      return reason || item.title || "";
+    }
+
+    function computeSignals(stock) {
+      const closes = closesOf(stock);
+      const price = Number.isFinite(stock.price) && stock.price > 0 ? stock.price : closes[closes.length - 1];
+      const pro = [];
+      const con = [];
+      const notes = [];
+      const add = (list, text, why) => list.push({ text, why });
+
+      if (!Number.isFinite(price)) {
+        return { pro, con, notes: [{ text: "Chybí cena", why: "bez ní nejde signály spočítat" }], balance: 0, label: "signály nejsou k dispozici" };
+      }
+
+      const ma50 = sma(closes, 50);
+      const ma200 = sma(closes, 200);
+      if (ma50 !== null) {
+        const gap = (price / ma50 - 1) * 100;
+        if (price > ma50) add(pro, `Cena je ${fmtP(gap)} nad 50denním průměrem`, "krátkodobý trend míří vzhůru");
+        else add(con, `Cena je ${fmtP(Math.abs(gap))} pod 50denním průměrem`, "krátkodobý trend míří dolů");
+      }
+      if (ma50 !== null && ma200 !== null) {
+        if (ma50 > ma200) add(pro, "50denní průměr je nad 200denním", "dlouhodobý trend je rostoucí");
+        else add(con, "50denní průměr je pod 200denním", "dlouhodobý trend je klesající");
+      }
+
+      const r3m = returnOverDays(closes, price, 63);
+      if (r3m !== null && r3m >= 10) add(pro, `Za 3 měsíce ${signedP(r3m)}`, "silný růstový trend, kupující převažují");
+      if (r3m !== null && r3m <= -10) add(con, `Za 3 měsíce ${signedP(r3m)}`, "silný klesající trend, prodávající převažují");
+
+      const r1m = returnOverDays(closes, price, 21);
+      if (r1m !== null && r1m >= 5) add(pro, `Za měsíc ${signedP(r1m)}`, "cena v poslední době roste");
+      if (r1m !== null && r1m <= -5) add(con, `Za měsíc ${signedP(r1m)}`, "cena v poslední době klesá");
+
+      const rsi = rsi14(closes);
+      if (rsi !== null && rsi >= 70) add(con, `RSI je ${Math.round(rsi)} (překoupeno)`, "po rychlém růstu bývá častější krátkodobá korekce");
+      if (rsi !== null && rsi <= 30) add(pro, `RSI je ${Math.round(rsi)} (přeprodáno)`, "po prudkém poklesu se často objeví odraz");
+
+      const news = recentNewsFor(stock);
+      const counts = countDirections(news);
+      if (news.length === 0) {
+        add(notes, "Žádné nové zprávy s investičním významem", "signály ze zpráv zatím chybí");
+      } else if (counts.up > counts.down) {
+        const top = news.find(item => item.direction === "up");
+        add(pro, `Zprávy: ${counts.up} z ${news.length} s možným růstem`, `např. ${newsReason(top)}`);
+      } else if (counts.down > counts.up) {
+        const top = news.find(item => item.direction === "down");
+        add(con, `Zprávy: ${counts.down} z ${news.length} s možným poklesem`, `např. ${newsReason(top)}`);
+      } else if (counts.up > 0) {
+        add(notes, `Zprávy jsou vyrovnané (▲ ${counts.up}, ▼ ${counts.down})`, "kladné i záporné zprávy se vyrovnávají");
+      }
+
+      if (closes.length < 50) {
+        add(notes, `Málo historie (${closes.length} dní)`, "trendové signály nejsou k dispozici");
+      }
+      if (closes.length >= 20) {
+        const high = Math.max(...closes, price);
+        const fromHigh = (price / high - 1) * 100;
+        if (fromHigh >= -3) add(notes, "Cena je těsně pod ročním maximem", "silný trend, ale po růstu bývá i stahování zisků");
+        if (fromHigh <= -30) add(notes, `Cena je ${fmtP(Math.abs(fromHigh))} pod ročním maximem`, "může jít o slabost firmy, nebo o příležitost; je potřeba zjistit důvod");
+      }
+      const vol = volatility60(closes);
+      if (vol !== null && vol >= 50) add(notes, `Vysoká kolísavost (${fmtP(vol)} ročně)`, "cena může rychle růst i klesat");
+      if (vol !== null && vol <= 20) add(notes, `Nízká kolísavost (${fmtP(vol)} ročně)`, "cena se obvykle hýbe pomalu");
+
+      const balance = pro.length - con.length;
+      const label = balance >= 2 ? "převažují signály pro vzestup" : (balance <= -2 ? "převažují signály pro pokles" : "signály jsou smíšené");
+      return { pro, con, notes, balance, label };
+    }
+
+    function signalList(title, cls, items) {
+      const box = makeElement("div", `sig-col ${cls}`);
+      box.append(makeElement("h5", "", title));
+      const list = makeElement("ul", "sig-list");
+      if (items.length === 0) list.append(makeElement("li", "sig-empty", "Žádný signál"));
+      for (const item of items) {
+        const li = document.createElement("li");
+        li.append(makeElement("strong", "", item.text), makeElement("span", "sig-why", item.why));
+        list.append(li);
+      }
+      box.append(list);
+      return box;
+    }
+
+    function renderSignalsInto(container, stock, sig = computeSignals(stock)) {
+      container.replaceChildren();
+      container.append(makeElement("div", "sig-head", `▲ ${sig.pro.length} pro vzestup · ▼ ${sig.con.length} pro pokles: ${sig.label}`));
+
+      const columns = makeElement("div", "sig-cols");
+      columns.append(signalList("Co mluví pro vzestup", "pro", sig.pro), signalList("Co mluví pro pokles", "con", sig.con));
+      container.append(columns);
+      if (sig.notes.length > 0) container.append(signalList("Další poznámky a rizika", "note", sig.notes));
+      container.append(makeElement("div", "sig-foot",
+        "Jednoduchá pravidla z cen a zpráv. Popisují, co se dělo, ne co se stane: nejde o předpověď ani investiční doporučení."));
+    }
+
+    // ---- Zprávy a signály přímo v okně akcie ----
+    function goToCompanyNews(name) {
+      document.getElementById("newsSearch").value = "";
+      document.getElementById("newsImpact").value = "";
+      document.getElementById("newsMarket").value = "";
+      fillNewsFilters();
+      document.getElementById("newsCompany").value = name;
+      closeChart();
+      showTab("newsPanel");
+      renderNews();
+    }
+
+    function renderChartNews() {
+      const box = document.getElementById("chartNews");
+      const body = document.getElementById("chartSignalsBody");
+      const summary = document.getElementById("chartSignalsSummary");
+      box.replaceChildren();
+      if (!chartStock) return;
+
+      const items = allNews.filter(item => item.company === chartStock.name);
+      const counts = countDirections(items);
+
+      const head = makeElement("div", "chart-news-head");
+      head.append(
+        makeElement("h4", "", `Zprávy o ${chartStock.name}`),
+        makeElement("span", "chart-news-sum", items.length ? `▲ ${counts.up} · ▼ ${counts.down} · ◆ ${counts.mixed} · ● ${counts.neutral}` : "")
+      );
+      box.append(head);
+
+      if (items.length === 0) {
+        box.append(makeElement("div", "empty", "K této firmě zatím nejsou žádné nové zprávy s investičním významem."));
+      } else {
+        const list = makeElement("ul", "news-list");
+        items.slice(0, 5).forEach(item => list.append(newsItemElement(item, { compact: true })));
+        box.append(list);
+
+        if (items.length > 5) {
+          const button = makeElement("button", "link-btn", `Zobrazit všech ${items.length} zpráv`);
+          const name = chartStock.name;
+          button.addEventListener("click", () => goToCompanyNews(name));
+          box.append(button);
+        }
+      }
+
+      const sig = computeSignals(chartStock);
+      summary.textContent = `Signály pro a proti · ▲ ${sig.pro.length} · ▼ ${sig.con.length} · ${sig.label}`;
+      renderSignalsInto(body, chartStock, sig);
+    }
+
+    // ---- Záložka Analýza ----
+    const analysisOpen = new Set();
+
+    function analysisCard(stock, sig) {
+      const card = document.createElement("details");
+      card.className = "an-card";
+
+      const known = hasChange(stock);
+      const summary = document.createElement("summary");
+      summary.append(
+        makeElement("span", "an-name", stock.name),
+        makeElement("span", "an-sym", stock.symbol),
+        makeElement("span", `an-chg ${known ? tone(Number(stock.change)) : ""}`.trim(), known ? signedPct(Number(stock.change)) : ""),
+        makeElement("span", "an-badges", `▲ ${sig.pro.length} · ▼ ${sig.con.length}`),
+        makeElement("span", `an-label ${sig.balance >= 2 ? "pos" : (sig.balance <= -2 ? "neg" : "")}`.trim(), sig.label)
+      );
+      card.append(summary);
+
+      // podrobnosti se sestaví až při rozbalení (karet je hodně)
+      card.fill = () => {
+        if (card.dataset.ready) return;
+        card.dataset.ready = "1";
+        const body = makeElement("div", "an-body");
+        renderSignalsInto(body, stock, sig);
+        card.append(body);
+      };
+      card.addEventListener("toggle", () => {
+        if (card.open) { analysisOpen.add(stock.symbol); card.fill(); }
+        else analysisOpen.delete(stock.symbol);
+      });
+
+      if (analysisOpen.has(stock.symbol)) {
+        card.open = true;
+        card.fill();
+      }
+      return card;
+    }
+
+    function renderAnalysis(force = false) {
+      if (!force && document.getElementById("analysisPanel").classList.contains("hidden")) return;
+
+      const marketSelect = document.getElementById("anMarket");
+      const markets = [...new Set(allStocks.map(stock => stock.market).filter(Boolean))].sort((a, b) => a.localeCompare(b, "cs"));
+      if (marketSelect.dataset.signature !== markets.join("|")) {
+        const keep = marketSelect.value;
+        marketSelect.replaceChildren(new Option("Všechny trhy", ""));
+        for (const market of markets) marketSelect.add(new Option(market, market));
+        if (markets.includes(keep)) marketSelect.value = keep;
+        marketSelect.dataset.signature = markets.join("|");
+      }
+
+      const query = document.getElementById("anSearch").value.trim().toLowerCase();
+      const market = marketSelect.value;
+      const sort = document.getElementById("anSort").value || "up";
+
+      const rows = allStocks
+        .filter(stock => `${stock.name} ${stock.symbol}`.toLowerCase().includes(query) && (!market || stock.market === market))
+        .map(stock => ({ stock, sig: computeSignals(stock) }));
+
+      const byName = (a, b) => String(a.stock.name).localeCompare(String(b.stock.name), "cs");
+      if (sort === "name") rows.sort(byName);
+      else if (sort === "down") rows.sort((a, b) => (a.sig.balance - b.sig.balance) || byName(a, b));
+      else rows.sort((a, b) => (b.sig.balance - a.sig.balance) || byName(a, b));
+
+      const list = document.getElementById("analysisList");
+      list.replaceChildren();
+      if (rows.length === 0) {
+        list.append(makeElement("div", "empty", "Žádná akcie neodpovídá filtru."));
+        return;
+      }
+      for (const { stock, sig } of rows) list.append(analysisCard(stock, sig));
+    }
+
+    document.getElementById("anSearch").addEventListener("input", () => renderAnalysis(true));
+    document.getElementById("anSort").addEventListener("change", () => renderAnalysis(true));
+    document.getElementById("anMarket").addEventListener("change", () => renderAnalysis(true));
+
     // ---- Graf akcie (kliknutí na kartu) ----
 
     const RANGE_DAYS = { "1M": 30, "3M": 91, "6M": 182, "1R": 366 };
@@ -2621,6 +3100,7 @@
       setTradeMsg("");
       drawChart();
       refreshLiveChart();
+      renderChartNews();
     }
 
     function openChart(stock) {
@@ -3101,14 +3581,14 @@
       fill(document.getElementById("newsMarket"), "Všechny trhy", markets);
     }
 
-    function newsMatches(item) {
+    function newsMatches(item, ignoreImpact = false) {
       const query = document.getElementById("newsSearch").value.trim().toLowerCase();
       const company = document.getElementById("newsCompany").value;
       const impact = document.getElementById("newsImpact").value;
       const market = document.getElementById("newsMarket").value;
 
       if (company && item.company !== company) return false;
-      if (impact && (item.direction || "neutral") !== impact) return false;
+      if (impact && !ignoreImpact && (item.direction || "neutral") !== impact) return false;
       if (market) {
         const stock = allStocks.find(entry => entry.name === item.company);
         if (!stock || stock.market !== market) return false;
@@ -3241,10 +3721,12 @@
       document.querySelectorAll(".tab, .bnav-btn").forEach(button => {
         button.classList.toggle("active", button.dataset.tab === name);
       });
-      for (const id of ["stocksPanel", "newsPanel", "rankPanel", "trainPanel"]) {
+      for (const id of ["stocksPanel", "newsPanel", "analysisPanel", "rankPanel", "trainPanel"]) {
         document.getElementById(id).classList.toggle("hidden", id !== name);
       }
+      document.body.dataset.tab = name;
       if (name === "trainPanel") enterTrainer();
+      if (name === "analysisPanel") renderAnalysis(true);
       if (typeof window !== "undefined" && typeof window.scrollTo === "function") window.scrollTo(0, 0);
     }
     document.querySelectorAll(".tab, .bnav-btn").forEach(button => {
