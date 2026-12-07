@@ -22,8 +22,8 @@ except Exception:
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "market.json"
 
-MAX_PER_COMPANY = 3    # kolik zpráv na firmu (nejlepší z obou zdrojů)
-MAX_TOTAL = 24         # kolik zpráv se uloží celkem
+MAX_PER_COMPANY = 4    # kolik zpráv na firmu (nejlepší z obou zdrojů)
+MAX_TOTAL = 64         # kolik zpráv se uloží celkem (aby se dalo zobrazit i víc zpráv u každé akcie)
 MAX_AGE_DAYS = 7       # starší zprávy se zahodí
 
 # ---- Oznámení do telefonu (ntfy) ----
@@ -157,6 +157,10 @@ IMPACT_RULES = [
     ("mixed", ("acquires", "to acquire", "acquisition", "merger", "takeover bid"),
      "akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko"),
 ]
+
+
+# všechna slova, kterými umíme rozpoznat dopad zprávy; zpráva s nimi je vždy investiční
+IMPACT_WORDS = tuple(word for _, words, _ in IMPACT_RULES for word in words)
 
 
 def analyze_impact(title, company):
@@ -514,7 +518,7 @@ def is_investing_news(title):
     text = (title or "").casefold()
     if any(word in text for word in NOISE_WORDS):
         return False
-    return any(word in text for word in INVEST_WORDS)
+    return any(word in text for word in INVEST_WORDS) or any(word in text for word in IMPACT_WORDS)
 
 
 def collect_candidates(company):
@@ -545,6 +549,7 @@ def load_news():
                 continue
             seen.add(title_key)
             seen.add(item["url"])
+            item["_rank"] = taken   # pořadí uvnitř firmy (0 = nejlepší zpráva)
             news.append(item)
             taken += 1
             if taken >= MAX_PER_COMPANY:
@@ -552,11 +557,13 @@ def load_news():
         time.sleep(0.4)
 
     # do výběru jdou nejdřív zprávy s jasným dopadem, pak nejnovější; zobrazí se od nejnovější
-    news.sort(key=lambda item: (item["direction"] != "neutral", item["_ts"]), reverse=True)
+    # každá firma má přednost u svých dvou nejlepších zpráv, zbytek se doplní podle dopadu a aktuálnosti
+    news.sort(key=lambda item: (item["_rank"] >= 2, item["direction"] == "neutral", -item["_ts"]))
     news = sorted(news[:MAX_TOTAL], key=lambda item: item["_ts"], reverse=True)
 
     for item in news:
-        item.pop("_ts", None)
+        item.pop("_rank", None)
+        item["ts"] = int(item.pop("_ts", 0))   # čas vydání (sekundy od roku 1970) pro řazení a „před 5 min“
 
     if not news:
         print("VAROVÁNÍ: žádný zdroj nevrátil použitelné zprávy.")
