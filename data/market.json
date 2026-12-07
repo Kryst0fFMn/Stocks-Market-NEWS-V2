@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:19:00.202344+00:00",
+  "updated_at": "2026-12-07T05:45:20.155757+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -7148,8 +7148,8 @@
       "market": "Tchaj-wan",
       "currency": "TWD",
       "query": "(TSMC OR \"Taiwan Semiconductor\")",
-      "price": 2180.0,
-      "change": -3.54,
+      "price": 2160.0,
+      "change": -4.42,
       "history": [
         ["2025-12-08", 1495.0],
         ["2025-12-09", 1480.0],
@@ -7392,7 +7392,7 @@
         ["2026-12-02", 2310.0],
         ["2026-12-03", 2315.0],
         ["2026-12-04", 2260.0],
-        ["2026-12-07", 2180.0]
+        ["2026-12-07", 2160.0]
       ],
       "intraday": [
         ["2026-12-01T01:00Z", 2280.0],
@@ -7478,7 +7478,13 @@
         ["2026-12-07T03:00Z", 2180.0],
         ["2026-12-07T03:15Z", 2180.0],
         ["2026-12-07T03:30Z", 2185.0],
-        ["2026-12-07T03:45Z", 2180.0]
+        ["2026-12-07T03:45Z", 2185.0],
+        ["2026-12-07T04:00Z", 2165.0],
+        ["2026-12-07T04:15Z", 2155.0],
+        ["2026-12-07T04:30Z", 2155.0],
+        ["2026-12-07T04:45Z", 2165.0],
+        ["2026-12-07T05:00Z", 2155.0],
+        ["2026-12-07T05:15Z", 2155.0]
       ]
     },
     {
@@ -9239,8 +9245,8 @@
       "symbol": "7203.T",
       "market": "Japonsko",
       "currency": "JPY",
-      "price": 3507.0,
-      "change": 0.95,
+      "price": 3503.0,
+      "change": 0.83,
       "history": [
         ["2025-12-08", 3060.0],
         ["2025-12-09", 3066.0],
@@ -9483,7 +9489,7 @@
         ["2026-12-02", 3409.0],
         ["2026-12-03", 3447.0],
         ["2026-12-04", 3474.0],
-        ["2026-12-07", 3507.0]
+        ["2026-12-07", 3503.0]
       ],
       "intraday": [
         ["2026-12-01T00:00Z", 3388.0],
@@ -9591,7 +9597,12 @@
         ["2026-12-07T02:30Z", 3501.0],
         ["2026-12-07T03:30Z", 3510.0],
         ["2026-12-07T03:45Z", 3510.0],
-        ["2026-12-07T04:00Z", 3507.0]
+        ["2026-12-07T04:00Z", 3508.0],
+        ["2026-12-07T04:15Z", 3503.0],
+        ["2026-12-07T04:30Z", 3507.0],
+        ["2026-12-07T04:45Z", 3507.0],
+        ["2026-12-07T05:00Z", 3507.0],
+        ["2026-12-07T05:15Z", 3504.0]
       ]
     },
     {
@@ -9599,8 +9610,8 @@
       "symbol": "0700.HK",
       "market": "Hongkong",
       "currency": "HKD",
-      "price": 339.4,
-      "change": 1.5,
+      "price": 340.0,
+      "change": 1.67,
       "history": [
         ["2025-12-08", 605.0],
         ["2025-12-09", 602.5],
@@ -9847,7 +9858,7 @@
         ["2026-12-02", 345.0],
         ["2026-12-03", 341.8],
         ["2026-12-04", 334.4],
-        ["2026-12-07", 339.4]
+        ["2026-12-07", 340.0]
       ],
       "intraday": [
         ["2026-12-01T01:30Z", 352.2],
@@ -9951,7 +9962,9 @@
         ["2026-12-07T03:00Z", 340.2],
         ["2026-12-07T03:15Z", 339.4],
         ["2026-12-07T03:30Z", 339.6],
-        ["2026-12-07T03:45Z", 339.4]
+        ["2026-12-07T03:45Z", 339.4],
+        ["2026-12-07T05:00Z", 338.8],
+        ["2026-12-07T05:15Z", 339.8]
       ]
     },
     {
@@ -15954,6 +15967,24 @@
   ],
   "news": [
     {
+      "company": "Microsoft",
+      "title": "Microsoft Outage Reveals Hidden Risks in Crisis Response",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmxFUm45cXkyNG95X1lyUW5tRXpRbUdudlhoQzJ5NmZ2S2lYazM1WDNyaUtCb1J0bEVCVy1XNjlLQTZSTklET0FHSDVoRU1maXRYcTZpYlVWUER0SmRGTExIVDM0cHVNSlJvZ25YQ0hQSEhrWUtUbXZEVXJNamNpMmk4enNHNTVCQVhSNHJ2aVY3ZUpDcTRlTkFranNWQQ?oc=5",
+      "time": "07.12.2026 06:30",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "BankInfoSecurity"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "FBI Launches Foreign Agent Probe Into Alice Huang After Nvidia CEO Jensen Huang Acknowledged Affair In Co",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcElyQzl6QkY5azVseXNPaHdLRDJQYzRjUjM0U1BJYUp3TDBIb3BjTFVxMllCUUdqa3JFLUdYOFMtQWVNbjRzdFFMNmdMcHN0aE9zY2ZEci16S0FRWGxxSkIwck9LNGNsT05LYzhPeFJlWFhzWnNNN2lqNHFmM1BGS2dnTmo4UXJxVDhKRGtUTnVteE9wd3BwcTRoOHBsUWJfNGVuNWp1N3NIdlctZUJ6dC1CdzhHWEZTSUdsSDFnWkZvTlluczk1dVRZdWE0b3h3N18tWmJuUllDLWxkcmFMdFM3MEFxRU05RG05aC04UnNtd2JjOFFITEdxWW9DdTFuU3BoVU45N2JkcnNGMEJV?oc=5",
+      "time": "07.12.2026 06:17",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Benzinga"
+    },
+    {
       "company": "NVIDIA",
       "title": "Nvidia CEO Repeatedly Says \"I Do Not Recall\" to Congress",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblNidElBN3I5WWh5Mjl5SmJ1N2k5a2FieWlJeGNJT01lQUdrOG84ZDdEZ19QV2dOZFQ1bVBLZmE1cE81LURXc1JvZk1GTk5sNHJXSVMydUdMMGwzaXJVWjgwVmxfUjlPbEgtbjQwXzZvYVFRbEpaV1FzM3JjdTF4RENQYUtNcHlzcThWZDY3TDZLdw?oc=5",
@@ -15961,6 +15992,15 @@
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
       "source": "Briefs Finance"
+    },
+    {
+      "company": "SpaceX",
+      "title": "SpaceX Releases 797.6 Million Shares as Lockup Expires",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JNGRKRVFQSGE3TWpBd2VYMVpuQ3Rxb1dDNm5zalpuYlM1Nkp5VjZNV09fVlRUTGI4TlR2WnNDU202a2R1UWZYS1llWTVMMkxCZU9sY3kzRE1kcWVUOUZ4Q05UOTlnTEMw?oc=5",
+      "time": "07.12.2026 04:32",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie SpaceX: prodej akcií nebo konec lock-upu zvyšuje nabídku akcií na trhu.",
+      "source": "Limapagi"
     },
     {
       "company": "SpaceX",
@@ -15999,15 +16039,6 @@
       "source": "Briefs Finance"
     },
     {
-      "company": "SpaceX",
-      "title": "CleanTechnica Argues Tesla–SpaceX Merger Looks Inevitable as Kimbal Musk Backs It",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanlBalNDLXkyQVFHdG1xa2FZSTBNbE8telpYN1hHcnhhVmk4cjZxRkYtbXVpNjRkVjkzSFExZ0hrTUpfcE1LQldjQWdJN29iOWpZNlIyRGpYekpqcEFCRG9zM09fbU1uaXRUMDFZNlc0aTl3c2hLbUlWLTBxWldqeVdnRmpEOFF2ZTZ4UjFzWS14bjhFTzhkWnZPMC1DamJhY3JLc3MtYTdSZFk?oc=5",
-      "time": "07.12.2026 00:02",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "PrimeXBT"
-    },
-    {
       "company": "Micron Technology",
       "title": "Micron (NASDAQ:MU) Stock in Focus as $35 Billion Buyback Window Opens After AI Sell-Off",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JSU5TcEVSbzk3RUFKNXd1VE1BWklacVpScGw1RzAxektWdk9sTkFuN0RLc1hwS3JNeEMxdEM1MzBLc1g3MjFnNjBZa2gxTzFxdDZFWFdvdmxpdHpXcGNNNHRxNmtIV0hlUWlTZFRWcFhGZ0FVb1pjMw?oc=5",
@@ -16044,15 +16075,6 @@
       "source": "Law Commentary"
     },
     {
-      "company": "Eli Lilly",
-      "title": "Eli Lilly Steps Up Retatrutide Crackdown With Six New Lawsuits – CMO Hyman Says Drug Sold In Black Market Is ‘Not A Medicine’",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUE9yTUdtNFh1MTB5WXgwT1FneXJpY09WdXFHSWRJSkxiNmxMdXptTnBMNHFJcGJkNWJsQ283dkNJWDZHVEV2eS1wUm52RjEyNXEwdmFWQ0M5bkxsdVFrcGtneW4waVByS0dJb0NGNkt4MXl2WXE5QlY3MVZFcmhCbmpsUDdhb1FzRUozNlNLWTdDaTZ1VEVES2Q4dW5uUlp4ZzFydjVOVnB6Ylhid2ZHMmFkU2hWeUxNWVd6TFJ0RUdZdlF1bVA1dm9uT09KRWI0SUowQjZhY04wQTJkSTJQSUs3SDVPcUZhZ3V2U1dZTkgwZlZoVWIxQzlRZzNRZ2ZnMlhCNDBJUUFVUjlrcEdBM3lCQQ?oc=5",
-      "time": "06.12.2026 17:27",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Eli Lilly: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Stocktwits"
-    },
-    {
       "company": "Intel",
       "title": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
@@ -16069,15 +16091,6 @@
       "direction": "mixed",
       "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "The Times of India"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0t6MGZyTzNVUUlabTNEc0Q4NWxTd0ljaHQ3amxqd3ZPVjd3b1pDMmhwYnNDS3QzdTZfOEJXZWFZYTdnek5TNFo0dnJVN0RfbklmX29oMVRIY2FMSXJmelBDUFV1TVpqXzFlLU12dzdFcFpSYjQyNkRoQWxkRW9YZ21KMTg4Mkhha1hEbTVXdWxGRzJBZkN3NlMxbkJtNVdFRDRGZQ?oc=5",
-      "time": "06.12.2026 16:51",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie NVIDIA: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
-      "source": "Yahoo Finance"
     },
     {
       "company": "Toyota",
@@ -16152,15 +16165,6 @@
       "source": "The Times of India"
     },
     {
-      "company": "TSMC",
-      "title": "Trump Says TSMC Will Likely Build Texas Plant, Revives 300% Tariff Threat",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVQ3Ui1fTTJmT2trTnVYaWFyMGdzUlM1TWxraFphbDA4OGlWU2RUSW9KN1RmV0U3TUQzZDJMN293d2RrelptZWZsb2pVMWQ3c1lXQ0c5Z2F3NUxMMFF6OG1qa0lvYWhxVkRKRDAxZXNkaUswRHQ0MkFkWFdPLVNZLVBjRnNUQTZFZ3VrQ0lMT2FwQzRjNzY5WVBmU0pjUQ?oc=5",
-      "time": "06.12.2026 09:53",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Seoul Economic Daily"
-    },
-    {
       "company": "Broadcom",
       "title": "The Week Ahead: Fed Decision Followed by November CPI, Broadcom Earnings, Micron Buyback and SpaceX Lockup in Focus",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWVNLaTg3M1dleUprbDdNVU9QRDFHSW5MVnJnR2ZPYmF6cUFWMlBZcXlaOHZXdnZJMW5OX2k4ZFluTjNJME5zU2hzUHNRVElRR2VnZ2tpQXIxakFYMFUydVNUaWhzSzdTbm50ZmdxWk0zYVdOZFZCSUNiWFRSZUR2LUI5TkQ3cHF3NndmYWlxV2Jjd3JwSjhaWWN6YlllZ3FsaWJLMXhEajNwN0NUSmtyQUxnNkNiQzNjbmYydXJCekJGZGhUQkxINVhCdi1rMERkaEZNN1B4V0FsNGRWMy1Ld1BOUmtqLUk?oc=5",
@@ -16168,6 +16172,15 @@
       "direction": "mixed",
       "impact": "Zpráva obsahuje pozitivní i negativní signály, dopad na cenu akcie Broadcom je nejasný.",
       "source": "TradingKey"
+    },
+    {
+      "company": "TSMC",
+      "title": "Samsung, SK caught in US chip tariff crossfire",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtd9IBqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtdw?oc=5",
+      "time": "06.12.2026 06:59",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie TSMC: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "The Korea Times"
     }
   ],
   "indices": {
@@ -17445,7 +17458,7 @@
         ["2026-12-02", 60632.73],
         ["2026-12-03", 61609.9],
         ["2026-12-04", 59944.73],
-        ["2026-12-07", 59822.57]
+        ["2026-12-07", 59676.65]
       ]
     },
     "^HSI": {
@@ -17696,7 +17709,7 @@
         ["2026-12-02", 22663.35],
         ["2026-12-03", 22536.62],
         ["2026-12-04", 22272.52],
-        ["2026-12-07", 22266.78]
+        ["2026-12-07", 22273.49]
       ]
     }
   },
@@ -17960,7 +17973,7 @@
       ["2026-12-02", 22.3956],
       ["2026-12-03", 22.4235],
       ["2026-12-04", 22.49],
-      ["2026-12-07", 22.536]
+      ["2026-12-07", 22.538]
     ],
     "EUR": [
       ["2025-12-08", 24.1973],
@@ -18221,7 +18234,7 @@
       ["2026-12-02", 24.3192],
       ["2026-12-03", 24.3124],
       ["2026-12-04", 24.3176],
-      ["2026-12-07", 24.397]
+      ["2026-12-07", 24.3983]
     ],
     "GBP": [
       ["2025-12-08", 27.6822],
@@ -18482,7 +18495,7 @@
       ["2026-12-02", 29.1473],
       ["2026-12-03", 29.184],
       ["2026-12-04", 29.1579],
-      ["2026-12-07", 29.2633]
+      ["2026-12-07", 29.2637]
     ],
     "JPY": [
       ["2025-12-08", 0.13382],
@@ -18743,7 +18756,7 @@
       ["2026-12-02", 0.13936],
       ["2026-12-03", 0.13961],
       ["2026-12-04", 0.13974],
-      ["2026-12-07", 0.1399]
+      ["2026-12-07", 0.14]
     ]
   }
 }
