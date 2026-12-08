@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:06:35.319748+00:00",
+  "updated_at": "2026-12-08T07:26:59.231831+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -9236,8 +9236,8 @@
       "symbol": "7203.T",
       "market": "Japonsko",
       "currency": "JPY",
-      "price": 3422.0,
-      "change": -1.78,
+      "price": 3419.0,
+      "change": -1.87,
       "history": [
         ["2025-12-08", 3060.0],
         ["2025-12-09", 3066.0],
@@ -9481,7 +9481,7 @@
         ["2026-12-03", 3447.0],
         ["2026-12-04", 3474.0],
         ["2026-12-07", 3484.0],
-        ["2026-12-08", 3422.0]
+        ["2026-12-08", 3419.0]
       ],
       "intraday": [
         ["2026-12-02T00:00Z", 3393.0],
@@ -9596,7 +9596,10 @@
         ["2026-12-08T05:00Z", 3423.0],
         ["2026-12-08T05:15Z", 3420.0],
         ["2026-12-08T05:30Z", 3421.0],
-        ["2026-12-08T05:45Z", 3421.0]
+        ["2026-12-08T05:45Z", 3421.0],
+        ["2026-12-08T06:00Z", 3416.0],
+        ["2026-12-08T06:15Z", 3418.0],
+        ["2026-12-08T06:30Z", 3419.0]
       ]
     },
     {
@@ -9604,8 +9607,8 @@
       "symbol": "0700.HK",
       "market": "Hongkong",
       "currency": "HKD",
-      "price": 350.2,
-      "change": 3.24,
+      "price": 350.8,
+      "change": 3.42,
       "history": [
         ["2025-12-08", 605.0],
         ["2025-12-09", 602.5],
@@ -9853,7 +9856,7 @@
         ["2026-12-03", 341.8],
         ["2026-12-04", 334.4],
         ["2026-12-07", 339.2],
-        ["2026-12-08", 350.2]
+        ["2026-12-08", 350.8]
       ],
       "intraday": [
         ["2026-12-02T01:30Z", 348.6],
@@ -9961,8 +9964,12 @@
         ["2026-12-08T05:00Z", 350.4],
         ["2026-12-08T05:15Z", 349.6],
         ["2026-12-08T05:30Z", 350.0],
-        ["2026-12-08T05:45Z", 350.2],
-        ["2026-12-08T05:51Z", 350.2]
+        ["2026-12-08T05:45Z", 350.0],
+        ["2026-12-08T06:00Z", 350.2],
+        ["2026-12-08T06:15Z", 349.8],
+        ["2026-12-08T06:30Z", 350.0],
+        ["2026-12-08T06:45Z", 350.0],
+        ["2026-12-08T07:00Z", 350.8]
       ]
     },
     {
@@ -15973,6 +15980,56 @@
   ],
   "news": [
     {
+      "company": "ASML",
+      "title": "ASML Shrinks Dutch Layoffs to 441 as The Hague Lobbies Washington Over Chip Bill",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXJfbFRJREJNbGJLV2kydkdBWHBiR2FJLTFCOUtnRTF1bE1GWXlkcGIxUzRYSXQ3LXFJNEtPbTR4NmxqYnBFRGx2bTFEd0FYVTEzdTFub3dWZ0I5ckdsYkw2Yk42R2NLWmRiV29xOWh6bF9heEpEaGM4MlptaVNSVW1iWmR0cTE4Y2JLSVotNmdJRkdFZ0tQTVRvQURGZTUzUmJPdVJTNFlTZU5MeDhzZGcxcVhIVEtHZHBtLXJiRS1MZEZYTy1BQU5CdHRMM2pDQmVuMWM2Y2xEZmdIRUV0Nmh1bW01LW8?oc=5",
+      "time": "08.12.2026 07:52",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie ASML je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "ad-hoc-news.de",
+      "ts": 1796712777
+    },
+    {
+      "company": "Anthropic",
+      "title": "ANT: Anthropic Stock Slides 8% as CEO Calls for Global Pause in AI Development",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMkVGdWpSMXpoZ0dtc2dVM282NmRhLTQ4VmthZjZtN0hTaE1RUWZKbkFNa3ZlV1d5dzJOQzlFMGVPRWZXTEx3R1VpQ3l0T19jTnEyeFVpSTRPdVJ1RDdkT3FGUzhhNFQ2TVhFdlJwVW9nMkpLRDVRRkJKZ0VWV0pBVUwzMUVXTGlfcTUyM1hVNXo0OW51R1NHV1BQSENwbXVHSm5XOXQyeDNtU1EyaFdzTHZTRzIyb281QWFUMmlvUjRRWF9fQ0ZobVhnaWhwSjg0aXNSaw?oc=5",
+      "time": "08.12.2026 07:44",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Anthropic: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "TradingView",
+      "ts": 1796712240
+    },
+    {
+      "company": "Tesla",
+      "title": "TSLA: Tesla Stock Plunges 10% as Blockbuster $3.5 Trillion SpaceX Merger Talks Collapse",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHdoaGxfUm5Vcm5qR0h6RWpxMDB5YlNwUEZNTlEwdjFZSVRiU1FxREdURFgydVAtbXJhYW95NmRCNkd6R2pMUGN0NVhWUTFFMEpNWlVkR1Atdk1VWldZRnBqUXV5aUxBOWdYWUVWd1hKRmNLZ1lsa3RfTmxfOWd4bS02SThlOUdOXzhjZzVwdHRsWjhPUG9tdTVTX3g2MVZfZlY4UHp1ZTFqbC1XZncweGg0MmRQd1Nka1lXSWI4Tk5RUnlwYmxMVjY5YW13MGRRWkFzX1lkNXFlbnZSVEZ3?oc=5",
+      "time": "08.12.2026 07:35",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Tesla: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "TradingView",
+      "ts": 1796711748
+    },
+    {
+      "company": "Tesla",
+      "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLU0xDaGZYcXFXdFRwdVRRMVhUWkVaS3VUXy1yQ3c2YmlBZnUwNDI4blZxV2NXcVhDMU9YUUZ5WVFDNlEyZkw0dTFvVEZRdHlEbnhEeWF6RXFxUEx4eS1WT1pYbTU?oc=5",
+      "time": "08.12.2026 07:15",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "BeInCrypto",
+      "ts": 1796710557
+    },
+    {
+      "company": "Eli Lilly",
+      "title": "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LcXlKTjAzTzlaaFZ3bWNvcWVGeGRNbUVhWGNuVlhNUEZic1BfNHFzQk5UUkJDaHpHQmt4R2FsbzBCUnFNa3NkRVRqeW5PLThVT3B0XzJELUhrUV9oRjFhaVU2UXpQMGktU2c?oc=5",
+      "time": "08.12.2026 07:15",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Eli Lilly: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "BeInCrypto",
+      "ts": 1796710557
+    },
+    {
       "company": "Micron Technology",
       "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
       "url": "https://www.fool.com/investing/2026/12/08/is-sandisk-stock-a-buy-after-its-dec-7-plunge/",
@@ -15981,6 +16038,16 @@
       "impact": "Může vést k poklesu ceny akcie Micron Technology: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Motley Fool",
       "ts": 1796708582
+    },
+    {
+      "company": "Eli Lilly",
+      "title": "Eli Lilly Authorizes $30 Billion Buyback, Raises Quarterly Dividend 15%",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnZWR0N2M0ctdWljMENwcVZzZjJTN2lBbXRLMHNpaVozQ1NDQmQzUmVWRTR6VTZEaVhzWVMzUGxmM1QwVVVJZXppLUhLZ0dBcXRrRmt0c0wxTFR2cG5Yc3F3eDlLNG9DT0JxR0pQVDFhVTBVX0d0UUdxVzl5VG9aeEt2Mk5hTzhBS1VnbUswNHoyUExuM3VRdll0TTMyVWduSVRXNGthMFlqZlBfejdteTNCUUIxbXlZYmJrY2xnS2tnNnJYcU5GUEp2OVowMGZQOTRLM25IYUhWcWNwd3ZNaXBsT1otQWc?oc=5",
+      "time": "08.12.2026 06:37",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Eli Lilly: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "The Globe and Mail",
+      "ts": 1796708257
     },
     {
       "company": "Amazon",
@@ -15995,12 +16062,12 @@
     {
       "company": "NVIDIA",
       "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/cN50XwSR9uk",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlNYQnh4QmcyU1pwcldmMDdLQVB4Yk84VVZocnBGeUVPMGZkTGJZZnZyU0V3dGFZcndhek5NVmJhRlpYMDRMdFR3YklMY0ZjRVBOVG5TMHAyRXRzOGNQZkVBZks1U1JEYmY1NTlOWXdFVjdjMzlTNlk0Rk9PU2tOMEl5QUVyOTdPalBuTk54anU3dw?oc=5",
       "time": "08.12.2026 06:26",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Stocktwits",
-      "ts": 1796707563
+      "source": "Yahoo Finance",
+      "ts": 1796707560
     },
     {
       "company": "NVIDIA",
@@ -16013,12 +16080,12 @@
       "ts": 1796705469
     },
     {
-      "company": "Tesla",
+      "company": "SpaceX",
       "title": "TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdDdtRVh4aUMxUnU1b010ZnhqNWM4dmxxRkRjSjRrdnROTTlYbDFSV0M0TDVpU1Bid1BVNm10X3ZhQmNVcFFQX25mVXpnWlQ0SXdBQXJRNFVMOWxwTEJEZXR2bG81a1dzTFQwdVVncUNtd3JDaXJidlBNYXYtd3FOekZtaTBzN0NWNWxHSGJPanJqN3Z6LUZsTkh6aGRlQQ?oc=5",
       "time": "08.12.2026 05:36",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Yahoo Finance",
       "ts": 1796704560
     },
@@ -16041,26 +16108,6 @@
       "impact": "Může vést k nárůstu ceny akcie SpaceX: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "TradingView",
       "ts": 1796703720
-    },
-    {
-      "company": "SpaceX",
-      "title": "Musk’s Own SpaceX Lockup Expires “in June Next Year.” His First Unlocked Shares Go to Kids with Trump Accounts",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYmtCV3gtbHpTU2xxRnVjQ2NZdmkwYlpITFBJZTJnT0xQTmdSd054VTVaS2tTcGxZLV9xZ1JIbXlleWJOY3BmX0owcjh3djdGVERGeldlVzdDd1djRlA2dmJQR2NsV04wVi0ydXRGMG1EMUEyRzJ0SWYyWGdXZXg4aU9wakd2Q3FTeUhLQWNIRHY2R0Eyc3JWbllDRXYwVkh2dXVxQmw0bkpBVDB3bnRpd2RXbkRaMmlGX0U5RzlrZzlTQlFLUjFibmRTUVo?oc=5",
-      "time": "08.12.2026 05:21",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie SpaceX: prodej akcií nebo konec lock-upu zvyšuje nabídku akcií na trhu.",
-      "source": "TIKR.com",
-      "ts": 1796703665
-    },
-    {
-      "company": "Tesla",
-      "title": "SpaceX And Tesla Merger Talks Reportedly Collapse, Tesla Stock Falls",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMGoxNEVON285OW93d0dRRmZ5WWE1S0tJcEdXeXJJOGllZ0xoZnhNUzEyc08tTkVWaHM4Q1dfcUpJVW9EdGYzZWxjWTJxUGZ5ZEcyNFpLR3RJZmJxSVVuMG9BRGZHY3VMUXZJZnN0d1Z4bV9TczdJNExqNFB3VEZBbmdqa1djMHRQTDBIbk9xcEhpcm05UGZnR0F2aWYxU3FUTndodU83SHYyUGvSAbABQVVfeXFMT1p4d0V1X2JTRVlmZnFKMjNNMTljeVZQb3JjU2RmUWtxc3JnRzdvQmhRTmFVUVRVbkJwcGUzbE5aeEt1ajRnMjgyVDA0TkMxOWFLeGU4QnQwVHVrYjlNZmcwb2ZTbWNkZ0xYakYxT0tKc1BxZC1nem92LWhaQUMxZTBCcUJWYllEN2thbjJOUmZYcHVlUVMyS3RqbVJFbVNDYW0yVEpmUHBVeTNvWjBYbWk?oc=5",
-      "time": "08.12.2026 05:01",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Coinpedia",
-      "ts": 1796702503
     },
     {
       "company": "Microsoft",
@@ -16113,16 +16160,6 @@
       "ts": 1796697174
     },
     {
-      "company": "Eli Lilly",
-      "title": "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
-      "url": "https://beincrypto.com/eli-lilly-stock-30-billion-buyback/",
-      "time": "08.12.2026 03:15",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Eli Lilly: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "BeInCrypto",
-      "ts": 1796696129
-    },
-    {
       "company": "AMD",
       "title": "Cathie Wood Buys SpaceX After Tesla Merger Talks Collapse, Adds AMD And CoreWeave",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWGVkQkczRTlQbDlvdEd1NloxZkVoNEpaX2gyQ0Zla2J0UmtZVlUwRmJ3UjlOV013bnU5MldaS1A2WkhvWEw2UldjV1ZaN2lOZWVXYmtJMmdLLTN5VllhNGp0djAyeGwzd3I0dTZPcHZlZXpscjFIOS1BLXN1TEJLM21oZzl3eEUwMm5WVzhUeGNaZE1wd2RoZmE2RHI0eHhZXzg3eFNPcnZQZ2x4OXAzeHM1VVNiOFNiejk4MkJ4XzRScWNlUkVwZjFkOVo3cFdvLW4yc1dQZmhvUGdWeVJESg?oc=5",
@@ -16143,16 +16180,6 @@
       "ts": 1796694300
     },
     {
-      "company": "ASML",
-      "title": "ASML261211P00950000 Interactive Stock Chart | ASML Dec 2026 950.000 put Stock",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12dWliZEJsdEh1NVNjaGwxQUtLUGl4Q0lQaHliVkx0eHBXSVN2UnNZVlUyUmJJenFWbExYSW54LUdoMjBLUlUxR0NoUDFQTUNPdlBpVV9ELTF5RFZTRDA3Mw?oc=5",
-      "time": "08.12.2026 02:40",
-      "direction": "neutral",
-      "impact": "Dopad na cenu akcie ASML nelze z titulku spolehlivě určit; otevři původní zprávu.",
-      "source": "Yahoo Finance",
-      "ts": 1796694017
-    },
-    {
       "company": "Visa",
       "title": "Berkshire Hathaway Inc. (BRK-A) Stock Forecasts",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzYwM0V6OWpRc0xZQ3hvdmJfc3VDeFhScmliVmhHX3NPQVdfVThoYmFhUmYyUnVoNnhCTk5SNTBYc09uWWd6RU9NTmRkN3AzWU85ZWNUTTF3V2lXRW1nbm9wa3B2VlVNWWdaWkNmN19ZWkN0b0MzRHdGTkFBNWw4NllWWXpaWi16am5JcHFSbHM?oc=5",
@@ -16161,16 +16188,6 @@
       "impact": "Dopad na cenu akcie Visa nelze z titulku spolehlivě určit; otevři původní zprávu.",
       "source": "Yahoo! Finance Canada",
       "ts": 1796693371
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic PBC (ANT) Settled A Major Copyright Lawsuit",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-settled-major-011339957.html",
-      "time": "08.12.2026 02:13",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Anthropic: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Simply Wall St.",
-      "ts": 1796692419
     },
     {
       "company": "Toyota",
@@ -16203,16 +16220,6 @@
       "ts": 1796689546
     },
     {
-      "company": "Eli Lilly",
-      "title": "Eli Lilly Unveils $30 Billion Buyback as New Obesity Drug Outshines Tirzepatide",
-      "url": "https://www.marketbeat.com/instant-alerts/event-eli-lilly-unveils-30-billion-buyback-as-new-obesity-drug-outshines-tirzepatide-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "time": "08.12.2026 01:12",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Eli Lilly: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "MarketBeat",
-      "ts": 1796688731
-    },
-    {
       "company": "Alphabet",
       "title": "Google slapped with lawsuit after girl, 9, exposed to AI sex chatbots",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDdiWHR6eEpURXpQbFppVDFidG5qUGxXbEVtUTl6OGtybV81bmsxTXVIdEhaTkZwQVcyRlJhQkJLNzd0QUp0N2F0a2ZUN0tzTWJkdVZlTlp0QS1GdFU3MVlxVk1kQXlmaEJVSXBCZkpjZmd1ekVtQVlJdFk2aWdEbFdGZVc?oc=5",
@@ -16243,6 +16250,16 @@
       "ts": 1796685997
     },
     {
+      "company": "Oracle",
+      "title": "Cboe Volatility Index (VIX) jumps 7% to 23.26 as Nvidia and Tesla pull the S&P 500 down 1% on December 7",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHhtUWhhQ3RoWEhTRXNTLWNQU1hLUWw4TzFpd2phTlh1TmJQWlM4NE1hS0IxbU11TnpUSVBaaTZqWklOSTFMYmc5dVg5bnVYZkZsQnhpNkhDdndiV200T05YMGlsbkpNWHYzdDFEX0pPSXFlbXhxV2J0a09fcmYxOGphNUlUMk5CZ1ZjTWI2RlZiR3dyYl9ZazhFQWZpQy0zUTNCYmZCNlI0SGh6?oc=5",
+      "time": "08.12.2026 00:26",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Oracle: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "Nacionale",
+      "ts": 1796685985
+    },
+    {
       "company": "Meta",
       "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/",
@@ -16251,16 +16268,6 @@
       "impact": "Může vést k poklesu ceny akcie Meta: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Motley Fool",
       "ts": 1796682733
-    },
-    {
-      "company": "Oracle",
-      "title": "Larry Ellison lost about $10B as Oracle stock plunged 9.4% — the same day a $2B investor suit against him went public",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/larry-ellison-lost-10b-oracle-223000658.html",
-      "time": "07.12.2026 23:30",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Oracle: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Moneywise",
-      "ts": 1796682600
     },
     {
       "company": "Apple",
@@ -16413,6 +16420,16 @@
       "ts": 1796666880
     },
     {
+      "company": "ASML",
+      "title": "ASML Buyback Tops €344 Million as The Hague Fights Washington's Chip Bill",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUFPbnJUWGI0N1hQcnRnNTdwQTZCVllJbTV4TlAyX05DZzhvOHBRUWx6Wm9yODRPVDlmNnhQd2F6bUdjRnZqRFlEWnQzNTNHMWpVUHZYYkdIOEZBcmZmLXJpR2J2bV9BY2lCbzhCaTRnODBHMlpHSWc2SXduT0lvaFFBMm8zQmJmNWtGY3BZX09FZlU1WFVMb1FjNFVBWEVLN3VNOEVLX081OW83Yk1Bb2g2UmJoLXRxalRZTHBsNmZLWjRxd3NDeEdZNjEzdFFNVHZlb0dtZzhzeEls?oc=5",
+      "time": "07.12.2026 18:33",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "ad-hoc-news.de",
+      "ts": 1796664824
+    },
+    {
       "company": "AT&T",
       "title": "Temporary outage: County troubleshooting 911 center issues after weekend AT&T work",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc25GVkE3TUFVTklzdERXdjdmNndtSGw2UkRnMklLOGlBdGl4Vk9MUjZIV3VUbVRHbGp5d1dIS1F2V3ZxUGI3YVpxNEFCYVRmcEdLa1hXaVdwN09BTXpRMjNJWWQ5bHRSSWVUTkZua3RUTUs1blZZU0FXaTBtQWdPQTVJYmVLXzM4MDdiNzVGcXZmMk5HX0FpQXpVeVlBdGFHdGhkaUpiaXk1d3BocDE2QmlrSnI1cjNOamFQbEdlVElhdzVHc3kyZzVzekR2a2FtZVdIa2h4dUowUWVDNUM3X3JSb0ZnMGxXX1pEbjJLUVNaUU5BajFhekVR?oc=5",
@@ -16481,16 +16498,6 @@
       "impact": "Může vést k poklesu ceny akcie LVMH: analytici zhoršují hodnocení, což může zvýšit prodejní tlak.",
       "source": "www.marketscreener.com",
       "ts": 1796650891
-    },
-    {
-      "company": "ASML",
-      "title": "ASML reports transactions under its current share buyback program",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWkxWncweXlzdnc2U3E0OXlrb1AtNnVJLTRGTldGVEJIak1GLUNDOGJhbjc3Rl9iUkRmbmdhQVl3MTc0TVBkdkJPM2lXdHJzRkdBYVdxbW8wRnEwajczNE54aGJNcGo1SWk1blVjNG5lV0xUTExzdC1BUE8xSU9LT0pZOVZNeUc3QUJELVFVNlFHTVBxWk5nanpiWndfaTZsLUhBejExNF9RMjZQ?oc=5",
-      "time": "07.12.2026 14:34",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie ASML: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "Quantisnow",
-      "ts": 1796650499
     },
     {
       "company": "Toyota",
@@ -17887,7 +17894,7 @@
         ["2026-12-03", 61609.9],
         ["2026-12-04", 59944.73],
         ["2026-12-07", 59623.36],
-        ["2026-12-08", 59965.92]
+        ["2026-12-08", 60012.33]
       ]
     },
     "^HSI": {
@@ -18139,7 +18146,7 @@
         ["2026-12-03", 22536.62],
         ["2026-12-04", 22272.52],
         ["2026-12-07", 22351.86],
-        ["2026-12-08", 22582.53]
+        ["2026-12-08", 22605.29]
       ]
     }
   },
@@ -18404,7 +18411,7 @@
       ["2026-12-03", 22.4235],
       ["2026-12-04", 22.49],
       ["2026-12-07", 22.5041],
-      ["2026-12-08", 22.4575]
+      ["2026-12-08", 22.443]
     ],
     "EUR": [
       ["2025-12-08", 24.1973],
@@ -18666,7 +18673,7 @@
       ["2026-12-03", 24.3124],
       ["2026-12-04", 24.3176],
       ["2026-12-07", 24.355],
-      ["2026-12-08", 24.4153]
+      ["2026-12-08", 24.4232]
     ],
     "GBP": [
       ["2025-12-08", 27.6822],
@@ -18928,7 +18935,7 @@
       ["2026-12-03", 29.184],
       ["2026-12-04", 29.1579],
       ["2026-12-07", 29.1934],
-      ["2026-12-08", 29.1663]
+      ["2026-12-08", 29.1849]
     ],
     "JPY": [
       ["2025-12-08", 0.13382],
@@ -19190,7 +19197,7 @@
       ["2026-12-03", 0.13961],
       ["2026-12-04", 0.13974],
       ["2026-12-07", 0.14002],
-      ["2026-12-08", 0.1397]
+      ["2026-12-08", 0.1398]
     ]
   }
 }
