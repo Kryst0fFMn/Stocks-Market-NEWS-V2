@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T04:03:55.017766+00:00",
+  "updated_at": "2026-12-09T05:38:49.127482+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -7126,8 +7126,8 @@
       "market": "Tchaj-wan",
       "currency": "TWD",
       "query": "(TSMC OR \"Taiwan Semiconductor\")",
-      "price": 2115.0,
-      "change": -0.7,
+      "price": 2120.0,
+      "change": -0.47,
       "history": [
         ["2025-12-09", 1480.0],
         ["2025-12-10", 1505.0],
@@ -7371,7 +7371,7 @@
         ["2026-12-04", 2260.0],
         ["2026-12-07", 2140.0],
         ["2026-12-08", 2130.0],
-        ["2026-12-09", 2115.0]
+        ["2026-12-09", 2120.0]
       ],
       "intraday": [
         ["2026-12-03T01:00Z", 2300.0],
@@ -7456,7 +7456,14 @@
         ["2026-12-09T02:45Z", 2100.0],
         ["2026-12-09T03:00Z", 2115.0],
         ["2026-12-09T03:15Z", 2110.0],
-        ["2026-12-09T03:30Z", 2115.0]
+        ["2026-12-09T03:30Z", 2115.0],
+        ["2026-12-09T03:45Z", 2120.0],
+        ["2026-12-09T04:00Z", 2120.0],
+        ["2026-12-09T04:15Z", 2115.0],
+        ["2026-12-09T04:30Z", 2115.0],
+        ["2026-12-09T04:45Z", 2115.0],
+        ["2026-12-09T05:00Z", 2120.0],
+        ["2026-12-09T05:15Z", 2115.0]
       ]
     },
     {
@@ -9213,8 +9220,8 @@
       "symbol": "7203.T",
       "market": "Japonsko",
       "currency": "JPY",
-      "price": 3380.0,
-      "change": -1.14,
+      "price": 3379.0,
+      "change": -1.17,
       "history": [
         ["2025-12-09", 3066.0],
         ["2025-12-10", 3116.0],
@@ -9458,7 +9465,7 @@
         ["2026-12-04", 3474.0],
         ["2026-12-07", 3484.0],
         ["2026-12-08", 3419.0],
-        ["2026-12-09", 3380.0]
+        ["2026-12-09", 3379.0]
       ],
       "intraday": [
         ["2026-12-03T00:00Z", 3417.0],
@@ -9565,7 +9572,13 @@
         ["2026-12-09T02:15Z", 3382.0],
         ["2026-12-09T02:30Z", 3382.0],
         ["2026-12-09T03:30Z", 3378.0],
-        ["2026-12-09T03:45Z", 3380.0]
+        ["2026-12-09T03:45Z", 3382.0],
+        ["2026-12-09T04:00Z", 3381.0],
+        ["2026-12-09T04:15Z", 3378.0],
+        ["2026-12-09T04:30Z", 3373.0],
+        ["2026-12-09T04:45Z", 3374.0],
+        ["2026-12-09T05:00Z", 3377.0],
+        ["2026-12-09T05:15Z", 3379.0]
       ]
     },
     {
@@ -9573,8 +9586,8 @@
       "symbol": "0700.HK",
       "market": "Hongkong",
       "currency": "HKD",
-      "price": 348.0,
-      "change": -0.4,
+      "price": 348.8,
+      "change": -0.17,
       "history": [
         ["2025-12-09", 602.5],
         ["2025-12-10", 603.0],
@@ -9822,7 +9835,7 @@
         ["2026-12-04", 334.4],
         ["2026-12-07", 339.2],
         ["2026-12-08", 349.4],
-        ["2026-12-09", 348.0]
+        ["2026-12-09", 348.8]
       ],
       "intraday": [
         ["2026-12-03T01:30Z", 344.4],
@@ -9926,7 +9939,9 @@
         ["2026-12-09T03:00Z", 347.6],
         ["2026-12-09T03:15Z", 347.8],
         ["2026-12-09T03:30Z", 347.8],
-        ["2026-12-09T03:45Z", 348.0]
+        ["2026-12-09T03:45Z", 348.4],
+        ["2026-12-09T05:00Z", 349.4],
+        ["2026-12-09T05:15Z", 348.8]
       ]
     },
     {
@@ -15949,6 +15964,66 @@
   ],
   "news": [
     {
+      "company": "AT&T",
+      "title": "Charter Communications (CHTR) Joins Telco Rally as Merger Buzz Heats Up",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-joins-telco-051414109.html",
+      "time": "09.12.2026 06:14",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie AT&T je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Insider Monkey",
+      "ts": 1796793254
+    },
+    {
+      "company": "Alphabet",
+      "title": "Alphabet's Encryption Retreat, Classroom Lawsuit and Nano Banana 3 Rollout Collide With a $17 Billio",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbm45dnlCREdoa3B2bGlHUWZxVjlHcDhiQ3pxNi1YT2JtdzVyZnNTNkp1WWtsdldaNElNcWxtal9FQXB1VkZ2enBwaVp2bk9qWENobkVUcVNZSlJJN3hqX241UXpvV3VmbUM5S0M3SFF5c2VGWmF3cTdCSWEzSHdmSVFDQjJ1emd1U3BRMjI1N3FRUVJuaDJKa0F1MVYtWUEtWjc2UFhGMW9OSFZkeVpUSjhtelVJWGlPenZKOFdMaWpuRlgtVWI3RnBWYVlNU3EzUWwxN2ltQWVqTUVWTGZEY2lmZ01WUUUtTnVUbmptN05rOXBMUWZoQjZIcFotbEsw?oc=5",
+      "time": "09.12.2026 05:54",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "ad-hoc-news.de",
+      "ts": 1796792057
+    },
+    {
+      "company": "Verizon",
+      "title": "Waldoboro allocates $30K for lawsuit defense against Verizon's cell tower claims",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcE13bUw3NmxVWVZOTHlYVFNnblRXTGpoTjhiTnUxVXFUWWh6NG5fczdiUUlDaEY5ZXdDRkpSQzJpZ0FEVDlST056WXBwYWJOTjhtaDhRd2xRQ0lGYjgwbXF2eEkybERwM0lDMjRVNVZEcG5GNmZpb3QtYnFvX0JiMEJZbkZReHExS1JNM1p6Wk5iTHoyV01NMjBTMDdQN3NYN1NXbDM1NDNTc2I1SldjYmQ3TjQxZ3NNYm1wektwa01xakxMdmtTN1ZuSlhCcERZTm9aekNLY082dENMdHNSYW9CWHZUXzhHVHNqaTNOUGt1aUo1NWZYQTdYRWpWWXBCWUZnSmRUSnBoNzZHZVE?oc=5",
+      "time": "09.12.2026 05:42",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Verizon: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "newscentermaine.com",
+      "ts": 1796791320
+    },
+    {
+      "company": "Verizon",
+      "title": "How Verizon’s CEO Talked to Employees About Layoffs",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzJONFBVclhBOTlqY0FaaDlMekhuVi1IT2lydGNFalhmVVUtRFFrSk9oX3pBazNoUExPWkhOeG9yUmdJVTFpZTRBTTZOa1pjLTBJT2p3OHYzU1ROVWg2NEo0X05RYkcwcmZ5M196NXlGSjJucVNQRFJwVlY0RE5kRm40eXRxMkNjRkNnMHZaMWsxTC01WHo2RnRlcVlVc01QV3RTM29STUNJeWQ1bFNSQ1R5NA?oc=5",
+      "time": "09.12.2026 05:22",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Verizon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "WSJ",
+      "ts": 1796790166
+    },
+    {
+      "company": "Microsoft",
+      "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+      "url": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO",
+      "time": "09.12.2026 05:21",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Stocktwits",
+      "ts": 1796790068
+    },
+    {
+      "company": "Tencent",
+      "title": "Bullish block trade of TENCENT(00700) 22.3K shares at $350.0, $7.805M turnover",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjcUhvTlFzOFdEUHotR3pZYk92c1J3dFU3ZVdmcXQwVzE1ekdCN2RCaUZ0V2hCRkFWOUtDTXpid3dfSGxGaDVBaGxYbjFrWGQtanRER2tfY0p2ajA4OXVtX0lhRndRT3JPN2JNSWlBRXpVWFU?oc=5",
+      "time": "09.12.2026 05:08",
+      "direction": "neutral",
+      "impact": "Dopad na cenu akcie Tencent nelze z titulku spolehlivě určit; otevři původní zprávu.",
+      "source": "AAstocks",
+      "ts": 1796789283
+    },
+    {
       "company": "JPMorgan",
       "title": "JPMorgan Investigates Alleged Dark Web Data Leak, Finds No Evidence of Breach",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WMkxsOHA0aWMwLTFuZzBGUDJZdUd4NTUxWG5DaTZOVE9kVHRGOFhKclphNlRyQkV4M1NTVGdtX243bU40N19yUlU5X20tWE9NTmo1eWlTNktSbC1pT0JSbkEtOV9aLWZqa3dxQXljUGRBYkI3c0E?oc=5",
@@ -15957,16 +16032,6 @@
       "impact": "Může vést k poklesu ceny akcie JPMorgan: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
       "source": "The 420.in",
       "ts": 1796788703
-    },
-    {
-      "company": "Verizon",
-      "title": "How Verizon’s CEO Talked to Employees About Layoffs",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzJONFBVclhBOTlqY0FaaDlMekhuVi1IT2lydGNFalhmVVUtRFFrSk9oX3pBazNoUExPWkhOeG9yUmdJVTFpZTRBTTZOa1pjLTBJT2p3OHYzU1ROVWg2NEo0X05RYkcwcmZ5M196NXlGSjJucVNQRFJwVlY0RE5kRm40eXRxMkNjRkNnMHZaMWsxTC01WHo2RnRlcVlVc01QV3RTM29STUNJeWQ1bFNSQ1R5NA?oc=5",
-      "time": "09.12.2026 04:55",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Verizon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
-      "source": "WSJ",
-      "ts": 1796788554
     },
     {
       "company": "Apple",
@@ -16079,16 +16144,6 @@
       "ts": 1796778064
     },
     {
-      "company": "JPMorgan",
-      "title": "JPMorgan Chase Denies Dark Web Data Leak Claim as Shares Briefly Fall 3%",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rUkpuR2tVVElDaHZIREdyZVljNmVzOUU3X3l3cGJyWE95MWt6NWp0S3R3dUo2NnRYNHBVeWN4VWtwY052SUV1LThISkpobl9WQXU0LXFvSkxoZw?oc=5",
-      "time": "09.12.2026 01:34",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie JPMorgan: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Cryptonews.net",
-      "ts": 1796776453
-    },
-    {
       "company": "UniCredit",
       "title": "“Possible lawsuit over Commerz”. Unicredit rejects the allegations",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUnBvZlcyT3k5dlktRF9fdHZfaExVbS1kRllSZk1HZm5tanZkN3VsaFFPT2ZqZE1vVFBVNDA5WjZLTzNkSktETk80b1lQSnJHeHVTTnZmNUZTTlZqeXRQNUpYY29mODRZNWdKdjlBdW1kelVKQldkMFlsbVVILVNJV3dBSmpIZjBkZlVPTDM2WU9IQmNKVU9FUDFRWERjeXktdm9rZmE4NDRCc19tQ0x2TVdPOHlOUWZhTXk0bG5KLXJMTjN3amc?oc=5",
@@ -16097,6 +16152,26 @@
       "impact": "Může vést k poklesu ceny akcie UniCredit: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "la Repubblica",
       "ts": 1796774400
+    },
+    {
+      "company": "TSMC",
+      "title": "Tech Stocks Rebound Ahead of Fed Decision; Dow Surges 318 Points as Nvidia and TSMC ADRs Buck the Trend",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MeVdnVkYyTWc0TWRIT2NkdmwxMXRnZE0xTWNHR2tMYzMxRDZmZGsyMVRVekhWYTNaRTc0ZVJUdWdLUFJSRHVGSE5vZjAxWjA5d2h1c2x3eWlqTkJKamRMTkY0Sml3UjJXWW1tb0o1Yko4T1U3MXc?oc=5",
+      "time": "09.12.2026 00:26",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie TSMC: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "BigGo Finance",
+      "ts": 1796772360
+    },
+    {
+      "company": "JPMorgan",
+      "title": "JPMorgan investigating alleged data breach, finds no evidence of leak By Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHJiX0E2a1lUb0R3TkRZUnRKVUxHY09FQmVjRlFYWEprU1d1RFpLaGdTRUFWNnAzYkc5bUplRnhPUW80QlJEdVhsSXN3UE9zMTBoYVBrS3N6UlNjRkhZYmFtb1diVVVTWFpQN1R1ZUJyZzM4aDhhZ1pMVUVSTENoU1U0Mktka0VWM1FFdzlqWGRQeU1lMjR4T1B6MkZINkdtODZNUVF2REhoQU1fd0plV3FRVGxDWEJtcFJCa2JnWmZNTjA?oc=5",
+      "time": "09.12.2026 00:15",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie JPMorgan: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "Investing.com",
+      "ts": 1796771705
     },
     {
       "company": "Visa",
@@ -16139,16 +16214,6 @@
       "ts": 1796770709
     },
     {
-      "company": "Verizon",
-      "title": "Verizon announces plans to acquire Fidium for $6.5 billion",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUtRYlQ1SEhmRmc1WTZrckNnVnoxdlBSMkdvV2xib0FOQzB3M04wanhTdmFZQTJITk5RNnJTMU91SzFIb01nQzN2UnNtaVZuWXhfbWpvaUpPbHhvS0FxUVpqaDdHTkdlSGhwZE15X0VldGRXOVFhT3o5amZLcXVxV1M5RQ?oc=5",
-      "time": "08.12.2026 23:32",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Verizon je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Broadband Communities",
-      "ts": 1796769139
-    },
-    {
       "company": "Micron Technology",
       "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW43RDBETHh0X09lTWo5eXNrdXRNd0JKQmZwWXpXM0dPTzFZODRTZTFWcFlyVkpKR3JqSENIRDBfMUt4YUZ1R2RKWERjSmN1LWxjSlZjcVJ4c3RTUXFzSHU3QXQyTHhma2dwNTVkRHF6TG1DU3N2bW9lNVZDWHlnTnY3UW13NndYcUhBS1NUVkhPc2g3LVE0RmRmMUprN0w4d2k1eXZKcmxQMFFXOTMyZVRQd2xlWl9weDllekhWQmdZLU5vUlV6eWZDTGhsQQ?oc=5",
@@ -16169,16 +16234,6 @@
       "ts": 1796768217
     },
     {
-      "company": "Microsoft",
-      "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2E3ZVNwT2dRTXhCak4xV2dMQlhwdnBZWU56ajFEUGRUM0ZfYU90eHZVeW56WE5IcHluS05hM0ZLdERXdjM2NWxXV1lXbzBqTXBzRjJUNGhCdUdrQS1lRnk1MUVxYk4xa1d6SU9MUFhWN2l5YkJpUUZkWHBRd25XM1lsdDVmR0RVUldyN2ZScVNmUWs?oc=5",
-      "time": "08.12.2026 23:11",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Microsoft: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "Yahoo Finance",
-      "ts": 1796767863
-    },
-    {
       "company": "Broadcom",
       "title": "Daily Digest: Mayor Lurie floats new gas shutoff valve mandate, hundreds of Bay Area layoffs",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb0RLLWNKbGVZTlhoWUphVXBjMDR3aDdYVXhUOXNzYTRUa1hmWkZ3bnVFeTdGb1VvMV9qUHVTOGt2Y05EM25FakJmRG1FOTJHc1JxTnpoNnRQa3lnNlBsY3M5MmUxZkpORk05bHFEdkVibEM1cjhtYUpSazNvbDF4VWJOODlSSW1RZ1BNLU9uQlhvZU9saTZCUGxVM0wzQ29MUjhEYnZwaDA?oc=5",
@@ -16189,14 +16244,14 @@
       "ts": 1796764740
     },
     {
-      "company": "Oracle",
-      "title": "Oracle CEO on Layoffs and the Roles AI Is Creating",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbE9oOTQ0S052U0JEbG5NQUFwYVN6NFZxQjcxcXpHZFowYmdLZWJac2tQMXI1OW5Qd1o0YW8zblJzWjV1TkppaER3VWJpbkRELXl5ZTdpX2k4UE5zZHRkN09aUUY0YWFmRWhrRlhCNkFJQVZwX0xfZFlEalhpOEtKWkIyOHNLcGNIakVxaEN0LUR5RUpLUVgxR1I5VlB6OXI2Q2JleWFHMkROSUQzRFlmN05GVQ?oc=5",
-      "time": "08.12.2026 22:00",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Oracle je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
-      "source": "WSJ",
-      "ts": 1796763602
+      "company": "AstraZeneca",
+      "title": "The Largest Healthcare Companies by Market Cap in December 2026",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GRmdUdFBZQThSUHo5XzdpNEowb3ZNSHZIVkhld3YyR3RVaGt0MFRxYm1ielNvWHMzLVhxUzdSaGg1MS1ZWlYtWHNIOEhlSC1qOVljVjRhR2NscDExOFV4Z0JlOEt2S28wQmc0?oc=5",
+      "time": "08.12.2026 22:12",
+      "direction": "neutral",
+      "impact": "Dopad na cenu akcie AstraZeneca nelze z titulku spolehlivě určit; otevři původní zprávu.",
+      "source": "The Motley Fool",
+      "ts": 1796764360
     },
     {
       "company": "Broadcom",
@@ -16207,6 +16262,16 @@
       "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "CryptoRank",
       "ts": 1796762289
+    },
+    {
+      "company": "Oracle",
+      "title": "Oracle CEO on Layoffs and the Roles AI Is Creating",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTUhueWFqSlhYdThLRy1raV9NeVcyTFlHdzhRZHpRcWVvRi1sMm80cWE1UF9UR0JkZUdidURVQzJTaGhhMk8wLWN0UWtGbkhSbE1IZEZCSGpfSzBxQWowQUdUYk1oT0Y0TkRlOXFRRFpMOFhRU1R5eERyOG9VWmhzTkd6dkwzbjdvRmRuUEpvZEJtSmJxSV9pM3FTN3RiQldiazJGNU5yUVhaREFRX0F2eDgxSEF6emI2b2hGbjZvTmNRY01BUE1kNy0wYmpkWmVSc1E?oc=5",
+      "time": "08.12.2026 21:30",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Oracle je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "WSJ",
+      "ts": 1796761803
     },
     {
       "company": "Netflix",
@@ -16239,16 +16304,6 @@
       "ts": 1796756026
     },
     {
-      "company": "TSMC",
-      "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html",
-      "time": "08.12.2026 19:45",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie TSMC: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "GuruFocus.com",
-      "ts": 1796755553
-    },
-    {
       "company": "Intel",
       "title": "Intel Shares Slip as Nvidia Probe Casts a Shadow Over Chip Sector",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfLU9HSTFDTFY4cF9Qd2ZnRjg2RFNIUGliLWVSd0JsVXR4cGcwb3JfbnNuNnpiUEFMYXh5bHFGZTN1LWRnWmN6aTFfMlZWV2JFM2FkWlBWekJfRGZFWmZLbkZvVlpfOFFLaXpyWmRaNTZDWFdFUUE?oc=5",
@@ -16272,11 +16327,11 @@
       "company": "Eli Lilly",
       "title": "JP Morgan maintains Eli Lilly at Overweight, raises price target to $1750 from $1650",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU3dQR2RBUUpkeTFvTlNzdGI1Y0lWY3dyQkx3VHlIWWpxNVRsaVoyeUd3aXNYZFIxRTBlVXlTMHhOTkJuem1kV2htOFhQcWlFWWE0VXpZbTdLTTBBLWV2dGNMb1dmRkZ3Um90X2hCQlljMFpFUGNOR2MxQW81T3hIaXpjSURKNERuY1FmZnljSmVQakFaS0ZqOFdxOEphUEZjVmJoMUkwZ2lYRzJoYlp5YUtzTUZ3Q19rYnFfU1JwSW1JcHRnUk12djJZUFBMZjZpRnNOTGpTYWUzV0E?oc=5",
-      "time": "08.12.2026 18:34",
+      "time": "08.12.2026 18:15",
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Eli Lilly: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
       "source": "TradingView",
-      "ts": 1796751292
+      "ts": 1796750128
     },
     {
       "company": "NVIDIA",
@@ -16319,16 +16374,6 @@
       "ts": 1796747548
     },
     {
-      "company": "AMD",
-      "title": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTi16ZzJNR1Nwb2VkMUpaS3EzWEQ4N3dncGhPdThXR0dETmZORTBobVJRakZ2aENlWGV2SjY4bUw0aVI2VE9fYmc1ZTBETFNWWWN6V0VtbXMzY203d0Z3UDBiWXFKa1RlN0U2Smpzb1dkSEpCVVhrOURkd01QbDdlWmE2bC1XdFVGU2Zad0dzQWxLUW4xWWxuY0VR0gGaAUFVX3lxTE9OLXpnMk1HU3BvZWQxSlpLcTNYRDg3d2dwaE91OFdHR0ROZk5FMGhtUlFqRnZoQ2VYZXZKNjhtTDRpUjZUT19iZzVlMERMU1ZZY3pXRW1tczNjbTd3RndQMGJZcUprVGU3RTZKanNvV2RISkJVWGs5RGR3TVBsN2VaYTZsLVd0VUZTZlp3R3NBbEtRbjFZbG5jRVE?oc=5",
-      "time": "08.12.2026 17:27",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie AMD je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "StorageReview.com",
-      "ts": 1796747270
-    },
-    {
       "company": "Eli Lilly",
       "title": "TD Cowen maintains Eli Lilly at Buy, raises price target to $1700 from $1250",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQV9GTVZDR3BJRzBDMFZGaWIwS1VKYVYwZzZFdzBxRzQyUjR6bm9xa2VxUE5kMmkxcE54TzFFdDhZdHhJbm56alR4ZmcxMUZyMWhTMWtqcU1vdU9MMHlzanZUMWhSdzlyc2owSldQdnNjLXVUMldrY2VOeDE5SmhnX2E0eXo3MjFqa3REMGI1VXJJYmNRNEJZR2NqeWxLNDJiVmxqRE9jN0hPUjVRU092VC1GWnEtOFg5dTRneFJrdVg2N2drLTJCeWVudFhDS2ZjVmI2TFprYjFha191TDFJM0xmNWNfU1R2Nnc?oc=5",
@@ -16339,24 +16384,14 @@
       "ts": 1796745879
     },
     {
-      "company": "AT&T",
-      "title": "AT&T stock sinks despite improved outlook and shareholder return plan",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQS1pUldjbmlQTnlvUEhPeEJETnh4R1c3YXRRM0d6OEtjeDh2YUtLNzhjVE1IbzFPclBnQ2xEa1Q0ZHBfa09uYWNVUXBsbVhvWndnOV9XZWJRa1FOVWpYejlTRURxR01sZ3U2RHIwM2x0YVB5b25XVDJXSThURzFKWWR2QnFBcGtienhlUkR0OThDS0VBOXJEcGxNc3NFTEs2ZFRVUVVmYw?oc=5",
-      "time": "08.12.2026 16:54",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie AT&T: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Invezz",
-      "ts": 1796745243
-    },
-    {
-      "company": "Alphabet",
-      "title": "Forget Tesla: Alphabet’s $83.7 Billion SpaceX Stake Is the Real Winner of the Dead Merger",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX29ldnNIdzVRX3NBZEpXZUtDN3VGcFFHckhDd3VEeHp3R0Ewa09MUUVnZl9VQjNFSi1rX2NZZ2FwNllmbklJS2tmLWQ4d2JCTU9JVU5uRXNMeHh3U0k3STJvdWRMNnZUYmhVa2VMTndNTzZFYnQ2QXdTYTFRbC1waUlIVFdWR2RiRF9jb19oY0NyM2U1X1E?oc=5",
-      "time": "08.12.2026 16:35",
+      "company": "AMD",
+      "title": "Cathie Wood buys $7 million in AMD stock following robotics acquisition",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObEpEX3Y5WWZzeExMNU43NDlKY0szeER0VHhnV24zUkRNRUtWRU02NFlUdmhsME5ZaHpWdGRHUmJFa3dMNWhVeEVtUUtKdG56MTZ5QnJTUEQtUllvVDFKakVvXzQxT2hZdjhmOUZXN0FiUXZWRmMyY2hqRm1YdEgyeHhONHNIWHZ1SXlqdXdsZ1dMYjN1VWhiakpRdDZlSlBMMVF4Z1JSMWkwSmpFSjFMM0RlSEN2X1JnNzJiNXhpOUlzNS1zOWtHa1BR?oc=5",
+      "time": "08.12.2026 15:54",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Alphabet je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Yahoo Finance",
-      "ts": 1796744142
+      "impact": "Dopad na cenu akcie AMD je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "TradingView",
+      "ts": 1796741670
     },
     {
       "company": "Amazon",
@@ -16489,16 +16524,6 @@
       "ts": 1796725262
     },
     {
-      "company": "Tencent",
-      "title": "Tencent Holdings Stock Rallies 3.0% in Hong Kong",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZWJuNU5iTWlhRjF3R0RPRzg3d3E4U1JqbFJFZ3Fac0ljSUlBR3VKNVAtRVdmX1VHWGtTQ1k1V3lRYUk5TV8tcENYWW1MVHhJeHVyTl85cjJtRUxoWHBmQldDaFd6VGpGWlMtWEQ3dHlQWEdRTVMxTU94OEV3U0dvZWl6QjEyQlBDTEMzTFoxTFU3MlcyT1E?oc=5",
-      "time": "08.12.2026 10:36",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Tencent: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "Moomoo",
-      "ts": 1796722575
-    },
-    {
       "company": "ASML",
       "title": "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves",
       "url": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?siteid=yhoof2&yptr=yahoo",
@@ -16507,16 +16532,6 @@
       "impact": "Může vést k poklesu ceny akcie ASML: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "The Wall Street Journal",
       "ts": 1796721960
-    },
-    {
-      "company": "AstraZeneca",
-      "title": "Tata Steel's open offer to acquire 26% stake in APL Apollo Tubes to open on Jan 15; check details",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSFhoUndsMGp3X1dTRDFYMDcweXo3NTBreFpxTFp5Z3paaTl5UWkzcmRTM2pJWGJMS2VCaFl6UmlRQWtmV28xTXdwNEFJTVpvZFl5cTcxNnlKX01HSXFwTlFRR3JHV3NzcGJIc0pGc0VKNG1Xd1haNDB5el9kVDR1azFoMVZUVHdBZ1hsM3UzNlFhZVl4YXloanY4WkN1SXVSRjYwaU1WVE1leWM2NEZUTE5jQWZRcWEtMnhSeXB0MlhNUzRaMHJuVEZTd05rbHdNTzlDS3Q1RzZDUGwwa0FaaTQ0UkNyeGs?oc=5",
-      "time": "08.12.2026 10:15",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie AstraZeneca je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Upstox",
-      "ts": 1796721359
     },
     {
       "company": "Shell",
@@ -16550,12 +16565,12 @@
     },
     {
       "company": "Berkshire Hathaway",
-      "title": "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, 'I'm Never Going to Sell a Share.' Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQYjVUUGQ4T1dFTFdwVWg1S3MtQnVCMlpGRzF4RmxrNkpVaEM2Q2lJNUViWEs1LUhQbURvelM1LTFNWkx0bGJLNXNhZlBNUG9hNE5hcGQzUmFPUklxU0dEc0VMd19XTmREVVJZRmhsRzV0SWJMU0NfeWtZUVVMVkxtNmE0X3FPYVFWZm1OMGl1b0lLYkJMR2hILVNwVHVSSmRVQ1otTVhnV0I3YjM2R1l2aUI2TWVpT0o4ajVTeHdfWHNlX0o3aVZxVEZsMFAycUJqbjNJOWd1Szl2RU1mUFFoazRLSEZOUE9EbGlFM3FDdnlDSjc5MS1YSFVQcHdndDhKYnEteVZtTGdhSzdMSHR0Q2pScVZKcUptVncwREtSeXdzVkFpS2dPUzNvZ04xd3luYkN3U0xOTXJTQmNVbWRjT3F4Sjc3Nzc4X21CdVUtZnlzZw?oc=5",
+      "title": "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, ‘I’m Never Going to Sell a Share.’ Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjBjcG1KX3BhcUdITHBOM1ZuaEhESXZLa3ZsNzUyS3F3a0pwMFRQLVdKOXRvTzZtYzBBendPY29fVUpsZm5oODlaSW51Y0tWX3FxaURfaDgtMFRoSnFLVG1pekpuOWh2OGNiVGNKWXY3OWQ5RXNESUh2M0piQlFfNmQ3N1dzcXptM1A3cGYxQ2xPN1RTOGU1cHNXbkhUczRlRUdV?oc=5",
       "time": "08.12.2026 01:33",
       "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Berkshire Hathaway: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "24/7 Wall St.",
+      "source": "Yahoo Finance",
       "ts": 1796689980
     },
     {
@@ -17865,7 +17880,7 @@
         ["2026-12-04", 59944.73],
         ["2026-12-07", 59623.36],
         ["2026-12-08", 60012.33],
-        ["2026-12-09", 59278.54]
+        ["2026-12-09", 59239.99]
       ]
     },
     "^HSI": {
@@ -18117,7 +18132,7 @@
         ["2026-12-04", 22272.52],
         ["2026-12-07", 22351.86],
         ["2026-12-08", 22552.78],
-        ["2026-12-09", 22307.56]
+        ["2026-12-09", 22344.6]
       ]
     }
   },
@@ -18382,7 +18397,7 @@
       ["2026-12-04", 22.49],
       ["2026-12-07", 22.5041],
       ["2026-12-08", 22.431],
-      ["2026-12-09", 22.5332]
+      ["2026-12-09", 22.5327]
     ],
     "EUR": [
       ["2025-12-09", 24.2646],
@@ -18644,7 +18659,7 @@
       ["2026-12-04", 24.3176],
       ["2026-12-07", 24.355],
       ["2026-12-08", 24.3937],
-      ["2026-12-09", 24.469]
+      ["2026-12-09", 24.477]
     ],
     "GBP": [
       ["2025-12-09", 27.7657],
@@ -18906,7 +18921,7 @@
       ["2026-12-04", 29.1579],
       ["2026-12-07", 29.1934],
       ["2026-12-08", 29.1656],
-      ["2026-12-09", 29.3184]
+      ["2026-12-09", 29.3135]
     ],
     "JPY": [
       ["2025-12-09", 0.13375],
@@ -19168,7 +19183,7 @@
       ["2026-12-04", 0.13974],
       ["2026-12-07", 0.14002],
       ["2026-12-08", 0.13995],
-      ["2026-12-09", 0.1399]
+      ["2026-12-09", 0.1397]
     ]
   }
 }
