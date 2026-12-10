@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:53:03.630700+00:00",
+  "updated_at": "2026-12-10T06:52:06.689131+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -7119,8 +7119,8 @@
       "market": "Tchaj-wan",
       "currency": "TWD",
       "query": "(TSMC OR \"Taiwan Semiconductor\")",
-      "price": 2120.0,
-      "change": 0.0,
+      "price": 2110.0,
+      "change": -0.47,
       "history": [
         ["2025-12-10", 1505.0],
         ["2025-12-11", 1470.0],
@@ -7364,7 +7364,7 @@
         ["2026-12-07", 2140.0],
         ["2026-12-08", 2130.0],
         ["2026-12-09", 2120.0],
-        ["2026-12-10", 2120.0]
+        ["2026-12-10", 2110.0]
       ],
       "intraday": [
         ["2026-12-04T01:00Z", 2320.0],
@@ -7453,7 +7453,11 @@
         ["2026-12-10T03:45Z", 2110.0],
         ["2026-12-10T04:00Z", 2110.0],
         ["2026-12-10T04:15Z", 2120.0],
-        ["2026-12-10T04:30Z", 2115.0]
+        ["2026-12-10T04:30Z", 2130.0],
+        ["2026-12-10T04:45Z", 2125.0],
+        ["2026-12-10T05:00Z", 2115.0],
+        ["2026-12-10T05:15Z", 2120.0],
+        ["2026-12-10T05:30Z", 2110.0]
       ]
     },
     {
@@ -9210,8 +9214,8 @@
       "symbol": "7203.T",
       "market": "Japonsko",
       "currency": "JPY",
-      "price": 3380.0,
-      "change": 0.36,
+      "price": 3373.0,
+      "change": 0.15,
       "history": [
         ["2025-12-10", 3116.0],
         ["2025-12-11", 3110.0],
@@ -9455,7 +9459,7 @@
         ["2026-12-07", 3484.0],
         ["2026-12-08", 3419.0],
         ["2026-12-09", 3368.0],
-        ["2026-12-10", 3380.0]
+        ["2026-12-10", 3373.0]
       ],
       "intraday": [
         ["2026-12-04T00:00Z", 3413.0],
@@ -9565,7 +9569,15 @@
         ["2026-12-10T03:45Z", 3379.0],
         ["2026-12-10T04:00Z", 3376.0],
         ["2026-12-10T04:15Z", 3378.0],
-        ["2026-12-10T04:30Z", 3380.0]
+        ["2026-12-10T04:30Z", 3380.0],
+        ["2026-12-10T04:45Z", 3382.0],
+        ["2026-12-10T05:00Z", 3379.0],
+        ["2026-12-10T05:15Z", 3375.0],
+        ["2026-12-10T05:30Z", 3377.0],
+        ["2026-12-10T05:45Z", 3385.0],
+        ["2026-12-10T06:00Z", 3383.0],
+        ["2026-12-10T06:15Z", 3381.0],
+        ["2026-12-10T06:30Z", 3373.0]
       ]
     },
     {
@@ -9573,8 +9585,8 @@
       "symbol": "0700.HK",
       "market": "Hongkong",
       "currency": "HKD",
-      "price": 351.6,
-      "change": 1.15,
+      "price": 350.6,
+      "change": 0.86,
       "history": [
         ["2025-12-10", 603.0],
         ["2025-12-11", 601.5],
@@ -9822,7 +9834,7 @@
         ["2026-12-07", 339.2],
         ["2026-12-08", 349.4],
         ["2026-12-09", 347.6],
-        ["2026-12-10", 351.6]
+        ["2026-12-10", 350.6]
       ],
       "intraday": [
         ["2026-12-04T01:30Z", 343.2],
@@ -9926,7 +9938,14 @@
         ["2026-12-10T03:00Z", 351.0],
         ["2026-12-10T03:15Z", 351.2],
         ["2026-12-10T03:30Z", 350.2],
-        ["2026-12-10T03:45Z", 351.6]
+        ["2026-12-10T03:45Z", 351.6],
+        ["2026-12-10T05:00Z", 350.0],
+        ["2026-12-10T05:15Z", 350.4],
+        ["2026-12-10T05:30Z", 350.4],
+        ["2026-12-10T05:45Z", 351.0],
+        ["2026-12-10T06:00Z", 350.6],
+        ["2026-12-10T06:15Z", 350.2],
+        ["2026-12-10T06:30Z", 350.6]
       ]
     },
     {
@@ -15984,6 +16003,66 @@
   ],
   "news": [
     {
+      "company": "TSMC",
+      "title": "TSMC’s November revenue jumps 63.5% y/y on AI demand By Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTG9ILUo1eF9oVGQ5T0JBeWthdWlUZWZCWldVUGlvdVpHNFEwZU1kU2lXXzZPUlFXaGRGbEJJRkxQaWFZR3ZxM3VXeU53WTZIT3BWM21VZDVzYW84cGJHbDQ1bjQ3XzRjMkhYQ0h5M2J2QW82ZlRScG5IV2kzZE01Z2p6dFBNVWV4ZkpPalk1cVJ5NzFDdklvcDlfYmlCOXRtb1RjRVR3RF8?oc=5",
+      "time": "10.12.2026 07:11",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie TSMC: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
+      "source": "Investing.com",
+      "ts": 1796883085
+    },
+    {
+      "company": "TSMC",
+      "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
+      "time": "10.12.2026 06:57",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie TSMC: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
+      "source": "Reuters",
+      "ts": 1796882263
+    },
+    {
+      "company": "Microsoft",
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+      "time": "10.12.2026 06:44",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
+      "source": "Mashable",
+      "ts": 1796881488
+    },
+    {
+      "company": "SpaceX",
+      "title": "Elon Musk’s SpaceX-Tesla Merger Runs Into $1 Trillion Wall as Adam Jonas Flags 2028 Election Risk",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3R5VWhaSExEQkF2SUxmZjBXQzQteDRlZGF3M2kteExOY2htM3JVanRqczRKX2ZsVjJHNG80ejROWWdJczZMNndqUmRtbU5DZk9TeGsyNVZ3RHJpYXVDdF9IblE0b2ZOMHJ6MUhxSGRxdVg4Y0lKNHQ2Zm1tTFZRd09HX2ZBTnk3ZFB6SWVRQWlwSENfbTItak1XNHc4cTcxSFhQQXZyaERUdUY5eTJLNzdSaFM1UXFMV0JCWWl4OEtMaG1rX1VFdTFmM19VRHd2NXZ0UA?oc=5",
+      "time": "10.12.2026 06:27",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Benzinga",
+      "ts": 1796880454
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkNVVGU3UVNjX1owaTVnV2E2X2oyNFRpZkR1M0xRbEd3Qk9hSV9rRk9MLXZMbnpLRlMwTUFHZlNzTEM4QVJpUVFqbUlLT3JMM3dlaGtOSHZuR3VhVV9RQXItb0JmT0lpdDgtbnZCVmJnODU1NVFab2o2bG85TGJJRjlTajIxblQwdi0tOEZ1Z0kxNTREdy0tVjF3VnJjN0NKZUUzWk94STdoMXVHXzB3SDJn0gG3AUFVX3lxTE85U3JncWk4RDFRWGI4a2ZuM3BKdGYwM0xLTnBBUWI4TG52ZlRENnQxMkVRREtyZDFaVnpkcFRjQXJFYjFtb2NNME5xdUp4dktlRUlGbm4wbEVaeUoyVkxGQXBQdVlJNWlROGwzTlU0Vk1rb1ZXMzdfcy1xSGc0R2xJZ3BGWHcySjlRWkZzTG9ab291YkJWaHY1U3lEMUlqd1ZYX0E5X2ZodUlNOXpyZWQtZGx5THhFZw?oc=5",
+      "time": "10.12.2026 06:26",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Al Jazeera",
+      "ts": 1796880375
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic Stock Gets 2 New Buy Ratings After a 43% IPO Rally — Where Does ANT Stock Go From Here?",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnl2TExUbkZQWGxnNVFnNWp6Vk5BdFZVVGpZVXBMaTBUaWlMRmJzdnFfN3VxU1AtX3VVb3RhUTdDY1FWdlZSc09qczlsTlJQb2xwZUFWRTlmRWJHanlqY2xqNDRWV2lrUW5jV2xUc0I3T0JoWTA3T0Ixdy01MWI5QUtQTDhmRkZ2RWtqS01jdXViby0wbGNlNVV6WWtfd212TzJEZTlCNXJPbkNjQ19wTEw1bFRiWDgwTEVJOERGTVg?oc=5",
+      "time": "10.12.2026 06:25",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Anthropic: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
+      "source": "TipRanks",
+      "ts": 1796880359
+    },
+    {
       "company": "AMD",
       "title": "AMD makes second physical AI deal, acquires Robotec.ai",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnZNN2oxU3c5bFk3WFlRdTNwejhtNWo3bHV2U1NZM2NpaWpHaVJRRVhGMDl2RzhTUW9EMkIyWHBZRGRzYkRYcEdQeEdrOXMtY2UwSTNxR0d5ODVMN0lvT0NZUmxscWZ0VEVMdlVaUmJKdWFqQXdsM3c2N1I1aG1uMUFSdlc1YlJGQ05Zb21hai05SURJdEE?oc=5",
@@ -15994,14 +16073,24 @@
       "ts": 1796877841
     },
     {
-      "company": "Microsoft",
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "time": "10.12.2026 04:44",
+      "company": "Broadcom",
+      "title": "Broadcom Forecast Tops Estimates as Custom AI Chip Work Expands",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HRWtfQUJvV1J5VE5GM2paSnFxbjg4YVhJSDhVNFpWSDRxb0Z2b0lpTklsMlRVelBHMWR4Q2JDd256ZDRIVm5Zb2hlX05XRThid1REdzIzOFY?oc=5",
+      "time": "10.12.2026 04:50",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Broadcom: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
+      "source": "www.tokenpost.com",
+      "ts": 1796874600
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Nvidia cuts Jensen Huang's salary by 99.9999% - and admits it could face large penalties",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2llN1lBZkZqN3h1ZFpjeFVsc3g0S2xkMExFbllRVlJFNlg4Z0Z0ZjZvX1J0NlRGX09QMGR4Q1hRWUlaTFcySllWUUU2cEkzOXZ4Y1VPZ0luNTNqX0JkQTdObkg4eXRDZHZGVTVGUHVKTGppTm44V2VHaGVPMUU4NHM5QlU2eUc5bFhpVkhvUWMzeUUtZkh3ZElWcy1tX3NXaU5OSzl5QU52SGx1VGJiVlN4d0I?oc=5",
+      "time": "10.12.2026 04:46",
       "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Mashable",
-      "ts": 1796874275
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Sky News",
+      "ts": 1796874373
     },
     {
       "company": "Intel",
@@ -16034,16 +16123,6 @@
       "ts": 1796872356
     },
     {
-      "company": "NVIDIA",
-      "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkNVVGU3UVNjX1owaTVnV2E2X2oyNFRpZkR1M0xRbEd3Qk9hSV9rRk9MLXZMbnpLRlMwTUFHZlNzTEM4QVJpUVFqbUlLT3JMM3dlaGtOSHZuR3VhVV9RQXItb0JmT0lpdDgtbnZCVmJnODU1NVFab2o2bG85TGJJRjlTajIxblQwdi0tOEZ1Z0kxNTREdy0tVjF3VnJjN0NKZUUzWk94STdoMXVHXzB3SDJn0gG3AUFVX3lxTE85U3JncWk4RDFRWGI4a2ZuM3BKdGYwM0xLTnBBUWI4TG52ZlRENnQxMkVRREtyZDFaVnpkcFRjQXJFYjFtb2NNME5xdUp4dktlRUlGbm4wbEVaeUoyVkxGQXBQdVlJNWlROGwzTlU0Vk1rb1ZXMzdfcy1xSGc0R2xJZ3BGWHcySjlRWkZzTG9ab291YkJWaHY1U3lEMUlqd1ZYX0E5X2ZodUlNOXpyZWQtZGx5THhFZw?oc=5",
-      "time": "10.12.2026 03:25",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Al Jazeera",
-      "ts": 1796869523
-    },
-    {
       "company": "AT&T",
       "title": "AT&T Executive Departure Linked to Mexico Wireless Business Sale",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0Fqa3hfX1lyeEtCcXNjOGp3QzdxLVl3Ym1fdGFuRm9KMThKRktSOTdKd1o4YzVKMERTUFZYaXpKQVYwTWZWY0s1LURHTjIwMGs2dzhKY3p1Q2JfeUY5NkRuWk90M1IxNnJTLWhlMGtFcUhnV3JPZGl4UUJQRnRRV1lGalZKejROeWh2WmtDSTZjMWJXLUJva0JOVzdsVjBIZ2VxcFlZX0txSlNfZkVRMUlBck9Wdw?oc=5",
@@ -16052,16 +16131,6 @@
       "impact": "Může vést k poklesu ceny akcie AT&T: odchod klíčového manažera zvyšuje nejistotu o dalším směřování firmy.",
       "source": "TipRanks",
       "ts": 1796868347
-    },
-    {
-      "company": "TSMC",
-      "title": "Taiwan Semiconductor Fills Dividend Gap Instantly at the Open for 24th Time; Taiwan Weighted Index Surges Over 900 Points to Reclaim 39,000",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YRTBUZ0dSWENYZVpURzZQM19kZEkzeF94cjhRVGVncVhBbHFnQThoZEZad1BSNlNEb3A2anFVb0JWRFlBODRmNkduM1BDaUI4b3N5bFB3MWU0VXlvSk1LYzlwMXVyaHUwMHJKejZieWZTZi0zTmc?oc=5",
-      "time": "10.12.2026 02:55",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie TSMC: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "BigGo Finance",
-      "ts": 1796867700
     },
     {
       "company": "Microsoft",
@@ -16084,16 +16153,6 @@
       "ts": 1796866442
     },
     {
-      "company": "NVIDIA",
-      "title": "Nvidia customer Super Micro fired employee who flagged China chip deal, lawsuit alleges",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcU91ZXg1OUZTemJVenIwT2lJUGVwbUU2aDlWR19TN2VRNl9SMDJTN3lEVGQ4MmRvOUVxNkNFb2tVSDN5ZVBZb1BHWWotc2dGX2NjMHdra0JfS1pVZ3hMRG01S2dBQTNMNEZ2RXR3Qi1IbHBLNzZEbUlSQ3JDMWdJN09XRnI5MjVGNm5FWGtPZmloS3UwWEtWVGV3dzEyUjR4ZmRIY3A4NFl3ZXBleGNCVF96YzZodw?oc=5",
-      "time": "10.12.2026 02:19",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "NBC News",
-      "ts": 1796865540
-    },
-    {
       "company": "Broadcom",
       "title": "The XPU Wave Is Here! Broadcom Earnings Call Highlights: Strong Demand for AI Computing Power; Proprietary Chip Development by Leading Large-Model Firms Becomes the Prevailing Trend",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMjZPeDY2Qk9oUmpFV1R2Y19ncGZpa2FOV2NsTWliYVByN0QzSVM1eXltY3cwNC1DRkFSdkhZQVFhamozd1M3VFpSOHpvcHB6RkZoTDVuci02RGxxZmdOZmlXQnE1RGRHVlo4NlBHSy1KM09WLWdkc3BvRW0tamJIU241MjAybzJUTjZsZVlfVlFkREpOM3BYQS1rcGV3Q0lWdnlNSGJGTU8?oc=5",
@@ -16114,14 +16173,14 @@
       "ts": 1796862811
     },
     {
-      "company": "Broadcom",
-      "title": "Broadcom sales forecast tops estimates in sign of AI inroads",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3pxSHF6dVo4cTBEUlFoSkZzSUtDVWhFbXBZcGp2NFdLWUszalJNZ3pCMXRKUEJtdTdDNWREcHFseEhFREdRczg3UVM3VG1oUmVfR21vQkFrSENsWXlPNWFIOUNIZFk1R25NZmlobGw4bDZYRFZwWUlXWGtGVjZkdklwV1hTZzlfaXQxU1V6bS03enZib0JXTU13TjVraHF1RHBacW1FM3I?oc=5",
-      "time": "10.12.2026 01:13",
+      "company": "JPMorgan",
+      "title": "Jamie Dimon Warns Rushed System Upgrades to Counter AI Threats Could Cause More Errors",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWhvQlZ0dDd3cmtySzRiYUczZjJ5OUpYX0JJSUViLWVCQktteEJ3endTVzlIakdreTdmaUVBZi1ZaGlBVDZDTkNEcV9fRGhCNkhTUnFNRW12WEE5b3dyb2llTFBrRllNVVliSnVaR1dId1UzNzFPSkd3dDdUaWpiaGxKQnRGcHp2bVVTWExfVFRFbWQwUmlWM0p5VWFTZ0JaLW43ck1meWZzLWt6WFRwNTZhNEpEQUhZOWpzaFFCaUNpQXdVbkpoa2lFNzdSUkplclY1MGZWakRBYURLN1h1T3dVYw?oc=5",
+      "time": "10.12.2026 00:53",
       "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Broadcom: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
-      "source": "The Business Times",
-      "ts": 1796861580
+      "impact": "Může vést k nárůstu ceny akcie JPMorgan: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
+      "source": "TradingView",
+      "ts": 1796860403
     },
     {
       "company": "Alphabet",
@@ -16152,16 +16211,6 @@
       "impact": "Může vést k poklesu ceny akcie SpaceX: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
       "source": "Reuters",
       "ts": 1796857021
-    },
-    {
-      "company": "SpaceX",
-      "title": "NYT files lawsuit against SpaceX’s Ai",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaklJZFh1a09WM3NNZV8wTTBKM3E4WEVJd3g1bXE5c0NMOGhacDV0NTRxUHZDYXluRDBjRVZEa1lCeWZOYUhtZWxscEQ2R3pGaUJxMTR3amlOdHBjb2tEcGdNZlhVQ2tfZG1vejBuSHFkRVJUZUh3dFptaE1vOTBzSE53?oc=5",
-      "time": "09.12.2026 23:39",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie SpaceX: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "ABC Columbia",
-      "ts": 1796855983
     },
     {
       "company": "Intel",
@@ -16254,16 +16303,6 @@
       "ts": 1796843280
     },
     {
-      "company": "JPMorgan",
-      "title": "Jamie Dimon blames JPMorgan outage on upgrade mistake, warns AI security rush could bring 10 times more errors",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iYUlvTXBqMWc0X2NYZC04LWpGWVE3WlRrQ3JKOS13RTBjbDZtQjhQcXpFOUJERl9WalZxdmh1aHdlS1ZKajlKbVhPUFNaVVFHZlg1NGUtU0hkMEdNTUhTa1lyRHoxeG9WclBBak5Uak5MWE0?oc=5",
-      "time": "09.12.2026 19:35",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie JPMorgan: výpadek nebo bezpečnostní incident poškozuje důvěru zákazníků a může znamenat ztráty i pokuty.",
-      "source": "Crypto Briefing",
-      "ts": 1796841347
-    },
-    {
       "company": "AMD",
       "title": "AMD Slides as China Export Scrutiny Revives AI Chip Selloff",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YNmU4U1FvcDVzbXpnaWowQ0lVM3BCbDNVUHRtVW1sS2k4N3RZWXFnV1Z2ekRBM1Bkd1VzbDJwZHN5TkdPaU1IN3VIN1JreDVNOWZIdWF6YjZfZGFuN1lycWdlRXFXa1NfbFRJQ0FXTUFkdmRrc0E?oc=5",
@@ -16294,16 +16333,6 @@
       "ts": 1796838241
     },
     {
-      "company": "TSMC",
-      "title": "Alger CEO backs Anthropic, TSMC as AI sell-off reshapes stock picks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQXNuWThZVndxWGJBem5HQVlkaWItU050bW4wUU5MaDV2MC1XU1J3RXQyVHQ0TkY4d2hkUkxQSHJlb1BJamNwdmZsODhNbFBNQmJSY25PMExqWEFpV0o3b0xNMVRNRjdjaXZBbmMwQ3c1ZVhHRGdJRUh0cV96d2N2R1BDano0Y3JSdnZZ?oc=5",
-      "time": "09.12.2026 18:09",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie TSMC: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Traders Union",
-      "ts": 1796836182
-    },
-    {
       "company": "AstraZeneca",
       "title": "Is the ‘boring’ British stock market finally having the last laugh?",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOHZZbE5RSXh6REUtVUliam0xdEtCWnpOVkhhbGRRMU8zMWJ1Szl0WWRJNVNvM2V0VVVTZDdIYXh0a0lSRzduRHBNYkxkV1lYX3VmLUx6QzRsSEwyaThWUVpOZk5veEE3SklzNFFQS2IzLVF2ckt4M0xZVmplQUxGVUJvNnE0dzVTMmdxeXJWZUNiSGM4QVJOUFA1dXJ0ckZmcHo1eVFTUVdoQQ?oc=5",
@@ -16332,16 +16361,6 @@
       "impact": "Může vést k poklesu ceny akcie Anthropic: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Yahoo Finance",
       "ts": 1796835643
-    },
-    {
-      "company": "Anthropic",
-      "title": "UMPG, Concord, and ABKCO file third amended complaint in $3B lawsuit against Anthropic and its CEO",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3FfV00tZlFWTzdJUE1YQ1ZjN2VLWnAwQ25LUVNPTjNXNWRBYkZERkRTN0ZfU3kwSlNaUUFOaGdydHhKY0k5c19aVXZtUTFQUG56ck1GRHdtMzhHbkk1ekNrbnpOZGZiMmNCQndIZURyblRlS2FpNTJEWE5hZjF5MktWaklhZko1T1lJaTl0WkFTWllIOFlGN3ZCY3haLVZRWjNXaVJ4V2NJaGk1czZWOEJwTGhKbXRXN05HaXZaTllTTUs1U1o2aElZLXZic3py?oc=5",
-      "time": "09.12.2026 17:47",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Anthropic: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Music Business Worldwide",
-      "ts": 1796834820
     },
     {
       "company": "Verizon",
@@ -17900,7 +17919,7 @@
         ["2026-12-07", 59623.36],
         ["2026-12-08", 60012.33],
         ["2026-12-09", 59354.99],
-        ["2026-12-10", 59963.74]
+        ["2026-12-10", 59814.04]
       ]
     },
     "^HSI": {
@@ -18152,7 +18171,7 @@
         ["2026-12-07", 22351.86],
         ["2026-12-08", 22552.78],
         ["2026-12-09", 22443.29],
-        ["2026-12-10", 22439.6]
+        ["2026-12-10", 22455.93]
       ]
     }
   },
@@ -18417,7 +18436,7 @@
       ["2026-12-07", 22.5041],
       ["2026-12-08", 22.431],
       ["2026-12-09", 22.5223],
-      ["2026-12-10", 22.4757]
+      ["2026-12-10", 22.4642]
     ],
     "EUR": [
       ["2025-12-10", 24.2315],
@@ -18679,7 +18698,7 @@
       ["2026-12-07", 24.355],
       ["2026-12-08", 24.3937],
       ["2026-12-09", 24.4719],
-      ["2026-12-10", 24.4499]
+      ["2026-12-10", 24.4503]
     ],
     "GBP": [
       ["2025-12-10", 27.7231],
@@ -18941,7 +18960,7 @@
       ["2026-12-07", 29.1934],
       ["2026-12-08", 29.1656],
       ["2026-12-09", 29.2974],
-      ["2026-12-10", 29.283]
+      ["2026-12-10", 29.282]
     ],
     "JPY": [
       ["2025-12-10", 0.13287],
