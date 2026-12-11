@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T04:44:08.375947+00:00",
+  "updated_at": "2026-12-11T06:24:08.073834+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -7099,8 +7099,8 @@
       "market": "Tchaj-wan",
       "currency": "TWD",
       "query": "(TSMC OR \"Taiwan Semiconductor\")",
-      "price": 2020.0,
-      "change": -4.27,
+      "price": 2010.0,
+      "change": -4.74,
       "history": [
         ["2025-12-11", 1470.0],
         ["2025-12-12", 1480.0],
@@ -7344,7 +7344,7 @@
         ["2026-12-08", 2130.0],
         ["2026-12-09", 2120.0],
         ["2026-12-10", 2110.0],
-        ["2026-12-11", 2020.0]
+        ["2026-12-11", 2010.0]
       ],
       "intraday": [
         ["2026-12-07T01:00Z", 2180.0],
@@ -7432,7 +7432,12 @@
         ["2026-12-11T03:30Z", 2010.0],
         ["2026-12-11T03:45Z", 2010.0],
         ["2026-12-11T04:00Z", 2020.0],
-        ["2026-12-11T04:15Z", 2025.0]
+        ["2026-12-11T04:15Z", 2030.0],
+        ["2026-12-11T04:30Z", 2025.0],
+        ["2026-12-11T04:45Z", 2015.0],
+        ["2026-12-11T05:00Z", 2015.0],
+        ["2026-12-11T05:15Z", 2020.0],
+        ["2026-12-11T05:30Z", 2010.0]
       ]
     },
     {
@@ -9189,8 +9194,8 @@
       "symbol": "7203.T",
       "market": "Japonsko",
       "currency": "JPY",
-      "price": 3369.0,
-      "change": -0.12,
+      "price": 3367.0,
+      "change": -0.18,
       "history": [
         ["2025-12-11", 3110.0],
         ["2025-12-12", 3260.0],
@@ -9434,7 +9439,7 @@
         ["2026-12-08", 3419.0],
         ["2026-12-09", 3368.0],
         ["2026-12-10", 3373.0],
-        ["2026-12-11", 3369.0]
+        ["2026-12-11", 3367.0]
       ],
       "intraday": [
         ["2026-12-07T00:00Z", 3506.0],
@@ -9544,7 +9549,13 @@
         ["2026-12-11T03:45Z", 3373.0],
         ["2026-12-11T04:00Z", 3371.0],
         ["2026-12-11T04:15Z", 3369.0],
-        ["2026-12-11T04:28Z", 3369.0]
+        ["2026-12-11T04:30Z", 3372.0],
+        ["2026-12-11T04:45Z", 3366.0],
+        ["2026-12-11T05:00Z", 3368.0],
+        ["2026-12-11T05:15Z", 3366.0],
+        ["2026-12-11T05:30Z", 3364.0],
+        ["2026-12-11T05:45Z", 3362.0],
+        ["2026-12-11T06:00Z", 3367.0]
       ]
     },
     {
@@ -9552,8 +9563,8 @@
       "symbol": "0700.HK",
       "market": "Hongkong",
       "currency": "HKD",
-      "price": 344.4,
-      "change": -1.43,
+      "price": 346.2,
+      "change": -0.92,
       "history": [
         ["2025-12-11", 601.5],
         ["2025-12-12", 616.0],
@@ -9801,7 +9812,7 @@
         ["2026-12-08", 349.4],
         ["2026-12-09", 347.6],
         ["2026-12-10", 349.4],
-        ["2026-12-11", 344.4]
+        ["2026-12-11", 346.2]
       ],
       "intraday": [
         ["2026-12-07T01:30Z", 342.2],
@@ -9905,7 +9916,12 @@
         ["2026-12-11T03:00Z", 341.2],
         ["2026-12-11T03:15Z", 343.6],
         ["2026-12-11T03:30Z", 343.6],
-        ["2026-12-11T03:45Z", 344.4]
+        ["2026-12-11T03:45Z", 344.4],
+        ["2026-12-11T05:00Z", 344.8],
+        ["2026-12-11T05:15Z", 346.0],
+        ["2026-12-11T05:30Z", 345.4],
+        ["2026-12-11T05:45Z", 346.2],
+        ["2026-12-11T06:00Z", 346.4]
       ]
     },
     {
@@ -15945,9 +15961,39 @@
   ],
   "news": [
     {
+      "company": "NVIDIA",
+      "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+      "url": "https://finance.yahoo.com/technology/ai/articles/asian-chip-stocks-tumble-fresh-055042532.html",
+      "time": "11.12.2026 06:50",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Investing.com",
+      "ts": 1796968242
+    },
+    {
+      "company": "TSMC",
+      "title": "Why Taiwan stocks fell 5% today as MediaTek and TSMC slid despite record sales",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUhiMUZ1WnFMUVNfOHhGYlVVSV9hU2JfNjc3LVhsTjZWUy1LSUpqZ0hMZkVHSHBVOUdzcFdPXzQ2aHRtd0F0U2hra3FpR3Q3aE9QOGw0cG9BOFFPc2NhZHNLTDFielpUaUhPVllLelNOQ3BfUndPQVc3ellUMlpBNENmdjBpb2xoQ0NiMkVxYUZsck1IVHQtTy1RdHRSMWdrWk1IX2dGMEo?oc=5",
+      "time": "11.12.2026 06:32",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie TSMC: schválení nebo silná poptávka mohou zvýšit tržby.",
+      "source": "Startup Fortune",
+      "ts": 1796967155
+    },
+    {
+      "company": "Broadcom",
+      "title": "Broadcom Tops Estimates as AI Chip Sales Surge",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDNJQTh1RHlLQ0xOZ0JBdmg3WkwtVnlOeWQ0YXdQOEtWSlZST09MdExvM09fMDBZUWxObnAwNlY0UUE4WmVhc0dFM1BvaUF4dkNyLUxmeTF6TVNGWkFLeVd1M3FYUnA5OXBXZ0dSdzdvR1JnX3RodVU1VVpLeXFXVzNEMnNWMEFRMXN4SHNrOUNQQQ?oc=5",
+      "time": "11.12.2026 05:58",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Broadcom: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
+      "source": "Briefs Finance",
+      "ts": 1796965080
+    },
+    {
       "company": "LVMH",
       "title": "Louis Vuitton bets on new HK megastore to revive China sales",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3FfRzhNeGcyWUtBV1lPTzE1a1JEX1hfZ2REVXJWbjBxNXJmbFJPdVJVdlhXNG1nWHFUeV9jV2lXWGo4SUpnQ0ZPMEszbUltalRVS3F3MG9rbmNJbDhfVng4ZHJLekR6T1pTYzNTR2xPOHM1b3laTVBDNmI4aWRvdlp3YURLTjhuRUNEM2NwYlFrQVozX29pTC1n?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2dUWHdoekx1OTJMSi0xNDdxenJkR1ZxUUx6N2g4amhOQ0NBaVh0WjZoRDZsQ0lDa0x0c0Zzd0haVldfaU1wb0JxNERUUGIzb29kLW1XY2thUEhZTkprYkNYQXFIb0NqRXF1X2o0NEhodUJyRnlRSVVMUDlJalFBd0NQTjBnV0gyOW9FNHM4SVFEb1BNb05YeVpZcGhYQUFBUldHRUR4aGxLamU1N3NWOTNBZFk0Zw?oc=5",
       "time": "11.12.2026 05:20",
       "direction": "neutral",
       "impact": "Dopad na cenu akcie LVMH nelze z titulku spolehlivě určit; otevři původní zprávu.",
@@ -15973,26 +16019,6 @@
       "impact": "Může vést k poklesu ceny akcie Anthropic: prodej akcií nebo konec lock-upu zvyšuje nabídku akcií na trhu.",
       "source": "BigGo Finance",
       "ts": 1796961900
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
-      "time": "11.12.2026 05:04",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Investor's Business Daily",
-      "ts": 1796961851
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
-      "url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality",
-      "time": "11.12.2026 04:55",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "CNN Business",
-      "ts": 1796961342
     },
     {
       "company": "Visa",
@@ -16085,6 +16111,16 @@
       "ts": 1796953443
     },
     {
+      "company": "Anthropic",
+      "title": "Anthropic CEO Dario Amodei Recalls Nearly Being Rejected by Baidu, Leaving After Disagreement With Andrew Ng",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLUxaUjQzZUE2TTh2bkxUTnJTUThZWEY1OERmbUZ2S0dENE1EMnhBYzluT2w5bmZXdzgtTDZoZnIxMXpiR0hLT29NbGVYTVZXR2x4a2FpbkNhMGtmXzl4enBvMDlYQVpHQ1RsM2ZKWWpIZjdrN1RBby1PRWZuZVhnMTAzUDBJZEdBelJFQ0o4Y2FLRjVBWTY4RjhmbnRrQUtiTmRXclh1R1l6NWlQWDFOdEhIbkU3SnF1M2lQdzF3Tjl4VWFzZVVGSXVzeHliY1dDN3dPOTNDWkk0ZTFrYmlTcHpXUTZGRlcwTlh2c2szRDFMc3p0TXExYTFJMjM0NHM?oc=5",
+      "time": "11.12.2026 02:21",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Anthropic: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "TradingView",
+      "ts": 1796952060
+    },
+    {
       "company": "AT&T",
       "title": "AT&T outage disrupts Martin County sheriff’s non-emergency phone lines",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbmRYTXVwRFVRWEl2Qld4Z3NVZkJoaHdvZkZha0JSVmo3SjJub1Qxbms0S2lyQy1DUTRxOElxdmI1SXphdXkwSUg3X3FYRnNpX191bmRCcDl0T3BscFVRR1JITVY1M3FKV2RVZ2FaSEE4NW9OMzY4aS12UWItTDBBc0p3X2RBZFpHT0Vv?oc=5",
@@ -16125,6 +16161,16 @@
       "ts": 1796948769
     },
     {
+      "company": "NVIDIA",
+      "title": "‘A lot he doesn’t recall’: Jensen Huang gives House Intel few answers",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1A5YUM1VllZay1HM01ENUNfNkJsUDRXVDFIZGg3RGJUZ3AzRE1wVnE3VE9ZdzJtc2VSd2RXQmZ0anFEMDlTcWo3bWNkdXJpN1ZwdEpkY0hUYi1BMlJub05DMF90RlpscllOZUkwUW5TSEhYNkZLWElBal9jb09SY0lEMndDbW9OOWpaSHhmcGNvd2c5VzJ0bmtxZEJDVXhITFJBRmZmbWg2Mk1hY3RqQjZEWF91dw?oc=5",
+      "time": "11.12.2026 01:03",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
+      "source": "Politico",
+      "ts": 1796947380
+    },
+    {
       "company": "Visa",
       "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
       "url": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?siteid=yhoof2&yptr=yahoo",
@@ -16133,16 +16179,6 @@
       "impact": "Dopad na cenu akcie Visa nelze z titulku spolehlivě určit; otevři původní zprávu.",
       "source": "The Wall Street Journal",
       "ts": 1796947380
-    },
-    {
-      "company": "Broadcom",
-      "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM3NyTTlHQ2tTei1pWlZYMko4V3lCZzM0U2ZKX1N3R05TaTdQM0FZVmtNLVdab2ZCQVFwamRwRkozeVAteUhTY1ROYWdIY240ZUxIM19pN1RkbTRiLWRZY0RBMWtMemdiM0l2b1lBQVBhYkduYndNTEp1MW5Td3oxSnZUc3ZEZGlheWEzRFNySDRlcE1SdVBEV3VWTko2dFJuYXIyYXRqMERCU1dQemUwc0huTTBzRVRuQmlKXzl0Ql9QVU5XUlQ5UEZPVHNOZ3pMRzJLYkdHVkdGcDhxVElzUzByUUZYZ2pH?oc=5",
-      "time": "11.12.2026 00:02",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Broadcom: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "The Motley Fool",
-      "ts": 1796943777
     },
     {
       "company": "AMD",
@@ -16235,14 +16271,14 @@
       "ts": 1796936518
     },
     {
-      "company": "TSMC",
-      "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGNwWFQzUmhoSlN0UmRqQjVJOThmbEVTcEJzR2t1aGFoRllOWmdXVHBSbWxXZmtfam1PQWFITE1PaVNvUEdDNDM3Z2JfaWRWR2xIMDhCMDRqeTlPM0dybU5mQ0hMOHZCb2VZa1JvWWFZUHBaaWdJb01KcDdYZ1ZkUUN5Si1hWkduRE1mOXNnNG9UVjREMXFnWjhQbC1IX25qTzV4RjNjTQ?oc=5",
-      "time": "10.12.2026 21:37",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie TSMC: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "TIKR.com",
-      "ts": 1796935061
+      "company": "Amazon",
+      "title": "Upgrade to 4K streaming before Christmas: Save over $60 on the Roku Ultra at Amazon",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aMmUyaHBMdDlFdUg4M1B4bVRHTjMtb1hSa0dDYXZwM3h5Y2dqVVZpNHF3VVZyTzRORldndHNCUU5EYjVMUWpqYUpMRnA2R1JhbmFVLTV4M1Z1RE0?oc=5",
+      "time": "10.12.2026 21:30",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Amazon: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
+      "source": "Mashable",
+      "ts": 1796934647
     },
     {
       "company": "JPMorgan",
@@ -16255,6 +16291,16 @@
       "ts": 1796934233
     },
     {
+      "company": "Netflix",
+      "title": "James Cameron Teams with David Ellison’s Skydance After Criticizing Netflix’s Planned Warner Bros. Acquisition",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WdXJ6MTFSVVNGdXJnbWZ0Z05RallocmR2TzdrQTAyWkZFbWFFQXc5Mm9LQ2lwS2hjTGhhSDlZMzRzMUZBQ0Jtd3BkQ19tQQ?oc=5",
+      "time": "10.12.2026 21:15",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Netflix je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "IMDb",
+      "ts": 1796933700
+    },
+    {
       "company": "Apple",
       "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
       "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
@@ -16263,26 +16309,6 @@
       "impact": "Může vést k poklesu ceny akcie Apple: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Fox Business",
       "ts": 1796932360
-    },
-    {
-      "company": "Eli Lilly",
-      "title": "FDA approves Lilly's Inluriyo plus Verzenio for advanced breast cancer",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXNEemd1aU1wcWdpRFM3Y3Zwek5Od0FUaXJyaFlFb3JCNU5Vd3BvUHVacWZvdllOb29GME5jeHA5SWg4VnVGYmZaSU15akZBY05qUTFZeUVJNlNYbVkyM0RtdlQ2ZTJKazJ3cHBZZ3NWWVhtYVpjOHpmbmtaVWExSEVxbzBKUTBOc25CdW9LUm40UkI3dHpoT0w4dW15eXZBczRTZlcyc2I4R0pSdlBvejNwcWpmd0hueTljX2NrQjI?oc=5",
-      "time": "10.12.2026 20:50",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Eli Lilly: schválení nebo silná poptávka mohou zvýšit tržby.",
-      "source": "scanx.trade",
-      "ts": 1796932228
-    },
-    {
-      "company": "Netflix",
-      "title": "James Cameron Teams with David Ellison’s Skydance After Criticizing Netflix’s Planned Warner Bros. Acquisition",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TcVZfcFhHZXJYd0xjNW9XWGZHNjBrTjZJVnYyLUk5MER6M0liQUhsdEVQc3Vzc2hiTXdSVUZaS2VIOUxYZmlZMnc3emtlYm5tZzdwMnVCNDJsOVpmZ0Yzc05Dbjdndw?oc=5",
-      "time": "10.12.2026 20:34",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Netflix je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "IMDb",
-      "ts": 1796931251
     },
     {
       "company": "Intel",
@@ -16303,16 +16329,6 @@
       "impact": "Může vést k nárůstu ceny akcie AstraZeneca: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
       "source": "Moomoo",
       "ts": 1796930046
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic Stock Is Up 46% From Its IPO and Near an All-Time High. Is It Still Worth Buying?",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQVUxRXlsbWtrUGR4VUVONDBrZXVKQjJGVFVuLTdLVU93ZUZQbW1jR2VfdVg0NG1UWVNLM1lzeVVKYUdHVVc3U3N4bTV3N2g5b3g4T1EwS3ZUaE02cXJCOEI2amdnOTQza2lxYlI4NTZnQVhIME12dS00eVg2X0lDSDNWY0lXcUNzWHlYRFoxdnZna2gtRFNKcE1PQ1U2UWR5ek5nMmoxSFU2TFdNSG5vdzF1MkhvR3V3cENhUkNzcmVyTlV4aWxUbnNUWmxpbW8wOHo3RVE3VEx4Z3ctWGhnOWk0c3MtV3pBemR2d0VOd2pJT3lSbXZqUUFhanBiMmJfWGVZWGZB?oc=5",
-      "time": "10.12.2026 20:04",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Anthropic: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "The Globe and Mail",
-      "ts": 1796929445
     },
     {
       "company": "Eli Lilly",
@@ -16373,6 +16389,16 @@
       "impact": "Může vést k poklesu ceny akcie Comcast: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "TipRanks",
       "ts": 1796922401
+    },
+    {
+      "company": "Eli Lilly",
+      "title": "HSBC maintains Eli Lilly at Reduce, raises price target to $1100 from $940",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcEJrRW1BcVBfRzlwYm5hX1I2ZzlvMzc1emtfbElsOEtSaFR6YmEtMVUyQVVkazFFUnNfSmFtRl9pS3JtQzltMnNuaElYV3lWTG0xbER2NmVkeU1kSWF1R0FadmdXY2NZSkdQbW15QlZMZ3dvdEp6cVRKdWRJNFF3TXJxX2JVN2FXbjRqd2drbmNGVHVHelpXbzRlMDQwN1hKTTRwUnZCb190cVVSaTFEVExZYmdOeVc2RHNTUkxLOE5fLTZsQktBSE9aQmNEZw?oc=5",
+      "time": "10.12.2026 17:39",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Eli Lilly: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
+      "source": "TradingView",
+      "ts": 1796920750
     },
     {
       "company": "SAP",
@@ -16455,6 +16481,16 @@
       "ts": 1796843280
     },
     {
+      "company": "Toyota",
+      "title": "Ken Garff Automotive Group acquires Avondale Toyota",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGl4bXdEZ3lURGZtajAwTHR2d0VwNXBuVTJZcUE5elNaTFhKNFZlZDdxb09vdUF1V3hucDh2bTlGa0Q5NDZPNGU5azZtREJITWJBUFB3XzkxeF9wTGtIOGZTSHZIdDByZEdIMFRiVGIwZXRVNl93WWZOT1QtTW1mSk9lcGpUeUZhd0xzQnpB?oc=5",
+      "time": "09.12.2026 19:51",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Toyota je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "AZ Big Media",
+      "ts": 1796842308
+    },
+    {
       "company": "UniCredit",
       "title": "Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times more errors",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX2Q5ZkREOWN2YXM0dG1RUUkxNmswYjhtU1RUSEdSQ1J0VjZtdEJWV3lkQ0Y4R21la1o0dkhWUmFic05ZRVJkeUxVSWhoempGMVlzVHJvWG1oZU9nRlo4R29zWTRLWnpSeFN2NjdBLWY3TUNBZTlNVmpmM3pCOHk2UEJSdzA1MnNfUmxmV1dB?oc=5",
@@ -16476,23 +16512,13 @@
     },
     {
       "company": "ASML",
-      "title": "Lam Research Plunges 41% in Six Months: Buy, Sell or Hold the Stock?",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc0tQWTlCaWdGMnhBQ0lzZkpqTGFLY1BaUU5wOGpEWTJEaG9rbDAzZXpiclU3cHJNamxtYS1NYWpXMVBlR2VqTzd5Q2dmVHF0WWxFVkdud0Z4SFh6aUVLcXhDS3FwUVNsWlI1clpFQzZqdi1PYXNMX0ZxczFRRG54WEVqNW1HSlB2SDFKenBZYmNpNU1meXEtS1dTTkNlNFRZcDVHMVpqRWFRSklzM2NIQWlxYTRtVHpXRWI0NkVoeHUwMGFVLV84X2hHVVpsdC1Ga3VjdnRFOHlFbnE1MHVHTF8zQQ?oc=5",
-      "time": "09.12.2026 15:06",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie ASML: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "The Globe and Mail",
-      "ts": 1796825214
-    },
-    {
-      "company": "Amazon",
-      "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcVJEa2JleV9rQ1ZDako5UnotNXJkYlJySjVBLWFuWHBBaHN0NV9UN2NrbWk5QWJPbVR3aVM1a0xPMlNjSEEyaHNyMTV1MGw0UmxzSGdndVlPWkdVb05TVVdyczFlVGpRVGx1UmhNSVJqSFRsb21peVh2OUNOY2Y1WU05dTd3LTJHRzQxZE52MFNwd0FGMFdYS19SanFWSkFxb2pJQU4zYXpQR1VmMTZXYlZma1BtVFJWRXBNdFlCcFVZNXFQVzZabG95YjF0ZjR1OWJaMl9GSlRaWkhJWENxSTBacUs1eW5zT2VuTlpNcExwZU9sclJqUWRENm1zZw?oc=5",
-      "time": "09.12.2026 14:39",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Amazon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
-      "source": "Yahoo Tech",
-      "ts": 1796823588
+      "title": "Micron Soars 9% as RBC Sees DRAM Upcycle Running “Another 4-5 Quarters”",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcXQ3MGdjZ09pWEcySTB1amlPeENmNTd1MjUwV1pKeEo0MUdJTFZyY0xxdGhBSTdSWlVWNFNiX2dlOUlIUmk3SnZVNWx6V1M1c0RVTnBGM3hqU2tLX09hYmRWRlNiaXl3bzRYalhLM2U0b25qeWVneWgtZE03eVY3dkZDUGVBMWxZMW1ac2NPQjZwX044RHpHUTRR?oc=5",
+      "time": "09.12.2026 16:43",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie ASML: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "TIKR.com",
+      "ts": 1796831035
     },
     {
       "company": "Comcast",
@@ -16523,16 +16549,6 @@
       "impact": "Může vést k poklesu ceny akcie TotalEnergies: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
       "source": "Dosya Haber",
       "ts": 1796768217
-    },
-    {
-      "company": "Toyota",
-      "title": "Toyota buyback tender draws 274.7M shares for 108.75M-share slot",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1lrc1d3M1gzNV9iSUtLUi13b3ZuTzFnX2lFa3JTbWVfZjFvUlJNR1lUTzZSRlRFWlJyR1lacUd2aGVnME1YQzJYSWJfYjlRdG1sanA5c1FMUkNBRGF1QlhvWW9FNW1TOHlJN0ltMTNkcEs4djlDMFZfMk1rNVNMZ1ZVQzBDUzlCazY4?oc=5",
-      "time": "08.12.2026 20:02",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Toyota: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
-      "source": "MLQ.ai",
-      "ts": 1796756527
     },
     {
       "company": "TotalEnergies",
@@ -17861,7 +17877,7 @@
         ["2026-12-08", 60012.33],
         ["2026-12-09", 59354.99],
         ["2026-12-10", 59814.04],
-        ["2026-12-11", 57980.18]
+        ["2026-12-11", 57756.9]
       ]
     },
     "^HSI": {
@@ -18113,7 +18129,7 @@
         ["2026-12-08", 22552.78],
         ["2026-12-09", 22443.29],
         ["2026-12-10", 22424.43],
-        ["2026-12-11", 22190.36]
+        ["2026-12-11", 22234.94]
       ]
     }
   },
@@ -18378,7 +18394,7 @@
       ["2026-12-08", 22.431],
       ["2026-12-09", 22.5223],
       ["2026-12-10", 22.436],
-      ["2026-12-11", 22.7557]
+      ["2026-12-11", 22.744]
     ],
     "EUR": [
       ["2025-12-11", 24.2316],
@@ -18640,7 +18656,7 @@
       ["2026-12-08", 24.3937],
       ["2026-12-09", 24.4719],
       ["2026-12-10", 24.4325],
-      ["2026-12-11", 24.5051]
+      ["2026-12-11", 24.509]
     ],
     "GBP": [
       ["2025-12-11", 27.7259],
@@ -18902,7 +18918,7 @@
       ["2026-12-08", 29.1656],
       ["2026-12-09", 29.2974],
       ["2026-12-10", 29.2777],
-      ["2026-12-11", 29.3481]
+      ["2026-12-11", 29.3462]
     ],
     "JPY": [
       ["2025-12-11", 0.13293],
@@ -19164,7 +19180,7 @@
       ["2026-12-08", 0.13995],
       ["2026-12-09", 0.14012],
       ["2026-12-10", 0.13925],
-      ["2026-12-11", 0.1405]
+      ["2026-12-11", 0.1406]
     ]
   }
 }
