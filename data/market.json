@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:34:17.563553+00:00",
+  "updated_at": "2026-12-11T22:47:02.764415+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -552,7 +552,11 @@
         ["2026-12-11T20:45Z", 439.75],
         ["2026-12-11T21:00Z", 440.7],
         ["2026-12-11T21:15Z", 440.4],
-        ["2026-12-11T21:30Z", 439.8]
+        ["2026-12-11T21:30Z", 439.91],
+        ["2026-12-11T21:45Z", 439.76],
+        ["2026-12-11T22:00Z", 440.02],
+        ["2026-12-11T22:15Z", 439.78],
+        ["2026-12-11T22:30Z", 440.0]
       ]
     },
     {
@@ -1106,7 +1110,12 @@
         ["2026-12-11T20:45Z", 127.42],
         ["2026-12-11T21:00Z", 127.83],
         ["2026-12-11T21:15Z", 128.01],
-        ["2026-12-11T21:30Z", 128.09]
+        ["2026-12-11T21:30Z", 128.08],
+        ["2026-12-11T21:45Z", 128.09],
+        ["2026-12-11T22:00Z", 128.1],
+        ["2026-12-11T22:15Z", 128.11],
+        ["2026-12-11T22:30Z", 127.94],
+        ["2026-12-11T22:45Z", 127.9]
       ]
     },
     {
@@ -1661,7 +1670,11 @@
         ["2026-12-11T20:45Z", 338.45],
         ["2026-12-11T21:00Z", 339.44],
         ["2026-12-11T21:15Z", 339.29],
-        ["2026-12-11T21:30Z", 339.24]
+        ["2026-12-11T21:30Z", 339.0],
+        ["2026-12-11T21:45Z", 339.13],
+        ["2026-12-11T22:00Z", 339.23],
+        ["2026-12-11T22:15Z", 339.2],
+        ["2026-12-11T22:30Z", 339.01]
       ]
     },
     {
@@ -2216,7 +2229,12 @@
         ["2026-12-11T20:45Z", 252.22],
         ["2026-12-11T21:00Z", 252.75],
         ["2026-12-11T21:15Z", 252.7],
-        ["2026-12-11T21:30Z", 252.79]
+        ["2026-12-11T21:30Z", 252.43],
+        ["2026-12-11T21:45Z", 252.49],
+        ["2026-12-11T22:00Z", 252.14],
+        ["2026-12-11T22:15Z", 252.66],
+        ["2026-12-11T22:30Z", 252.54],
+        ["2026-12-11T22:45Z", 252.53]
       ]
     },
     {
@@ -2771,7 +2789,12 @@
         ["2026-12-11T20:45Z", 268.78],
         ["2026-12-11T21:00Z", 269.38],
         ["2026-12-11T21:15Z", 269.85],
-        ["2026-12-11T21:30Z", 269.5]
+        ["2026-12-11T21:30Z", 269.39],
+        ["2026-12-11T21:45Z", 269.75],
+        ["2026-12-11T22:00Z", 269.81],
+        ["2026-12-11T22:15Z", 269.77],
+        ["2026-12-11T22:30Z", 269.76],
+        ["2026-12-11T22:45Z", 269.8]
       ]
     },
     {
@@ -3326,7 +3349,12 @@
         ["2026-12-11T20:45Z", 687.5],
         ["2026-12-11T21:00Z", 687.01],
         ["2026-12-11T21:15Z", 687.86],
-        ["2026-12-11T21:30Z", 687.62]
+        ["2026-12-11T21:30Z", 686.65],
+        ["2026-12-11T21:45Z", 687.0],
+        ["2026-12-11T22:00Z", 687.0],
+        ["2026-12-11T22:15Z", 686.65],
+        ["2026-12-11T22:30Z", 686.9],
+        ["2026-12-11T22:45Z", 687.26]
       ]
     },
     {
@@ -3880,7 +3908,12 @@
         ["2026-12-11T20:45Z", 349.17],
         ["2026-12-11T21:00Z", 349.32],
         ["2026-12-11T21:15Z", 349.8],
-        ["2026-12-11T21:30Z", 349.77]
+        ["2026-12-11T21:30Z", 349.74],
+        ["2026-12-11T21:45Z", 349.65],
+        ["2026-12-11T22:00Z", 349.98],
+        ["2026-12-11T22:15Z", 349.95],
+        ["2026-12-11T22:30Z", 349.72],
+        ["2026-12-11T22:45Z", 349.83]
       ]
     },
     {
@@ -4310,7 +4343,12 @@
         ["2026-12-11T20:45Z", 144.86],
         ["2026-12-11T21:00Z", 143.89],
         ["2026-12-11T21:15Z", 143.8],
-        ["2026-12-11T21:30Z", 143.8]
+        ["2026-12-11T21:30Z", 143.98],
+        ["2026-12-11T21:45Z", 143.74],
+        ["2026-12-11T22:00Z", 143.74],
+        ["2026-12-11T22:15Z", 143.31],
+        ["2026-12-11T22:30Z", 142.75],
+        ["2026-12-11T22:45Z", 142.8]
       ]
     },
     {
@@ -4826,8 +4864,13 @@
         ["2026-12-11T20:15Z", 561.37],
         ["2026-12-11T20:30Z", 562.14],
         ["2026-12-11T20:45Z", 560.75],
-        ["2026-12-11T21:00Z", 560.74],
-        ["2026-12-11T21:14Z", 560.72]
+        ["2026-12-11T21:00Z", 560.72],
+        ["2026-12-11T21:15Z", 561.24],
+        ["2026-12-11T21:30Z", 560.72],
+        ["2026-12-11T21:45Z", 561.0],
+        ["2026-12-11T22:00Z", 561.0],
+        ["2026-12-11T22:15Z", 561.27],
+        ["2026-12-11T22:30Z", 561.14]
       ]
     },
     {
@@ -5343,7 +5386,11 @@
         ["2026-12-11T20:45Z", 302.91],
         ["2026-12-11T21:00Z", 302.9],
         ["2026-12-11T21:15Z", 303.58],
-        ["2026-12-11T21:33Z", 303.38]
+        ["2026-12-11T21:30Z", 302.9],
+        ["2026-12-11T21:45Z", 303.25],
+        ["2026-12-11T22:00Z", 304.05],
+        ["2026-12-11T22:15Z", 303.5],
+        ["2026-12-11T22:30Z", 303.56]
       ]
     },
     {
@@ -5829,7 +5876,9 @@
         ["2026-12-11T20:45Z", 429.19],
         ["2026-12-11T21:00Z", 429.4],
         ["2026-12-11T21:15Z", 429.55],
-        ["2026-12-11T21:31Z", 429.4]
+        ["2026-12-11T21:30Z", 429.4],
+        ["2026-12-11T21:45Z", 429.57],
+        ["2026-12-11T22:00Z", 429.11]
       ]
     },
     {
@@ -6373,7 +6422,11 @@
         ["2026-12-11T20:45Z", 1374.61],
         ["2026-12-11T21:00Z", 1377.0],
         ["2026-12-11T21:15Z", 1377.93],
-        ["2026-12-11T21:30Z", 1377.99]
+        ["2026-12-11T21:30Z", 1375.83],
+        ["2026-12-11T21:45Z", 1375.88],
+        ["2026-12-11T22:00Z", 1375.0],
+        ["2026-12-11T22:15Z", 1376.0],
+        ["2026-12-11T22:36Z", 1376.8]
       ]
     },
     {
@@ -6927,7 +6980,12 @@
         ["2026-12-11T20:45Z", 350.87],
         ["2026-12-11T21:00Z", 350.62],
         ["2026-12-11T21:15Z", 351.27],
-        ["2026-12-11T21:30Z", 351.14]
+        ["2026-12-11T21:30Z", 351.71],
+        ["2026-12-11T21:45Z", 351.39],
+        ["2026-12-11T22:00Z", 350.39],
+        ["2026-12-11T22:15Z", 350.0],
+        ["2026-12-11T22:30Z", 349.6],
+        ["2026-12-11T22:46Z", 349.74]
       ]
     },
     {
@@ -10092,7 +10150,12 @@
         ["2026-12-11T20:45Z", 121.72],
         ["2026-12-11T21:00Z", 121.27],
         ["2026-12-11T21:15Z", 121.31],
-        ["2026-12-11T21:30Z", 121.52]
+        ["2026-12-11T21:30Z", 121.47],
+        ["2026-12-11T21:45Z", 121.43],
+        ["2026-12-11T22:00Z", 121.3],
+        ["2026-12-11T22:15Z", 121.5],
+        ["2026-12-11T22:30Z", 121.15],
+        ["2026-12-11T22:45Z", 121.15]
       ]
     },
     {
@@ -10647,7 +10710,11 @@
         ["2026-12-11T20:45Z", 419.9],
         ["2026-12-11T21:00Z", 420.49],
         ["2026-12-11T21:15Z", 420.04],
-        ["2026-12-11T21:30Z", 420.0]
+        ["2026-12-11T21:30Z", 419.95],
+        ["2026-12-11T21:45Z", 420.3],
+        ["2026-12-11T22:00Z", 420.75],
+        ["2026-12-11T22:15Z", 420.83],
+        ["2026-12-11T22:30Z", 420.99]
       ]
     },
     {
@@ -11202,7 +11269,12 @@
         ["2026-12-11T20:45Z", 756.48],
         ["2026-12-11T21:00Z", 758.89],
         ["2026-12-11T21:15Z", 760.0],
-        ["2026-12-11T21:30Z", 760.25]
+        ["2026-12-11T21:30Z", 759.8],
+        ["2026-12-11T21:45Z", 760.0],
+        ["2026-12-11T22:00Z", 760.0],
+        ["2026-12-11T22:15Z", 759.97],
+        ["2026-12-11T22:30Z", 760.09],
+        ["2026-12-11T22:45Z", 760.09]
       ]
     },
     {
@@ -11752,7 +11824,12 @@
         ["2026-12-11T20:45Z", 97.2],
         ["2026-12-11T21:00Z", 97.6],
         ["2026-12-11T21:15Z", 97.65],
-        ["2026-12-11T21:30Z", 97.61]
+        ["2026-12-11T21:30Z", 97.44],
+        ["2026-12-11T21:45Z", 97.9],
+        ["2026-12-11T22:00Z", 98.14],
+        ["2026-12-11T22:15Z", 98.11],
+        ["2026-12-11T22:30Z", 98.04],
+        ["2026-12-11T22:45Z", 98.18]
       ]
     },
     {
@@ -12306,7 +12383,12 @@
         ["2026-12-11T20:45Z", 54.63],
         ["2026-12-11T21:00Z", 54.74],
         ["2026-12-11T21:15Z", 54.65],
-        ["2026-12-11T21:30Z", 54.6]
+        ["2026-12-11T21:30Z", 54.46],
+        ["2026-12-11T21:45Z", 54.56],
+        ["2026-12-11T22:00Z", 54.61],
+        ["2026-12-11T22:15Z", 54.53],
+        ["2026-12-11T22:30Z", 54.52],
+        ["2026-12-11T22:45Z", 54.59]
       ]
     },
     {
@@ -12858,7 +12940,12 @@
         ["2026-12-11T20:45Z", 61.88],
         ["2026-12-11T21:00Z", 62.02],
         ["2026-12-11T21:15Z", 62.09],
-        ["2026-12-11T21:30Z", 62.06]
+        ["2026-12-11T21:30Z", 61.99],
+        ["2026-12-11T21:45Z", 62.12],
+        ["2026-12-11T22:00Z", 62.0],
+        ["2026-12-11T22:15Z", 62.09],
+        ["2026-12-11T22:30Z", 62.11],
+        ["2026-12-11T22:45Z", 62.12]
       ]
     },
     {
@@ -13365,7 +13452,9 @@
         ["2026-12-11T20:45Z", 47.93],
         ["2026-12-11T21:00Z", 47.93],
         ["2026-12-11T21:15Z", 47.97],
-        ["2026-12-11T21:31Z", 47.96]
+        ["2026-12-11T21:30Z", 47.92],
+        ["2026-12-11T21:45Z", 47.94],
+        ["2026-12-11T22:00Z", 47.98]
       ]
     },
     {
@@ -13861,7 +13950,9 @@
         ["2026-12-11T20:30Z", 26.6],
         ["2026-12-11T20:45Z", 26.38],
         ["2026-12-11T21:00Z", 26.41],
-        ["2026-12-11T21:15Z", 26.41]
+        ["2026-12-11T21:15Z", 26.41],
+        ["2026-12-11T21:30Z", 26.38],
+        ["2026-12-11T22:00Z", 26.27]
       ]
     },
     {
@@ -14386,7 +14477,13 @@
         ["2026-12-11T20:15Z", 22.6],
         ["2026-12-11T20:30Z", 22.61],
         ["2026-12-11T20:45Z", 22.5],
-        ["2026-12-11T21:00Z", 22.53]
+        ["2026-12-11T21:00Z", 22.53],
+        ["2026-12-11T21:15Z", 22.53],
+        ["2026-12-11T21:30Z", 22.52],
+        ["2026-12-11T21:45Z", 22.51],
+        ["2026-12-11T22:00Z", 22.53],
+        ["2026-12-11T22:30Z", 22.51],
+        ["2026-12-11T22:46Z", 22.51]
       ]
     },
     {
@@ -15706,6 +15803,146 @@
   ],
   "news": [
     {
+      "company": "Broadcom",
+      "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMURfcHVOYzVaUDVVeE01RTg4Ykxsd3A4MnNVRHFINHhjaEVObDVrekdIT2FJN2FQX3NRekpFbm1FY1AzdXhRcmpYVjBFakhLbi1LX3VxWEVhc0NGTGZyQk9ra3d5SWZOX2RPMjRsUjRPbGNzRU5jM2swOGNLN3JDVkNwRUFqekptM2NOY09KX2RoN2ZtZVVGeG1YdnVJMjRyLXpkd2RNZ2R5MUN2eHEtdUg0ZkZ5NDNqekMwSWxvUnRGN2Rud3d5TWFYOG0xemxGQmNtSUU4TEhfZ2VOYUF5SDR2Z1NEc1FEWWpWNTRJYXd2Q0g5Y3o3MWVR?oc=5",
+      "time": "11.12.2026 23:30",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Broadcom: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
+      "source": "The Motley Fool",
+      "ts": 1797028202
+    },
+    {
+      "company": "Broadcom",
+      "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVEFackR6cGlraHJNVDVaMEFKaU1ESXJaS1NFRG5ZcDhuR00waDFURFk0cDd1YnA0T0k3TG5vT0VMRVVfUW1oVkx6LVh2RzROWGZPN3hpRlFiZGF2TVEzVzNPYUVOd01tMng0cXRwYWdXX1owODZYaWN6QktzbS1VWk16bHNueHJoeHRaQU9DcXZBLWVwYjZvLXFYOFZVWmRFZmt0MEZFNDBCV0RIb1BNcEJsbjI0QkpPU1dFZUFXbmtqMVNXN2dSTVZoUGF4Y1hjVTZ0YmtmaVhPZTYwX015b1ltcktVZnUzSW4tVDBVZ1dTbEVqdEJtYw?oc=5",
+      "time": "11.12.2026 23:25",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Broadcom: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "The Globe and Mail",
+      "ts": 1797027954
+    },
+    {
+      "company": "Apple",
+      "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+      "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359",
+      "time": "11.12.2026 23:17",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Apple: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "CryptoProwl",
+      "ts": 1797027420
+    },
+    {
+      "company": "Anthropic",
+      "title": "CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing “Project Delays”",
+      "url": "https://www.tikr.com/blog/coreweave-sinks-7-as-wells-fargo-warns-neocloud-credit-risk-is-causing-project-delays?ref=yahoofinance&tlnk=yf-261211-qq357575",
+      "time": "11.12.2026 23:15",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Anthropic: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "TIKR",
+      "ts": 1797027354
+    },
+    {
+      "company": "Apple",
+      "title": "Remote Clark County Customer Support Worker Files Federal Disability Discrimination Lawsuit Against Apple in Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUEhEbkc0VDd0Zlc3TVJkRTlYUlpyUERncTdiTUpDRHRXNS1RUlNsX1hkRk1nUVBGZ0p4NFMyXzVqNWZZU2RLclNDVy02YjNuV1hzNURLYjh6UDU4bWlDRldRTjh1MzBvSWZyZUVySU9HUEQ3YjdYWWtXNDdrZE5VbmtOTVE1a2daaGVIVzNRRmJkSkRreFk1d19EWTlnaWgzSnhsNGJVbHl6bnk5TUswUGJBYWREM0JxM1oxN1h3RzNndW1xTWhWS245Y0NYaHEwV3lIamgzQ016WVdaeFFsXy1HTWZjQXpzUWtF?oc=5",
+      "time": "11.12.2026 23:12",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Apple: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Nevada Globe",
+      "ts": 1797027121
+    },
+    {
+      "company": "JPMorgan",
+      "title": "HIMS Stock Drops 13% This Week On Price Target Cuts: JPMorgan Says It Favors Internet Companies With ‘Strong Fundamental Execution’",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOFNUTU5XcVNCSXpDLTA4VDZTbUtDeXlac0NoYjRZeG9XTy1uV1l5VE84Y3ppUzhOQTMtREJqNS1Yak1veXMtci1odk9VSFpRYVBVeHF2YWp3SUdNaVhvLWxXZ0VWRTRHNnU1WmxYQXdrdl8zTm9mN0tUeDBjNjkydndiQ3JOZDlqNDRlQjlKa25kSEJGNFN5VE1kcklGNk5raXlSb19FUGVLMzFXOFpaSzE4SkJ1NDFpQXJyLUgzaGdoT1JSNXg0TjRWc3Fmbmg1NzRkZXFLMl9mUEExcFY4NENHNkdaaDFmdGFKbXBLLXFPY0ZKLVFvSlo5MG9wN0Q4R3h2NkVYcnRETkNWaU45MDNNc3A3bjg?oc=5",
+      "time": "11.12.2026 23:11",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie JPMorgan: analytici zhoršují hodnocení, což může zvýšit prodejní tlak.",
+      "source": "TradingView",
+      "ts": 1797027065
+    },
+    {
+      "company": "Micron Technology",
+      "title": "Barclays’ $288 Target Says Sandisk’s Selloff Went Too Far",
+      "url": "https://www.tikr.com/blog/barclays-288-target-says-sandisks-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261211-pxmc7j9f",
+      "time": "11.12.2026 23:10",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Micron Technology: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "TIKR",
+      "ts": 1797027014
+    },
+    {
+      "company": "Tesla",
+      "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/",
+      "time": "11.12.2026 23:03",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Tesla: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "Motley Fool",
+      "ts": 1797026595
+    },
+    {
+      "company": "Micron Technology",
+      "title": "Micron Shares Jump 6.6% on Automotive Chip Shipments and Unlocked Buyback Program",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83NEpFd1JXZXhFMkdJb1k0dGI4LTJLWl9vbmluMnhJbEpyRExGM3g4cThmcGFkeFliNDJkWlIyTUVCR3JMUDVUYmxzR0pVQ3RBTkpqM3Z0YlhmQXdrRnZycUlB?oc=5",
+      "time": "11.12.2026 22:47",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Micron Technology: zpětný odkup akcií nebo vyšší dividenda zvyšují hodnotu pro akcionáře.",
+      "source": "재경일보",
+      "ts": 1797025620
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft, Valve win dismissal of price-fixing lawsuit",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNemxST1FpU25XUlhFRVZzZnQ1M051WTRVdkdXYXFWV0NoemxvUTNWQnl0QlN4aHRSSk9wZ2dJbWUxYkp2YkdOSkYyMkVzQmp1RWdHZU91ZkZtbVRxVG94anNqV19VMG5SckRJQUQtTGM2Vnc3V1U2N3prWmM3SmNaeU9saXJ1VE1JLVhIM0ZMUUM0dmtKT3Y0S1BhWm1KTUtKRFhOSg?oc=5",
+      "time": "11.12.2026 22:43",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Microsoft: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "The Seattle Times",
+      "ts": 1797025401
+    },
+    {
+      "company": "Tesla",
+      "title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
+      "time": "11.12.2026 22:38",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Tesla: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Forbes",
+      "ts": 1797025080
+    },
+    {
+      "company": "Amazon",
+      "title": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+      "url": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x",
+      "time": "11.12.2026 22:35",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Amazon: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "TIKR",
+      "ts": 1797024939
+    },
+    {
+      "company": "Anthropic",
+      "title": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/?src=A00220&yptr=yahoo",
+      "time": "11.12.2026 22:32",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Anthropic: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "Investor's Business Daily",
+      "ts": 1797024770
+    },
+    {
+      "company": "Netflix",
+      "title": "Watch Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNVBDTVBJR3BvX3hKU0pUaGFwWkowWWZDVTBOdU4zdDE5dW1LdGZaOWZpOFFLUjFacHZOX0VqQkdFV2E5UU5XNHRMT3hpR2tmYTI1WnpHQ0RVSHdqZEVVdjVEaXY5R0d4QWZKdUdrWUdranlQVWs4ZEtrc0FTVmkyMTE4blFyN3ZjSzRldVNGUGFzamJ5TURVS0R2MloxajlBbnZhdGtPaVhMQQ?oc=5",
+      "time": "11.12.2026 22:29",
+      "direction": "up",
+      "impact": "Může vést k nárůstu ceny akcie Netflix: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
+      "source": "Bloomberg",
+      "ts": 1797024589
+    },
+    {
       "company": "NVIDIA",
       "title": "Nvidia is giving newer hires extra stock after its shares plunged",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3I5dlpNWnp0bDZwdW9SekxSQlVhY1ZnejJfNk9rSUZFSkxoNmxGYW56cFpJYVYwbVFWcVFSS3NnOVlGR0FJbFpyUEZoZENmVlZuWEh6VV9PUmw3QnF2ZndZbGZCVWdESHBuU0RUQ3FVbG5xY2FicUVpQTZDQmZqMlFkNnFRMUV6bnFaMmtvaHFXMFRVNi0yUk1WUQ?oc=5",
@@ -15714,6 +15951,16 @@
       "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Business Insider",
       "ts": 1797024540
+    },
+    {
+      "company": "Alphabet",
+      "title": "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNzQ4TThRODlodFVSMjVBLW9zbXRtWTFCQlJuM3dVT3JBWjZtRF9YVHhuN2FqVUtObDNwMWN3eGxlNEdGWVREaVJCNEFLdE1TaktwYnhtRWtsNUpnQ1NSTFhHSlVxVG9NZGhuMi1hUnpvZml4ZXdEN19oWTgzWTlwTlpPWXdxVS11NlhYbjJlbG1VSVduUXJhR2NyRFJMTzVhMVR0RHNyVkJnMUszN1lHUklMVE0wbVJ6WXhLRVp2dmlVN0VXRG1sdjVSNE1remR5YWwtOWlrQlh3RTVjaHlPY3JLYmE?oc=5",
+      "time": "11.12.2026 22:27",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "Morningstar",
+      "ts": 1797024420
     },
     {
       "company": "Netflix",
@@ -15734,36 +15981,6 @@
       "impact": "Může vést k nárůstu ceny akcie JPMorgan: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "TipRanks",
       "ts": 1797023794
-    },
-    {
-      "company": "Netflix",
-      "title": "What Netflix’s Multi-Billion Dollar World Cup Deal Means For U.S. Soccer Fans",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0l3RjNNR3l3MnRnNW4zWXhfR0xaMktBZXBwcktsVFdacnFxMXRRbUk2d2hNdW0wdXlybG03OE1pa2ZyNjBCNlMtcDY1NUpvNlMzU3VhWUNoTGNCVzhjZnBuYTZJaHF0empmcXdoVzQ4c3NqUE1heENQSjRXZGNBQlg5ZVFMUlJhTGZIN1pEZE82VTFWZFJBN1dPSjZySkJiQ0FwLWZrRl9wdWJubWlOemRNS1NnYURsdU80?oc=5",
-      "time": "11.12.2026 22:15",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Netflix: nový kontrakt nebo partnerství může zvýšit budoucí tržby.",
-      "source": "Forbes",
-      "ts": 1797023723
-    },
-    {
-      "company": "Tesla",
-      "title": "Watch Tesla Merger Deal Made No Sense for SpaceX: Chanos",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNVBNQ0JVMkFvTkNobWRFTWVBeWtlQ29jNnFKeDhKV0xJcnI4aWRvbnY3NTVmSjFSaGl3Qy1mcGhybEZlLXhRWF9aRWNic25fdE9JejBWa0t3d3h1MVdkUXdEbUxFbk5vWHZDUUk2bGVZSU15eDByTWI4cURFbm1fLWlGbExDTUJMemN1SXJ5Mk9UT25PUGhEdGtBdTlRdnFGbEZPcHlkaw?oc=5",
-      "time": "11.12.2026 22:13",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Bloomberg.com",
-      "ts": 1797023595
-    },
-    {
-      "company": "JPMorgan",
-      "title": "JPMorgan Downgrades UPS Ahead of 2028 Talks",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUFtS19zRzhfQUI1cE5nckJLVW1Fdm5sZDlyUUotT3otdkszdTlWbjVDU3MwbElCSG1jWVJIaFF5c0M1emdsWEU5ZktkRFVnSWdMYUVMRk92Z3JSdlhDcUFXN25rNEFLc1lDQmpITmlMdzN6MjJtbHRNQVlFOFlnVS1LaEVkem1sMHJ4R3Y1SVVRdw?oc=5",
-      "time": "11.12.2026 21:54",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie JPMorgan: analytici zhoršují hodnocení, což může zvýšit prodejní tlak.",
-      "source": "Briefs Finance",
-      "ts": 1797022440
     },
     {
       "company": "NVIDIA",
@@ -15796,34 +16013,14 @@
       "ts": 1797020006
     },
     {
-      "company": "Tesla",
+      "company": "SpaceX",
       "title": "Tesla-SpaceX Merger Talks Are Over—for Now",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFVBbnkzM3pNeGlON1pzVnNmWG9scUdhQnVuOTZHNUZZLXQwSloteV9iUE10N2hvZjhFdHJfbTFUWS1MZzZZbVdMQnl4UkxYTG5wUEtlUEV0ZHRsZU1ONEhtTFh1SkFXRGgzb3A5S092S0JCTDlWUGRzdlRSNk9MTm03QTdRV1R4UlE?oc=5",
       "time": "11.12.2026 21:10",
       "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Autoweek",
       "ts": 1797019800
-    },
-    {
-      "company": "Micron Technology",
-      "title": "Micron Technology Jumps 5.9% After Citigroup Maintains Buy",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWFZVVzlJdUpwWnkyQ2JSUm5PZzhOSW80c1kwVzFvRlVpSHV5YjNPZ0R3UjZXT3loaGhqNHZxMXhMLXVfdEhxVFJTZ2pJRTNTWVdEcUw2NklsdGVIWWRXSmlhR3RoTGp3RTFUMnl2UzFMYkEwRjFFdm0yczJTWkhjQkFtanJOWEJYTGdwcWhETmPSAZABQVVfeXFMT1hWVVc5SXVKcFp5MkNiUlJuT2c4TklvNHNZMFcxb0ZVaUh1eWIzT2dEd1I2V095aGhoajR2cTF4TC11X3RIcVRSU2dqSUUzU1lXRHFMNjZJbHRlSFlkV0ppYUd0aExqd0UxVDJ5dlMxTGJBMEYxRXZtMnMyU1pIY0JBbWpyTlhCWExncHFoRE5j?oc=5",
-      "time": "11.12.2026 21:09",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Micron Technology: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "AlphaStreet",
-      "ts": 1797019794
-    },
-    {
-      "company": "Broadcom",
-      "title": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year”",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVFE3d19FRnppMDRqNUVMNENTUENEa2U5WkpHT3ZuT3JUdHNac2VrZ1EzODZTbFlFLTFEYmFibUhzQkZidG9lY1k2VFpkamJia3dkLVNURXI2YTRTUTNKaV93T0RWNXNPSDJLa09ORUZCb1FZT3VpWndYZ3lSay10Q0FPWDNWSWtvVk5aMGVzVER5WXcteE9DQTBoZDcydm9hUndhb0oyOENSNzU5dHdQSllDWVRoS0g5cUZKUzNSTXNCOWJ2N1BHNjUzeDg4djBrVzhfa3VvdnVOZ1lFVDNTeXc2UQ?oc=5",
-      "time": "11.12.2026 21:03",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Broadcom: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "TIKR.com",
-      "ts": 1797019390
     },
     {
       "company": "ASML",
@@ -15846,6 +16043,16 @@
       "ts": 1797019331
     },
     {
+      "company": "SpaceX",
+      "title": "Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.",
+      "url": "https://www.fool.com/investing/2026/12/11/tesla-just-gave-back-its-entire-merger-run-up-but-70-to-85-of-its-valuation-is-still-at-risk/",
+      "time": "11.12.2026 20:53",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "Motley Fool",
+      "ts": 1797018814
+    },
+    {
       "company": "Shell",
       "title": "Delta Soars 7% as Oil Falls to Four-Month Lows on Easing Middle East Tensions",
       "url": "https://www.tikr.com/blog/delta-soars-7-as-oil-falls-to-four-month-lows-on-easing-middle-east-tensions?ref=yahoofinance&tlnk=yf-261211-m32hmp6m",
@@ -15856,44 +16063,14 @@
       "ts": 1797018780
     },
     {
-      "company": "Amazon",
+      "company": "Alphabet",
       "title": "Meta Soars 5% on JPMorgan’s Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
       "url": "https://www.tikr.com/blog/meta-soars-5-on-jpmorgans-top-2027-pick-analyst-expects-2027-to-mark-peak-burn?ref=yahoofinance&tlnk=yf-261211-qq7fmrh2",
       "time": "11.12.2026 20:46",
       "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Amazon: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "TIKR",
-      "ts": 1797018384
-    },
-    {
-      "company": "Alphabet",
-      "title": "Broadcom Soars 9% in Chip Rebound as Analyst Eyes Mystery Customer: “Perhaps the Fifth Is xAI”",
-      "url": "https://www.tikr.com/blog/broadcom-soars-9-in-chip-rebound-as-analyst-eyes-mystery-customer-perhaps-the-fifth-is-xai?ref=yahoofinance&tlnk=yf-261211-gmxqw97v",
-      "time": "11.12.2026 20:40",
-      "direction": "up",
       "impact": "Může vést k nárůstu ceny akcie Alphabet: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
       "source": "TIKR",
-      "ts": 1797018037
-    },
-    {
-      "company": "Anthropic",
-      "title": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRE1FZDJVQW5STno3RklkMl9PaVpGUDU1Ul9YYWRXUkpkd2VlTXFIOVE5ZDU2WkVubXpZRzE4VlhfOUgtN1dTR0RQNVFPa3VhRHFsZVRZeFdjcTlRZE5GN2E4bzZTdk1Qc1ZlV0pkR3dyaTB5aGxHSjB0dVI0c3FibzloVUhnQjczZWpxX2ZYa19KNnpySE1qRW5tM29LQXpXWWxDZVhnZWs?oc=5",
-      "time": "11.12.2026 20:31",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Anthropic: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Newsweek",
-      "ts": 1797017460
-    },
-    {
-      "company": "Micron Technology",
-      "title": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
-      "url": "https://www.investors.com/research/earnings-preview/micron-stock-earnings-oracle-earnings-nike-earnings/?src=A00220&yptr=yahoo",
-      "time": "11.12.2026 20:18",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Micron Technology: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "Investor's Business Daily",
-      "ts": 1797016734
+      "ts": 1797018384
     },
     {
       "company": "Intel",
@@ -15916,16 +16093,6 @@
       "ts": 1797014862
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1VVdXBRZHJXa1Z3Y1RqSmRiMEE0S1VQQkVaTDh3VFdJY2dkRGt4OS1BLW9kV1lOTEllWTdPMlNObHh5ODJqQVZCbFBoQVBUUDVtU3RrTERuUkZFLUs0bXRhUm0xMFRmUXVhSDVKdUxNaUJXLVpTdVdqYVdNa1haZjEwdkV0eXI4YkxDVnh0b1JNRzNLRWRkTlRKMnBEdGRWYWhQWU1R?oc=5",
-      "time": "11.12.2026 18:47",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Microsoft: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Bloomberg Law News",
-      "ts": 1797011220
-    },
-    {
       "company": "TSMC",
       "title": "TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-03-173223926.html",
@@ -15934,16 +16101,6 @@
       "impact": "Může vést k nárůstu ceny akcie TSMC: silnější výsledky nebo vyšší výhled zvyšují očekávání budoucích zisků.",
       "source": "GuruFocus.com",
       "ts": 1797010343
-    },
-    {
-      "company": "Apple",
-      "title": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",
-      "url": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD",
-      "time": "11.12.2026 18:30",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Apple: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "Stocktwits",
-      "ts": 1797010250
     },
     {
       "company": "Berkshire Hathaway",
@@ -15987,13 +16144,13 @@
     },
     {
       "company": "Meta",
-      "title": "Meta Share Price Jumps Nearly 5%: Why Is The 'Magnificent-Seven’ Stock Rallying Today?",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWkJ2Z284OWU3MWFWbVNMRmxyZHJ0am1ZdXd3dE5iRVMzdVNhdU1tSTF6clUtVTZ4WHpVdFlBMUhYOWR1ZjFMRmVSd05PUmZfaVV2N0ZwenROeXlzVW1yM2R3VC1xdGI3UE5sS3kxTUdweWFVMHNxay15SUlXamZLcnFPTW9lTGxmUkk2ektlS1Fnam9PcFl6M2x5Ui00OTA4c3czcUVhUFpXSnlQaS0zNnp4c3VYWXdHWE5aX05KQ202SHfSAcsBQVVfeXFMT1I0UTlZTGZkWkpHQ2h2VEJqUFhLY3JRRm8zM0JPQmRuNzNqQVdKdzJUTU5FczVKTEZrdzhMaXFzcjlnR0F3NEx4Snk1eTM2X1JwT3R2SHdPSUVVR053YXIxVFpCSS1Obkc5MC1SdkNSeGprVE9oX3I2TzZhMjhQdlI0eVZYTXhjdkRmeHA1TUVwVFFEaTBlQ1ZNNFl0Z0VlWGlISEo0SzQtdmRtMUJvdC1SVk94andtQ0VVNDZ5SFE4RzJWOUx0ZmgxMkk?oc=5",
-      "time": "11.12.2026 17:31",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Meta: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "NDTV Profit",
-      "ts": 1797006674
+      "title": "Why Is Meta Stock Up Today? Shares Jump 5.43% to $684.60 as Tech Rebounds After Thursday's Sell-Off",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUFVX19aMllLdVNGVVFKZWtuTEQ0TS1ZYWlsNnFKWFhzdEhSQzk3Q3pxV05neEJQcjNhTGJGZWx6dlhQOVc3S3poUVZlTVctME83a1ZXQl9jT3BKYWhGVTZHWnZGbS1rd2Q1dVZZZ216Y3hpSTVDZjlZNjUtOUVjeXA2RUdDZUZsSzBnMEs0ZmRnMXlhWkdmNFV2cFBZNTBCcXk3a1E5NGFXQThwY29jZg?oc=5",
+      "time": "11.12.2026 17:33",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie Meta: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Around Prague",
+      "ts": 1797006789
     },
     {
       "company": "Intel",
@@ -16006,16 +16163,6 @@
       "ts": 1797003781
     },
     {
-      "company": "SpaceX",
-      "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGc3WXVaaXhEeUhtaW91aVlNdGZyeXR2ZkpseTFMcW5ybmRiaXZZUG16blZtNmhYRHZ2T0Q5dVZNaWVUR19hbFptQmYwT3pTLUgtRjRCUnJTQlJMekhucnRLRFpvYXVXX2tsNUJxNlhtejY5RmdNRWR6LUxYdzB0Q1NlMlpKUE1Ma1c1QUJDVURBZWUtRHROWE1R?oc=5",
-      "time": "11.12.2026 16:35",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie SpaceX: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Investor's Business Daily",
-      "ts": 1797003300
-    },
-    {
       "company": "Shell",
       "title": "Equinor Sinks 7% as Oil Falls to Lowest Since August on Iran Peace Hopes",
       "url": "https://www.tikr.com/blog/equinor-sinks-7-as-oil-falls-to-lowest-since-august-on-iran-peace-hopes?ref=yahoofinance&tlnk=yf-261211-38g596f8",
@@ -16024,26 +16171,6 @@
       "impact": "Může vést k poklesu ceny akcie Shell: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "TIKR",
       "ts": 1797002774
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic Sued over Building Its Empire on “Piracy”; Amodei Named Time’s Person of the Year",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd0ZmRVV1UWlWZFMxXzRZLWlhU01BMlpibkZwVHpFX2dWZllGT0d2ZVhkNkJySVhLY3dvNU9Qa2ZURlBpa2tEUC05T1hQMmowUFlfMk5SWjV1N3hwR1M2NDB3RkNnSkJGVEZPOGhoUmtRVW5xTko4R256NWVVbnhqVWNDMGJEbHItc3RwUHBYU0FaUXNlMm5Gci10UXNZVGVoV04yaExuSEZtVFFaVUdxQ0x2LVlMMU5CM3N5dFFQS2VQZERMRlpNTnpYNHVPNW9IUUNn?oc=5",
-      "time": "11.12.2026 16:13",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Anthropic: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Democracy Now!",
-      "ts": 1797002033
-    },
-    {
-      "company": "SpaceX",
-      "title": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTnFtRURONUVNaUJTdDlIQThrZ282SmFFT19fN2RmdTVCLU45UUdYNXhmbmU4UTlwUDVTVWFCeVJ1MjVaMTZNb1BLLTc1YW5sT3JCRi1VQ0x2ckJnNE9FRmdISlRKV3RjRHA3VjVtY01ncklvX1Zma1U2aFJoYU53OFhoeTloZ21rS2VxeUFhQklrVElSUVg1UElTYTQ?oc=5",
-      "time": "11.12.2026 16:04",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Yahoo Finance",
-      "ts": 1797001466
     },
     {
       "company": "LVMH",
@@ -16066,16 +16193,6 @@
       "ts": 1796998260
     },
     {
-      "company": "Broadcom",
-      "title": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2FBWU9MaDRoeGlZSHFpQzRsOWpJLVBTMjdqVEMwTndCT3RxQmVrT2gydUtwWlRMeGw2cndIcHlKYUlkLVNxdk9yemdSSE9mYUo4RDFoYlJ0QWh1VXBBNEJzTEVFQTZKc2pLVEI5Q001T2NWQlByRUFOQkJPMm1iNTZGR1hQWlE?oc=5",
-      "time": "11.12.2026 14:59",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Broadcom: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "CNBC",
-      "ts": 1796997599
-    },
-    {
       "company": "UniCredit",
       "title": "UniCredit's Voting Stake in Commerzbank Tops 50%, Seizing Initiative for Merger",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oUmhGeWtsaDZIQVRTZGRUanhtQlE0OW55cFhuQlJlX2F1eHlKYzJac0lmUmJBWXhxRlVmSmIxRUFRMzZiUU9GSDlSQjlQWElEWVkzcXFWZG9WOUthSVZsaFhVUDY4YmlnNEMxa3BZRjJEeTFGR2c?oc=5",
@@ -16094,16 +16211,6 @@
       "impact": "Může vést k nárůstu ceny akcie Visa: analytici zlepšují hodnocení, což často přitáhne nové kupce.",
       "source": "ad-hoc-news.de",
       "ts": 1796994554
-    },
-    {
-      "company": "AMD",
-      "title": "Why Nvidia, AMD, Intel stocks are rising premarket after Thursday’s steep sell-off",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGlTNGVpNlNlRjR2djRzTnI3VW95OWNFc2dZWER1bGlad2Q3c2xadWxiNjhRdWsyUzJCWUYya0tWWGVmSFpOOUlEQ3hJejlvUjR3V0VCZ2U5V0JscGFiNjVvc0ZPUXRzbnBsZHo2X0pHRlNXdC1qb0wwRU81blA3aUNXcnNHeHVhd0lQdFljVkJqNjFKZnlZ?oc=5",
-      "time": "11.12.2026 13:55",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie AMD: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "Invezz",
-      "ts": 1796993730
     },
     {
       "company": "AstraZeneca",
@@ -16136,16 +16243,6 @@
       "ts": 1796986862
     },
     {
-      "company": "Alphabet",
-      "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
-      "time": "11.12.2026 10:36",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie Alphabet: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
-      "source": "Press Gazette",
-      "ts": 1796981775
-    },
-    {
       "company": "ASML",
       "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
       "url": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?siteid=yhoof2&yptr=yahoo",
@@ -16164,6 +16261,16 @@
       "impact": "Dopad na cenu akcie AT&T je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Stocktwits",
       "ts": 1796962675
+    },
+    {
+      "company": "AMD",
+      "title": "AMD stock fell harder than Nvidia in Thursday's chip selloff",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzExOE5kX09HZzVBeFlnU25wWGlqbEQ0NDVfalRCTUdaUkFjV3ZnN2M1MURGdmtGY1VaeTduekx4UmdXV0x4LVlLVV9qZmx4bnBlOWlmZDJJY2QzQXktWEluYjFOSEJlZ2g5WFFKXzR4YkZ6MmFPYTZKbGhRLUxXYzBxZnF4ZS1ZWk03eW95M18?oc=5",
+      "time": "11.12.2026 03:14",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie AMD: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "Startup Fortune",
+      "ts": 1796955298
     },
     {
       "company": "AT&T",
@@ -16194,16 +16301,6 @@
       "impact": "Dopad na cenu akcie Eli Lilly je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Endpoints News",
       "ts": 1796928360
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Stock Climbs Near Record High as iPhone Maker Holds $5 Trillion Crown While Nvidia Battles CEO Scandal",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BWVhBaGdUTF9HV1Y4ZmFGbnlrcEtNNmNZOXBEc1FVNlNkVmtwMF9sZHI4enA3c3E1cXJtaWhrVFdXQjhubHkyeDE0ejNkRWRQNGViQXFKMDF2c1NVNy1seEw4Mk5IMGttRVdjYVFOZ1MxRTZoRTg5NjdtaGU?oc=5",
-      "time": "10.12.2026 19:39",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Apple: prudký růst ukazuje na silný zájem investorů, po rychlém růstu ale může přijít i stahování zisků.",
-      "source": "International Business Times Australia",
-      "ts": 1796927940
     },
     {
       "company": "TotalEnergies",
@@ -18137,7 +18234,7 @@
       ["2026-12-08", 22.431],
       ["2026-12-09", 22.5223],
       ["2026-12-10", 22.436],
-      ["2026-12-11", 22.6951]
+      ["2026-12-11", 22.683]
     ],
     "EUR": [
       ["2025-12-11", 24.2316],
@@ -18399,7 +18496,7 @@
       ["2026-12-08", 24.3937],
       ["2026-12-09", 24.4719],
       ["2026-12-10", 24.4325],
-      ["2026-12-11", 24.4776]
+      ["2026-12-11", 24.461]
     ],
     "GBP": [
       ["2025-12-11", 27.7259],
@@ -18661,7 +18758,7 @@
       ["2026-12-08", 29.1656],
       ["2026-12-09", 29.2974],
       ["2026-12-10", 29.2777],
-      ["2026-12-11", 29.3091]
+      ["2026-12-11", 29.319]
     ],
     "JPY": [
       ["2025-12-11", 0.13293],
