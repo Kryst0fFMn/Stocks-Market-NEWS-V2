@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:02:44.839942+00:00",
+  "updated_at": "2026-12-12T11:09:20.357341+00:00",
   "stocks": [
     {
       "name": "Microsoft",
@@ -15959,6 +15959,56 @@
   ],
   "news": [
     {
+      "company": "UniCredit",
+      "title": "Commerzbank stock: UniCredit voting rights exceed 50 percent",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmZ6M0xGU2p0MHFjNTI4dFpNWkVNMWRpNnRLYm9vRHdWVlhEVFY0aDFKNWZEc1Vkaks3VXMzOGFOeU44MXp4ZlQ4eGNhWXRYVXpBMkNyVTBSR3R6TTFtaXUtd1QwVENDbjNLa2g1clBieXpsZXEwX2dJOTExdW42ck5lNWhrV1F4NU1FWWlxZ0tlOUtPbk91TXp4dmoya3g3TzdxbzFDeXEtZFlBZzFQNUFFaVhmRlNKTE91VHNaYw?oc=5",
+      "time": "12.12.2026 11:49",
+      "direction": "neutral",
+      "impact": "Dopad na cenu akcie UniCredit nelze z titulku spolehlivě určit; otevři původní zprávu.",
+      "source": "ad-hoc-news.de",
+      "ts": 1797072573
+    },
+    {
+      "company": "LVMH",
+      "title": "LVMH stock: Exane BNP Paribas cuts target to EUR 460",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUFENlVvN2Q1RFZIeVZUSWNEdDd2dUFWRVdCMG1TdGdyS01vT3UzQ2I1X0RweEZpQmZpU0FYaENkRUM0WEhNbjE4TEdNZ1B1OG9iMGcxQVB1YmxZXzdTTHB1aUl0VGlwRm9KYmJNcVJZeGhUWHRVNGFkX0tqQldxTVhUWmZOaklNd01tVXpTVm1QUmhUVWFJZFdpOEFPY0laREFXdm1qMldnTWdjS1F6WWVjQm0?oc=5",
+      "time": "12.12.2026 11:36",
+      "direction": "neutral",
+      "impact": "Dopad na cenu akcie LVMH nelze z titulku spolehlivě určit; otevři původní zprávu.",
+      "source": "ad-hoc-news.de",
+      "ts": 1797071813
+    },
+    {
+      "company": "Tesla",
+      "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
+      "time": "12.12.2026 11:30",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
+      "source": "WSJ",
+      "ts": 1797071400
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+      "time": "12.12.2026 11:29",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: odchod klíčového manažera zvyšuje nejistotu o dalším směřování firmy.",
+      "source": "Reuters",
+      "ts": 1797071381
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Exclusive-Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well",
+      "url": "https://ca.finance.yahoo.com/news/exclusive-alice-boss-huang-ran-100407475.html",
+      "time": "12.12.2026 11:04",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie NVIDIA: odchod klíčového manažera zvyšuje nejistotu o dalším směřování firmy.",
+      "source": "Reuters",
+      "ts": 1797069847
+    },
+    {
       "company": "TSMC",
       "title": "TSMC Shares Face AI Selloff Despite Strong Earnings Growth",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWM05PSHJxdlp6SDNpeHduQWJCaXpFdzl1QVFlZDhHTTAyUVpCbTZyVzBqdDU1TWhtVW5jaVNqOW1kNVZSekJyd3NULTRqdHRHN1BBR2FIRVlJUEM4bTRiSGFTUlRlSXcwSXpIVVB2RVhKVjVq?oc=5",
@@ -15999,6 +16049,16 @@
       "ts": 1797051409
     },
     {
+      "company": "SpaceX",
+      "title": "SpaceX to Erect 64-Foot Noise Wall at Mississippi Power Plant as Lawsuits Mount",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pM1RYRm1MVDBIRnMxSmZLdzFMTlpDZlpXaGpsejU1cHNKLXNIMHpIbmRRNWxxamRIZm9McXZtQl9aZUg1T2dIQlEwbFBFR0hHbkNESG9mM25pVVZlUzJ4NmNOLVg3U0tfNWNPS2VXeGFwNHNDckE?oc=5",
+      "time": "12.12.2026 05:25",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie SpaceX: právní nebo regulační riziko může znamenat pokuty či omezení podnikání.",
+      "source": "BigGo Finance",
+      "ts": 1797049500
+    },
+    {
       "company": "Microsoft",
       "title": "No Service? These Are 2026's Biggest Tech Outages. How Many Hit You?",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVpjNnVKUUlrc2NOMkpIQWdXRVBEM0JxWVJnbXBRM0ZRY2RwQ29DYmQ0WUJHVGlpYkFqWW1McGtvbXd5Y0VqcjR5QTdxVkdHWE1IT3RZZTdYWEZDbHZlRkozYmN0TDBZS3hJRGhycWJINHB0ZnRVVzJnaUFYQXJodjg5WjV0TXJtQlExZmZsSnBFOF9wX0N4RU9jcmRfQy1tS1liVA?oc=5",
@@ -16009,26 +16069,6 @@
       "ts": 1797048714
     },
     {
-      "company": "Tesla",
-      "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-      "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
-      "time": "12.12.2026 04:35",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie Tesla je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Motley Fool",
-      "ts": 1797046502
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Lawmakers blast Nvidia CEO Huang after closed-door hearing; 'I don't recall' responses",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSW9NNGlWZ2R2RXJDWUlnbTFEMmVVYy1aSlJLSEVOOFBDVFI0Z2RTQTJRakdBTVA2MUxQY0NQSnhLbUtfdU9HRFVPWWZWdHJUSU1KN1ZrY29sakVPbWlpc2ZRM00wSUx1RmRVcFFXc1pFNEgtYW5ucVZGYTNLZWZnaWpVWU15S3pWWVQ0eTV5TVE2NHlRTDFfMTlxcmN4b1hLQkZkU0kzaHoxZ1ZUYmFDNlFoRXlWMVd1LUY0c0JSRm5BeHNWdVgyNVVLWGlCQQ?oc=5",
-      "time": "12.12.2026 04:29",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: stažení výrobků nebo zastavení výroby znamená ztrátu tržeb a další náklady.",
-      "source": "KPIC",
-      "ts": 1797046168
-    },
-    {
       "company": "SpaceX",
       "title": "SpaceX Cursor Acquisition: Price History, Opportunities and Risks",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10SmhQSzRMREhENWJrd0pBRFRqMGVQdHplSnpxeWpfLVRsRk9hOHMxeXI0enVSSndZRzFMaTRVbkhGeC0zUXlpbUJlRXA5QmVnMnZXSVRkcDYwSmw3UHpBeHJYZ3d3MGFIbHc?oc=5",
@@ -16037,16 +16077,6 @@
       "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "SmartAsset",
       "ts": 1797045003
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONENiWkVpMFl4elo3SVd5NmtGREZnWEdsZ05RNUI0dUotdGlLWlpHb2dENXhsbFhkZjlVR1Q0NEVLZFhtT3V5SHJOQ1FObTZ0eER5OEpkNTB1dXNBSnNWMmdTNWxDaFN6UGxaaENPXzBiQXp3MFJWWlB2MHJBQnJyRk1DTFJmQ3NzSzdqVUhwSV9tUUtlbU9KcjBZME5NVHZvcC03dTVxRVY?oc=5",
-      "time": "12.12.2026 02:33",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie NVIDIA: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "TheStreet",
-      "ts": 1797039180
     },
     {
       "company": "Intel",
@@ -16077,16 +16107,6 @@
       "impact": "Dopad na cenu akcie Meta je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Simply Wall St",
       "ts": 1797034515
-    },
-    {
-      "company": "SpaceX",
-      "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
-      "url": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT",
-      "time": "12.12.2026 01:09",
-      "direction": "mixed",
-      "impact": "Dopad na cenu akcie SpaceX je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
-      "source": "Stocktwits",
-      "ts": 1797034198
     },
     {
       "company": "Netflix",
@@ -16151,11 +16171,11 @@
     {
       "company": "JPMorgan",
       "title": "HIMS Stock Drops 13% This Week On Price Target Cuts: JPMorgan Says It Favors Internet Companies With ‘Strong Fundamental Execution’",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQLWFHQ3g4VWUwQlNqNlQyNGZEM0pRZTNwdllsd2I0NHN3M2MwZGI2SjNhY1BJMTBQRzJEODNIdHJKVmVNZVUtRkJLWncxR2g2bjVZcUU0VzloaVNrMjduODVKZDh5UW92MGR4RUFTZkNFWWNxYnBlNnBObTVRM0wwQW1iUFNPY3pyY3h1X1lpd2xUaElsa09sSUxUeXpCMnJWME5zUll2cGQ2dTdEWTAtRENmemRpSG1CQ2lNTlFQekd4dkQxV2dnNmk1MjVSTk94WEc3X1ZNLXlVcmlwY0tFMkdhTHVYZ0h0UmJyeEM1bk9mUC14RmhxSWRZcUhUWHdaM2ZZTndfWTNMYjJBVlRsR0ZoNXJNYUdBNEtXS2hsRFNFaERsOFNSY1ZpT1pfd1Bz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1lJTnRLal9zVkFFR3lZNVgyMVJ3anlQYzBwTDQyTEVLQlA3OXdsTmdCQ2pGNFJycm5aSzhheHp4TGwxaGc5WW8tTnVTMTZMbTBEekRqVEIwYXJ4eWh5aXBWSUlZbWJQaDh6cTRsNzdkelUyc21lSjVZeW9Tb1hoT3pUd3pTYTRyc2NEcWlveFNxekE?oc=5",
       "time": "11.12.2026 23:11",
       "direction": "down",
       "impact": "Může vést k poklesu ceny akcie JPMorgan: analytici zhoršují hodnocení, což může zvýšit prodejní tlak.",
-      "source": "TradingView",
+      "source": "Yahoo Finance",
       "ts": 1797027065
     },
     {
@@ -16289,16 +16309,6 @@
       "ts": 1797011402
     },
     {
-      "company": "AMD",
-      "title": "AMD Stock Falls 6.9% to $407 as Chip Selloff Hits Nvidia",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVFlYndLcWZzNkEzVmYtWkJlRW9iTzF5bDJpeTJORm8xdl93TE9ZazNlYzVIN2w3QW5LQ2hOd0R2d0k0SW1aX2sxbzIwVW40SFFMbmVEVnRlaG95dzdoRjlyV3lQeHBScTNaa0R5emg5bUVXNFVQT0M2dGJQVGc5MUZ3RE1uLVE?oc=5",
-      "time": "11.12.2026 18:43",
-      "direction": "down",
-      "impact": "Může vést k poklesu ceny akcie AMD: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
-      "source": "FinanceFeeds",
-      "ts": 1797010995
-    },
-    {
       "company": "Oracle",
       "title": "Oracle’s Default Swaps Are “Over 400 Basis Points at a Record High.” CoreWeave Is Flashing the Same Warning",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaEk1X3dqWDZLaEx2cFFERG1zNGtla2tEMUZsZUtucHdBb3lBYjVCdG5wSkpFc2dNMFY0blFDOXhOM2tqVTUxRWktTVJ3RWp0UzV6VnRlcHhabm93djAwZXhfTTRPNXlfMjN0dk5FMFpUZEdObWxKUFhRSHhtcUsxR2ZSVzZZb2w2aXJ5Y1VuTDN2RzBLelFSYTc2TG1DcUdZSW5OZVdBV2ozMEFXSlg0bFNyMmxITDc0dElmdnZRNWZXcE0yQVhMWQ?oc=5",
@@ -16317,16 +16327,6 @@
       "impact": "Dopad na cenu akcie Verizon je nejednoznačný: akvizice může firmu posílit, ale znamená i vysokou cenu a integrační riziko.",
       "source": "Benzinga",
       "ts": 1797008595
-    },
-    {
-      "company": "UniCredit",
-      "title": "Commerzbank stock: UniCredit voting rights top 50%",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV1JpZmJUbWgtaU1vZkVhNEZtYnU1djVzdFB0S1lCaW9Zdks2OXRjcVZ4ZU9NMy1RemhhaWV0aVlReUQtbE04bHRvRWtHSXJ2eWlJWHF5cEp4SnMyUDMxdFhlMFVKZmZrRE96SVJzdTk0b252b1RyM3k4aVZTQnFHMzFYd214a0VsWFZTMkZramhjRFZRd1piNUdjOURRTEdibjRLZlJFc0JHZjUwYmpVcUFXZFhUanlRTzdj?oc=5",
-      "time": "11.12.2026 17:18",
-      "direction": "neutral",
-      "impact": "Dopad na cenu akcie UniCredit nelze z titulku spolehlivě určit; otevři původní zprávu.",
-      "source": "ad-hoc-news.de",
-      "ts": 1797005920
     },
     {
       "company": "Intel",
@@ -16357,16 +16357,6 @@
       "impact": "Může vést k poklesu ceny akcie Shell: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "TIKR",
       "ts": 1797002774
-    },
-    {
-      "company": "LVMH",
-      "title": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMUY) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92SDcwa0hoUXdRN2c4cTF0VVpmZGNVcmtkeExEX2kweVBEQXJRVFF5Mlg5Q1l4cFV2azg0eS1WQjltdUlhS3lNMHFTbnVXT2syRjEw?oc=5",
-      "time": "11.12.2026 15:48",
-      "direction": "neutral",
-      "impact": "Dopad na cenu akcie LVMH nelze z titulku spolehlivě určit; otevři původní zprávu.",
-      "source": "Yahoo Finance Singapore",
-      "ts": 1797000501
     },
     {
       "company": "Amazon",
@@ -16437,6 +16427,16 @@
       "impact": "Může vést k poklesu ceny akcie AMD: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
       "source": "Startup Fortune",
       "ts": 1796955298
+    },
+    {
+      "company": "AMD",
+      "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQREFja3k3Q2pRYkVQT2lpNzQ3VEtfdnpUektFcVo1ZjhyQnljUm5MT0dpUy0ybUFEZzJ1c2JUYVdCZGFsZ1lqaTkySlhqYmF4YVYxc2t5V29FcW54WHlaZnA1MGV5WDZ6a1MxVEtKM2d1eENTOUo3c2h5UW1rdU5WWWhrMU9ROVNrMG8wY0NPOGJDdk5aRGliR1hEb1Y5eVN0Q0FYTVVIdFlLSUZlUzZjeXMwWQ?oc=5",
+      "time": "10.12.2026 23:48",
+      "direction": "down",
+      "impact": "Může vést k poklesu ceny akcie AMD: prudký pokles ukazuje na silný prodejní tlak a nervozitu investorů.",
+      "source": "TIKR.com",
+      "ts": 1796942903
     },
     {
       "company": "Eli Lilly",
@@ -16529,16 +16529,6 @@
       "ts": 1796912444
     },
     {
-      "company": "Amazon",
-      "title": "NYC strikes deal to regulate Amazon deliveries after multimillion-dollar lobbying fight",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFNTNGdWSUR4bFFyUk13S0FMOG4ySnRTdnRIeGlXVk5PZUpieGFTYnlGVE41U1RMVlZURkxyZ1VpV2lXMUJOTUZhaXFxLVMwSmVqRDZycFF3RVNQYktmbVBiblRxZTBTQXduYmk0SkFvVktpS0E2VDB6Q2wwdUNkWWFYcnk0RzkwU2FIVA?oc=5",
-      "time": "10.12.2026 15:18",
-      "direction": "up",
-      "impact": "Může vést k nárůstu ceny akcie Amazon: nový kontrakt nebo partnerství může zvýšit budoucí tržby.",
-      "source": "Crain's New York Business",
-      "ts": 1796912280
-    },
-    {
       "company": "Tencent",
       "title": "Ubisoft Soars 17% as Tencent Pledges Debt Refinancing Lifeline",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUgxbHEtLUFzQ3FBM2J4U1pmczUzUlVheVQwOEYzeDRNUENka2VYLUVINkN6X19KbFIwX3h6UzVEclM5ZzhuQkZYdVVoZ0d2Vmp4TnpUNlRFOUQxSjRwUWVjaUZzU0g0STBESXBsUjRWcldwbl8zblE0VkU0c2NUZkJlNFdrOWJJSXlzYVpjQ2trRHpkVUwtakVB?oc=5",
@@ -16587,6 +16577,16 @@
       "impact": "Dopad na cenu akcie LVMH je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
       "source": "Luxury Bazaar",
       "ts": 1796835126
+    },
+    {
+      "company": "Amazon",
+      "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcVJEa2JleV9rQ1ZDako5UnotNXJkYlJySjVBLWFuWHBBaHN0NV9UN2NrbWk5QWJPbVR3aVM1a0xPMlNjSEEyaHNyMTV1MGw0UmxzSGdndVlPWkdVb05TVVdyczFlVGpRVGx1UmhNSVJqSFRsb21peVh2OUNOY2Y1WU05dTd3LTJHRzQxZE52MFNwd0FGMFdYS19SanFWSkFxb2pJQU4zYXpQR1VmMTZXYlZma1BtVFJWRXBNdFlCcFVZNXFQVzZabG95YjF0ZjR1OWJaMl9GSlRaWkhJWENxSTBacUs1eW5zT2VuTlpNcExwZU9sclJqUWRENm1zZw?oc=5",
+      "time": "09.12.2026 14:39",
+      "direction": "mixed",
+      "impact": "Dopad na cenu akcie Amazon je nejednoznačný: propouštění může ušetřit náklady, ale často signalizuje slabší poptávku.",
+      "source": "Yahoo Tech",
+      "ts": 1796823588
     },
     {
       "company": "Comcast",
